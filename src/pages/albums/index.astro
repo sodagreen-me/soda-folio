@@ -2,7 +2,24 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import EmptyState from '../../components/EmptyState.astro';
 import { DEFAULT_LANG, t } from '../../i18n/ui';
-import { albums } from '../../lib/data';
+import Tag from '../../components/Tag.astro';
+import { albumTags, albums, type Album } from '../../lib/data';
+
+// 艺人分组顺序：先苏打绿，再鱼丁糸、吴青峰，其余按出现顺序
+const ARTIST_ORDER = ['苏打绿', '鱼丁糸', '吴青峰'];
+
+const groups = new Map<string, Album[]>();
+for (const album of albums) {
+  const list = groups.get(album.artist) ?? [];
+  list.push(album);
+  groups.set(album.artist, list);
+}
+
+const artists = [...groups.keys()].sort((a, b) => {
+  const ia = ARTIST_ORDER.indexOf(a);
+  const ib = ARTIST_ORDER.indexOf(b);
+  return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+});
 
 const lang = DEFAULT_LANG;
 ---
@@ -21,24 +38,31 @@ const lang = DEFAULT_LANG;
       albums.length === 0 ? (
         <EmptyState />
       ) : (
-        <ul class="m-0 list-none border-t border-line p-0">
-          {albums.map((album) => (
-            <li class="border-b border-line">
-              <a
-                href={`/albums/${album.id}`}
-                class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
-              >
-                <span class="w-10 shrink-0 text-xs tabular-nums text-muted">
-                  {album.releasedAt.slice(0, 4)}
-                </span>
-                <span class="min-w-0 flex-1">{album.title}</span>
-                <span class="shrink-0 text-[11.5px] text-muted">
-                  {t(lang, `kind.${album.kind}`)}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        artists.map((artist, artistIndex) => (
+          <section class:list={[artistIndex > 0 && 'mt-9']}>
+            <h2 class="mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">{artist}</h2>
+            <ul class="m-0 list-none border-t border-line p-0">
+              {(groups.get(artist) ?? []).map((album) => (
+                <li class="border-b border-line">
+                  <a
+                    href={`/albums/${album.id}`}
+                    class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+                  >
+                    <span class="w-[5.2rem] shrink-0 text-xs tabular-nums text-muted">
+                      {album.releasedAt}
+                    </span>
+                    <span class="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2 gap-y-1">
+                      <span>{album.title}</span>
+                      {albumTags(album.kind).map((id) => (
+                        <Tag id={id} label={t(lang, `tag.${id}`)} />
+                      ))}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
       )
     }
   </section>

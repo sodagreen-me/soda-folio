@@ -3,7 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import EmptyState from '../../components/EmptyState.astro';
 import Meta from '../../components/Meta.astro';
 import { DEFAULT_LANG, t } from '../../i18n/ui';
-import { albumTracks, albums, type Album } from '../../lib/data';
+import Tag from '../../components/Tag.astro';
+import { albumTags, albumTracks, albums, displayTitle, songHref, type Album } from '../../lib/data';
 
 export function getStaticPaths() {
   return albums.map((album) => ({
@@ -18,7 +19,13 @@ interface Props {
 
 const { album } = Astro.props;
 const lang = DEFAULT_LANG;
-const tracks = albumTracks(album);
+const tracks = albumTracks(album).map((track) =>
+  track.type === 'song' ? { ...track, href: songHref(track.song, track.version) } : track,
+);
+const songCount = tracks.filter((track) => track.type === 'song').length;
+const discs = [...new Set(tracks.map((track) => track.disc))]
+  .sort((a, b) => a - b)
+  .map((disc) => ({ disc, items: tracks.filter((track) => track.disc === disc) }));
 
 const rows = [
   { labelKey: 'album.date' as const, value: album.releasedAt },
@@ -33,21 +40,17 @@ const rows = [
     </a>
   </p>
 
-  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
+  <h1 class="m-0 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
     {album.title}
-    {album.titleEn && (
-      <span
-        class="ml-2.5 align-[0.3em] font-sans text-xs font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase"
-      >
-        {album.titleEn}
-      </span>
-    )}
+    <Tag id="artist" label={album.artist} />
+    {albumTags(album.kind).map((id) => (
+      <Tag id={id} label={t(lang, `tag.${id}`)} />
+    ))}
   </h1>
 
   <div class="mt-2 flex flex-wrap gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
-    <span class="tabular-nums">{album.releasedAt.slice(0, 4)}</span>
-    <span>{t(lang, `kind.${album.kind}`)}</span>
-    {tracks.length > 0 && <span>{t(lang, 'album.trackCount', { n: tracks.length })}</span>}
+    <span class="tabular-nums">{album.releasedAt}</span>
+    {songCount > 0 && <span>{t(lang, 'album.trackCount', { n: songCount })}</span>}
   </div>
 
   {
@@ -64,29 +67,78 @@ const rows = [
       tracks.length === 0 ? (
         <EmptyState />
       ) : (
-        <ul class="m-0 list-none border-t border-line p-0">
-          {tracks.map((track, index) => (
-            <li class="border-b border-line">
-              <a
-                href={`/lyrics/${track.song.id}`}
-                class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
-              >
-                <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span class="min-w-0 flex-1">
-                  {track.song.title}
-                  {track.song.titleEn && (
-                    <em class="ml-2 text-[13px] not-italic text-muted">{track.song.titleEn}</em>
-                  )}
-                </span>
-                <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
-                  {track.song.folio}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        discs.map((group, groupIndex) => (
+          <div class:list={[groupIndex > 0 && 'mt-8']}>
+            {discs.length > 1 && (
+              <h3 class="mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">
+                {t(lang, 'album.disc', { n: group.disc })}
+              </h3>
+            )}
+            <ul class="m-0 list-none border-t border-line p-0">
+              {group.items.map((track) =>
+                track.type === 'song' ? (
+                  <li class="border-b border-line">
+                    <a
+                      href={track.href}
+                      class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+                    >
+                      <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
+                        {String(track.no).padStart(2, '0')}
+                      </span>
+                      <span class="min-w-0 flex-1">
+                        {displayTitle(track.song, track.version)}
+                        {track.song.kind !== 'song' && (
+                          <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${track.song.kind}`}>
+                            {t(lang, `track.${track.song.kind}`)}
+                          </span>
+                        )}
+                      </span>
+                      <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
+                        {track.song.folio}
+                        {track.song.versions.length > 1 && (
+                          <span class="opacity-70">{track.version.letter}</span>
+                        )}
+                      </span>
+                    </a>
+                  </li>
+                ) : track.type === 'pending' ? (
+                  <li class="border-b border-line">
+                    <a
+                      href={`/lyrics/${track.songId}`}
+                      class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+                      title={t(lang, 'album.pending')}
+                    >
+                      <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
+                        {String(track.no).padStart(2, '0')}
+                      </span>
+                      <span class="min-w-0 flex-1">{track.title}</span>
+                      <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
+                        {track.duration ?? ''}
+                      </span>
+                    </a>
+                  </li>
+                ) : (
+                  <li class="border-b border-line">
+                    <div class="flex items-baseline gap-3.5 px-1 py-3 text-muted">
+                      <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted/70">
+                        {String(track.no).padStart(2, '0')}
+                      </span>
+                      <span class="min-w-0 flex-1 text-[15px]">
+                        {track.title}
+                        <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${track.track}`}>
+                          {t(lang, `track.${track.track}`)}
+                        </span>
+                      </span>
+                      <span class="shrink-0 text-[11.5px] tabular-nums text-muted/80">
+                        {track.duration ?? ''}
+                      </span>
+                    </div>
+                  </li>
+                ),
+              )}
+            </ul>
+          </div>
+        ))
       )
     }
   </section>

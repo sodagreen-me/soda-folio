@@ -1,11 +1,15 @@
 ---
 import EmptyState from './EmptyState.astro';
+import Tag from './Tag.astro';
 import Meta from './Meta.astro';
 import VersionChips from './VersionChips.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
 import {
   albumBySlug,
-  albumTracks,
+  albumSongs,
+  displayTitle,
+  appearances,
+  songHref,
   lyricSheet,
   lyricSources,
   type Script,
@@ -23,7 +27,21 @@ const lang = DEFAULT_LANG;
 const preferredScript: Script = 'zh-Hans';
 
 const album = version.albumId ? albumBySlug(version.albumId) : undefined;
-const sameAlbum = album ? albumTracks(album).filter((track) => track.song.id !== song.id) : [];
+const sameAlbum = album
+  ? albumSongs(album)
+      .filter((track) => !(track.song.id === song.id && track.version.id === version.id))
+      .map((track) => ({
+        ...track,
+        href: songHref(track.song, track.version),
+        // 同一专辑收录了同一首歌的另一个版本时（复刻 Disc1/Disc2 常见），标上版本名
+        label:
+          track.song.id === song.id
+            ? `${displayTitle(track.song, track.version)}（${track.version.label ?? track.version.releasedAt ?? track.version.id}）`
+            : displayTitle(track.song, track.version),
+      }))
+  : [];
+
+const appearancesOfSong = appearances(song);
 
 const credits = version.credits;
 const joinList = (list: string[] | undefined) => (list && list.length > 0 ? list.join('、') : undefined);
@@ -64,44 +82,76 @@ const hasChoice = panels.length > 1;
   }
 </p>
 
-<h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
-  {song.title}
-  {song.titleEn && (
-    <span
-      class="ml-2.5 align-[0.3em] font-sans text-xs font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase"
-    >
-      {song.titleEn}
-    </span>
-  )}
+<h1 class="m-0 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
+  {displayTitle(song, version)}
+  <Tag id="artist" label={song.artist} />
 </h1>
 
-<div class="mt-2 flex flex-wrap gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
+<div class="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
   <span class="tracking-[0.06em] tabular-nums">{song.folio}</span>
   {version.releasedAt && <span>{version.releasedAt}</span>}
   {version.kind !== 'studio' && <span>{version.kind}</span>}
+  {song.kind !== 'song' && (
+    <span data-i18n={`track.${song.kind}`}>{t(lang, `track.${song.kind}`)}</span>
+  )}
 </div>
 
-<VersionChips song={song} currentId={version.id} basePath={`/lyrics/${song.id}`} />
+{
+  song.versions.length > 1 && (
+    <VersionChips song={song} currentId={version.id} basePath={`/lyrics/${song.id}`} />
+  )
+}
 
-<section class="mt-8" aria-label={t(lang, 'lyrics.source.label')}>
+<section
+  class="mt-8"
+  data-lyrics-section
+  data-lyrics-size="m"
+  data-title={song.title}
+  data-folio={song.folio}
+  aria-label={t(lang, 'lyrics.source.label')}
+>
   {
-    hasChoice && (
-      <div
-        class="mb-4 flex items-baseline gap-4 text-[12.5px]"
-        data-lyrics-switch
-        data-default={defaultSource}
-      >
-        {panels.map((panel) => (
+    panels.length > 0 && (
+      <div class="mb-4 flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[12.5px] text-muted">
+        {hasChoice && (
+          <div class="flex items-baseline gap-4" data-lyrics-switch data-default={defaultSource}>
+            {panels.map((panel) => (
+              <button
+                type="button"
+                data-lyrics-source={panel.source}
+                aria-pressed={panel.source === defaultSource}
+                class="cursor-pointer border-b border-transparent pb-0.5 text-muted transition-colors hover:text-brand aria-pressed:border-brand aria-pressed:text-ink"
+                data-i18n={`lyrics.source.${panel.source}`}
+              >
+                {t(lang, `lyrics.source.${panel.source}`)}
+              </button>
+            ))}
+          </div>
+        )}
+
+        <div class="ml-auto flex items-baseline gap-3">
           <button
             type="button"
-            data-lyrics-source={panel.source}
-            aria-pressed={panel.source === defaultSource}
-            class="cursor-pointer border-b border-transparent pb-0.5 text-muted transition-colors hover:text-brand aria-pressed:border-brand aria-pressed:text-ink"
-            data-i18n={`lyrics.source.${panel.source}`}
+            data-lyrics-share
+            data-copied={t(lang, 'lyrics.copied')}
+            class="cursor-pointer text-muted transition-colors hover:text-brand"
           >
-            {t(lang, `lyrics.source.${panel.source}`)}
+            <span data-share-label data-i18n="lyrics.share">{t(lang, 'lyrics.share')}</span>
           </button>
-        ))}
+          <span class="text-muted/40">/</span>
+          <div class="flex items-baseline gap-2" role="group" aria-label={t(lang, 'lyrics.size')}>
+            {(['s', 'm', 'l'] as const).map((size) => (
+              <button
+                type="button"
+                data-lyrics-size-set={size}
+                aria-pressed={size === 'm'}
+                class="cursor-pointer text-muted transition-colors hover:text-brand aria-pressed:text-ink"
+              >
+                {t(lang, `lyrics.size.${size}`)}
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
     )
   }
@@ -136,6 +186,32 @@ const hasChoice = panels.length > 1;
 <Meta rows={rows} />
 
 {
+  appearancesOfSong.length > 0 && (
+    <p class="mt-5 text-sm leading-relaxed text-muted">
+      <span class="mr-1" data-i18n="song.appearsOn">
+        收录于
+      </span>
+      ：
+      {appearancesOfSong.map((item, index) => (
+        <>
+          {index > 0 && <span class="px-1.5 text-muted/50">/</span>}
+          <a
+            href={`/albums/${item.album.id}`}
+            class:list={[
+              'hover:text-brand',
+              item.version.id === version.id ? 'text-ink' : 'text-muted',
+            ]}
+            title={item.version.label ?? item.version.releasedAt ?? ''}
+          >
+            {item.album.title}
+          </a>
+        </>
+      ))}
+    </p>
+  )
+}
+
+{
   sameAlbum.length > 0 && (
     <p class="mt-8 text-sm leading-relaxed text-muted">
       <span class="mr-1" data-i18n="song.sameAlbum">
@@ -145,8 +221,8 @@ const hasChoice = panels.length > 1;
       {sameAlbum.map((track, index) => (
         <>
           {index > 0 && <span class="px-1.5 text-muted/50">/</span>}
-          <a href={`/lyrics/${track.song.id}`} class="text-ink hover:text-brand">
-            {track.song.title}
+          <a href={track.href} class="text-ink hover:text-brand">
+            {track.label}
           </a>
         </>
       ))}
@@ -156,15 +232,19 @@ const hasChoice = panels.length > 1;
 
 <script is:inline>
   (function () {
-    var box = document.querySelector('[data-lyrics-switch]');
-    if (!box) return;
+    var section = document.querySelector('[data-lyrics-section]');
+    if (!section) return;
 
-    var buttons = Array.prototype.slice.call(box.querySelectorAll('[data-lyrics-source]'));
-    var panels = Array.prototype.slice.call(document.querySelectorAll('[data-lyrics-panel]'));
-    var KEY = 'folio-lyrics-source';
+    var SOURCE_KEY = 'folio-lyrics-source';
+    var SIZE_KEY = 'folio-lyrics-size';
 
-    function apply(source) {
-      buttons.forEach(function (button) {
+    /* —— 歌词来源：歌词本 / 流媒体 —— */
+    var box = section.querySelector('[data-lyrics-switch]');
+    var sourceButtons = box ? Array.prototype.slice.call(box.querySelectorAll('[data-lyrics-source]')) : [];
+    var panels = Array.prototype.slice.call(section.querySelectorAll('[data-lyrics-panel]'));
+
+    function applySource(source) {
+      sourceButtons.forEach(function (button) {
         button.setAttribute('aria-pressed', String(button.dataset.lyricsSource === source));
       });
       panels.forEach(function (panel) {
@@ -172,22 +252,104 @@ const hasChoice = panels.length > 1;
       });
     }
 
-    var initial = box.dataset.default || 'booklet';
-    try {
-      var saved = localStorage.getItem(KEY);
-      if (saved && buttons.some(function (b) { return b.dataset.lyricsSource === saved; })) {
-        initial = saved;
-      }
-    } catch (error) {}
-    apply(initial);
+    if (sourceButtons.length) {
+      var initial = (box && box.dataset.default) || 'booklet';
+      try {
+        var saved = localStorage.getItem(SOURCE_KEY);
+        if (saved && sourceButtons.some(function (b) { return b.dataset.lyricsSource === saved; })) {
+          initial = saved;
+        }
+      } catch (error) {}
+      applySource(initial);
 
-    buttons.forEach(function (button) {
+      sourceButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          applySource(button.dataset.lyricsSource);
+          try {
+            localStorage.setItem(SOURCE_KEY, button.dataset.lyricsSource);
+          } catch (error) {}
+        });
+      });
+    }
+
+    /* —— 字号：小 / 中 / 大 —— */
+    var sizeButtons = Array.prototype.slice.call(section.querySelectorAll('[data-lyrics-size-set]'));
+
+    function applySize(size) {
+      section.dataset.lyricsSize = size;
+      sizeButtons.forEach(function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.lyricsSizeSet === size));
+      });
+    }
+
+    var size = 'm';
+    try {
+      var savedSize = localStorage.getItem(SIZE_KEY);
+      if (savedSize === 's' || savedSize === 'm' || savedSize === 'l') size = savedSize;
+    } catch (error) {}
+    applySize(size);
+
+    sizeButtons.forEach(function (button) {
       button.addEventListener('click', function () {
-        apply(button.dataset.lyricsSource);
+        applySize(button.dataset.lyricsSizeSet);
         try {
-          localStorage.setItem(KEY, button.dataset.lyricsSource);
+          localStorage.setItem(SIZE_KEY, button.dataset.lyricsSizeSet);
         } catch (error) {}
       });
     });
+
+    /* —— 分享：复制当前这版的正文 + 编号 + 链接 —— */
+    var shareButton = section.querySelector('[data-lyrics-share]');
+    var shareLabel = shareButton ? shareButton.querySelector('[data-share-label]') : null;
+
+    function currentLyricsText() {
+      var panel = panels.filter(function (item) { return !item.hidden; })[0] || panels[0];
+      var article = panel ? panel.querySelector('.lyrics') : null;
+      if (!article) return '';
+
+      var stanzas = Array.prototype.map.call(article.querySelectorAll('p'), function (p) {
+        return (p.innerText || '').replace(/\s+$/, '');
+      }).filter(Boolean);
+
+      var meta = (section.dataset.title || '') + ' · ' + (section.dataset.folio || '');
+      return stanzas.join('\n\n') + '\n\n' + meta + '\n' + location.href;
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text);
+      }
+      return new Promise(function (resolve, reject) {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        try {
+          document.execCommand('copy') ? resolve() : reject(new Error('copy failed'));
+        } catch (error) {
+          reject(error);
+        } finally {
+          document.body.removeChild(area);
+        }
+      });
+    }
+
+    if (shareButton && shareLabel) {
+      var originalLabel = shareLabel.textContent;
+      var copiedLabel = shareButton.dataset.copied || originalLabel;
+
+      shareButton.addEventListener('click', function () {
+        var text = currentLyricsText();
+        if (!text) return;
+        copyText(text).then(function () {
+          shareLabel.textContent = copiedLabel;
+          window.setTimeout(function () {
+            shareLabel.textContent = originalLabel;
+          }, 1500);
+        });
+      });
+    }
   })();
 </script>

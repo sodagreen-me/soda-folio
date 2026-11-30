@@ -1,3 +1,1139 @@
-# 专辑
-# tracks 里引用 songs.yaml 的 id；versionId 可省略（取该作品第一个版本）。
-albums: []
+albums:
+  - id: sodagreen-2005
+    title: 苏打绿
+    kind: studio
+    releasedAt: 2005-09-03
+    tracks:
+      - songId: hou-hui-mo-ji
+        versionId: "2005"
+      - songId: fei-yu
+        versionId: "2005"
+      - songId: oh-oh-oh-oh
+        versionId: "2005"
+      - songId: that-moment-is-over
+        versionId: "2005"
+      - songId: shi-wo-de-hai
+        versionId: "2005"
+      - songId: piao-fu
+        versionId: "2005"
+      - songId: pin-l
+        versionId: "2005"
+      - songId: ni-wo
+        versionId: "2005"
+      - songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+        versionId: "2005"
+      - songId: xiang-dui-lun-iv
+        versionId: "2005"
+      - songId: kui
+        versionId: "2005"
+  - id: xiao-yu-zhou
+    title: 小宇宙
+    kind: studio
+    releasedAt: 2006-10-20
+    tracks:
+      - songId: you-are-you-will
+        versionId: "2006"
+      - songId: xiao-yu-zhou
+        versionId: "2006"
+      - songId: xiao-qing-ge
+        versionId: "2006"
+      - songId: fu-hao
+        versionId: "2006"
+      - songId: zan-shi-shi-kong
+        versionId: "2006"
+      - songId: bei-yu-kun-zhu-de-cheng-shi
+        versionId: "2006"
+      - songId: yi-jing
+        versionId: "2006"
+      - songId: chao
+        versionId: "2006"
+      - songId: bei-zhe-ni
+        versionId: "2006"
+      - songId: zhui-luo
+        versionId: "2006"
+      - songId: wu-yan-ge
+        versionId: "2006"
+  - id: wu-yu-lun-bi-de-mei-li
+    title: 无与伦比的美丽
+    kind: studio
+    releasedAt: 2007-11-02
+    tracks:
+      - songId: you-le
+        versionId: "2007"
+      - songId: hua-cha
+        versionId: "2007"
+      - songId: si-ji-kuang-xiang
+        versionId: "2007"
+      - songId: zuo-bian
+        versionId: "2007"
+      - songId: wu-yu-lun-bi-de-mei-li
+        versionId: "2007"
+      - songId: bai-ri-chu-mo-de-yue-qiu
+        versionId: "2007"
+      - songId: zhe-tian
+        versionId: "2007"
+      - songId: jian-dan-sheng-huo
+        versionId: "2007"
+      - songId: cheng-shi
+        versionId: "2007"
+      - songId: xiang-xin
+        versionId: "2007"
+  - id: chun-ri-guang
+    title: 春・日光
+    kind: studio
+    releasedAt: 2009-05-08
+    tracks:
+      - songId: rong-xue-zhi-qian
+        versionId: "2009"
+      - songId: mu-shen-da-shang-chun-se-de-huo-che-er
+        versionId: "2009"
+      - songId: ri-guang
+        versionId: "2009"
+      - songId: zai-wo-men-zhi-jian
+        versionId: "2009"
+      - songId: pei-yue-1
+        versionId: "2009"
+      - songId: ge-zhan-ting-kao
+        versionId: "2009"
+      - songId: yi-qian-zuo-pen-quan
+        versionId: "2009"
+      - songId: jiao-xiang-meng
+        versionId: "2009"
+      - songId: yi-ci-yuan-de-mei-gui
+        versionId: "2009"
+      - songId: pei-yue-2
+        versionId: "2009"
+      - songId: xi-xi-zhi-hou
+        versionId: "2009"
+      - songId: zao-dian-hui-jia
+        versionId: "2009"
+  - id: xia-kuang-re
+    title: 夏／狂热
+    kind: studio
+    releasedAt: 2009-09-11
+    tracks:
+      - songId: zhang-sheng-luo-xia
+        versionId: "2009"
+      - songId: ta-xia-le-xia-tian
+        versionId: "2009"
+      - songId: kou-bai-ying-wen-shi-1
+        versionId: "2009"
+      - songId: chan-xiang
+        versionId: "2009"
+      - songId: bao-wei
+        versionId: "2009"
+      - songId: yu-hua-yuan
+        versionId: "2009"
+      - songId: kou-bai-ying-wen-shi-2
+        versionId: "2009"
+      - songId: bi-de-yu-lang
+        versionId: "2009"
+      - songId: gong-wu
+        versionId: "2009"
+      - songId: wu-mian
+        versionId: "2009"
+      - songId: kou-bai-ying-wen-shi-3
+        versionId: "2009"
+      - songId: kuang-re
+        versionId: "2009"
+      - songId: shan-dong
+        versionId: "2009"
+      - songId: jin-wei-lai
+        versionId: "2009"
+  - id: ni-zai-fan-nao-shen-me
+    title: 你在烦恼什么
+    kind: studio
+    releasedAt: 2011-11-11
+    tracks:
+      - songId: pian-ke-yong-heng
+        versionId: "2011"
+      - songId: xing-fu-e-du
+        versionId: "2011"
+      - songId: ni-bei-xie-zai-wo-de-ge-li
+        versionId: "2011"
+      - songId: ru-guo-ning-jie-jiu-shi-ai
+        versionId: "2011"
+      - songId: xi-huan-ji-mo
+        versionId: "2011"
+      - songId: yan-wo
+        versionId: "2011"
+      - songId: jian
+        versionId: "2011"
+      - songId: dang-wo-men-yi-qi-zou-guo
+        versionId: "2011"
+      - songId: lang-man-pai
+        versionId: "2011"
+      - songId: kong-zhi-kuang
+        versionId: "2011"
+      - songId: ni-zai-fan-nao-shen-me
+        versionId: "2011"
+  - id: qiu-gu-shu
+    title: 秋：故事
+    kind: studio
+    releasedAt: 2013-09-18
+    tracks:
+      - songId: gu-shi
+        versionId: "2013"
+      - songId: cong-yi-pian-luo-ye-kai-shi
+        versionId: "2013"
+      - songId: interlude-1
+        versionId: "2013"
+      - songId: du-chu-de-shi-hou
+        versionId: "2013"
+      - songId: wo-hao-xiang-ni
+        versionId: "2013"
+      - songId: soliloquy-1
+        versionId: "2013"
+      - songId: tou-xian-de-chi-bang
+        versionId: "2013"
+      - songId: tian-tian-qing-lang
+        versionId: "2013"
+      - songId: soliloquy-2
+        versionId: "2013"
+      - songId: shuo-le-zai-jian-yi-hou
+        versionId: "2013"
+      - songId: wo-men-zou-le-yi-guang-nian
+        versionId: "2013"
+      - songId: zai-yu-jian
+        versionId: "2013"
+      - songId: interlude-2
+        versionId: "2013"
+      - songId: shi-sui
+        versionId: "2013"
+      - songId: ni-xin-li-zui-hou-yi-ge
+        versionId: "2013"
+      - songId: xiao-xing-xing
+        versionId: "2013"
+  - id: dong-wei-liao
+    title: 冬　未了
+    kind: studio
+    releasedAt: 2015-11-04
+    tracks:
+      - songId: tong-kuai-de-ai-yan
+        versionId: "2015"
+      - songId: dui-sha-ren-kuang-zhi-kong
+        versionId: "2015"
+      - songId: di-ping-xian
+        versionId: "2015"
+      - songId: silent-track-i
+        versionId: "2015"
+      - songId: wo-men-bu-dong
+        versionId: "2015"
+      - songId: bo-wu-guan
+        versionId: "2015"
+      - songId: hui-che-nuo-bi-de-meng
+        versionId: "2015"
+      - songId: silent-track-ii
+        versionId: "2015"
+      - songId: xia-yu-de-ye-wan
+        versionId: "2015"
+      - songId: ta-ju-qi-you-shou-dian-ming
+        versionId: "2015"
+      - songId: everyone
+        versionId: "2015"
+      - songId: silent-track-iii
+        versionId: "2015"
+      - songId: qiang-wai-de-feng-jing
+        versionId: "2015"
+      - songId: wei-liao
+        versionId: "2015"
+      - songId: must-keep-singing
+        versionId: "2015"
+      - title: 第一乐章 适度的快板
+        track: instrumental
+        duration: 6:04
+        disc: 2
+      - title: 第二乐章 慢板
+        track: instrumental
+        duration: 4:47
+        disc: 2
+      - title: 第三乐章 活泼的快板
+        track: instrumental
+        duration: 4:32
+        disc: 2
+      - title: 第四乐章 有精神的快板 - 庄严的快板
+        track: instrumental
+        duration: 6:12
+        disc: 2
+      - title: Cold Star
+        track: instrumental
+        duration: 4:20
+        disc: 2
+      - title: Weird Cat
+        track: instrumental
+        duration: 2:55
+        disc: 2
+      - title: Four Seasons
+        track: instrumental
+        duration: 6:10
+        disc: 2
+  - id: sodagreen-2005-recut
+    title: 同名专辑（苏打绿版）
+    kind: recut
+    releasedAt: 2022-01-13
+    tracks:
+      - songId: hou-hui-mo-ji
+        versionId: recut
+        disc: 1
+      - songId: fei-yu
+        versionId: recut
+        disc: 1
+      - songId: oh-oh-oh-oh
+        versionId: recut
+        disc: 1
+      - songId: that-moment-is-over
+        versionId: recut
+        disc: 1
+      - songId: shi-wo-de-hai
+        versionId: recut
+        disc: 1
+      - songId: piao-fu
+        versionId: recut
+        disc: 1
+      - songId: pin-l
+        versionId: recut
+        disc: 1
+      - songId: ni-wo
+        versionId: recut
+        disc: 1
+      - songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+        versionId: recut
+        disc: 1
+      - songId: xiang-dui-lun-iv
+        versionId: recut
+        disc: 1
+      - songId: kui
+        versionId: recut
+        disc: 1
+      - songId: kong-qi-zhong-de-shi-ting-yu-huan-jue
+        title: 空气中的视听与幻觉(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 6:14
+      - songId: zun-yu
+        title: 鳟鱼(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 2:54
+      - songId: believe-in-music
+        title: Believe In Music(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 4:28
+      - songId: zhi-zhu-tian-kong
+        title: 蜘蛛天空(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 4:11
+      - songId: i-don-t-care
+        title: I Don't Care(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 3:48
+      - songId: air
+        title: Air(苏打绿版)
+        pending: true
+        disc: 2
+        duration: 5:32
+      - songId: shi
+        title: ㄐㄧㄢ视(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:08
+      - songId: you-chou
+        title: 忧愁(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:38
+      - songId: pretty-thing
+        title: Pretty Thing(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 3:13
+      - songId: that-i-would-be-good
+        title: That I Would Be Good(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:01
+  - id: xiao-yu-zhou-recut
+    title: 小宇宙（苏打绿版）
+    kind: recut
+    releasedAt: 2022-02-18
+    tracks:
+      - songId: you-are-you-will
+        versionId: recut
+        disc: 1
+      - songId: xiao-yu-zhou
+        versionId: recut
+        disc: 1
+      - songId: xiao-qing-ge
+        versionId: recut
+        disc: 1
+      - songId: fu-hao
+        versionId: recut
+        disc: 1
+      - songId: zan-shi-shi-kong
+        versionId: recut
+        disc: 1
+      - songId: bei-yu-kun-zhu-de-cheng-shi
+        versionId: recut
+        disc: 1
+      - songId: yi-jing
+        versionId: recut
+        disc: 1
+      - songId: chao
+        versionId: recut
+        disc: 1
+      - songId: bei-zhe-ni
+        versionId: recut
+        disc: 1
+      - songId: zhui-luo
+        versionId: recut
+        disc: 1
+      - songId: wu-yan-ge
+        versionId: recut
+        disc: 1
+      - songId: wo-de-wei-lai-bu-shi-meng
+        title: 我的未来不是梦
+        pending: true
+        disc: 2
+      - songId: yu-er-li-bu-kai-shui
+        title: 鱼儿离不开水
+        pending: true
+        disc: 2
+      - songId: bi-jing
+        title: 毕竟
+        pending: true
+        disc: 2
+      - songId: rootless-tree
+        title: Rootless Tree
+        pending: true
+        disc: 2
+      - songId: cash-machine
+        title: Cash Machine
+        pending: true
+        disc: 2
+      - songId: xing-fu
+        title: 幸福
+        pending: true
+        disc: 2
+      - songId: xiao-tian-shi
+        title: 小天使
+        pending: true
+        disc: 2
+      - songId: xin-qing-dian-ti
+        title: 心情电梯
+        pending: true
+        disc: 2
+      - songId: leave-me-alone
+        title: Leave Me Alone
+        pending: true
+        disc: 2
+      - songId: qi-lai
+        title: 起来
+        pending: true
+        disc: 2
+  - id: wu-yu-lun-bi-de-mei-li-recut
+    title: 无与伦比的美丽（苏打绿版）
+    kind: recut
+    releasedAt: 2023-02-03
+    tracks:
+      - songId: you-le
+        versionId: recut
+        disc: 1
+      - songId: hua-cha
+        versionId: recut
+        disc: 1
+      - songId: si-ji-kuang-xiang
+        versionId: recut
+        disc: 1
+      - songId: zuo-bian
+        versionId: recut
+        disc: 1
+      - songId: wu-yu-lun-bi-de-mei-li
+        versionId: recut
+        disc: 1
+      - songId: bai-ri-chu-mo-de-yue-qiu
+        versionId: recut
+        disc: 1
+      - songId: zhe-tian
+        versionId: recut
+        disc: 1
+      - songId: jian-dan-sheng-huo
+        versionId: recut
+        disc: 1
+      - songId: cheng-shi
+        versionId: recut
+        disc: 1
+      - songId: xiang-xin
+        versionId: recut
+        disc: 1
+      - songId: wo-shi-yi-ke-qiu-tian-de-shu
+        title: 我是一颗秋天的树(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 5:19
+      - songId: ling-guang
+        title: 灵光(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 3:29
+      - songId: ru-guo-ni-leng
+        title: 如果你冷(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:12
+      - songId: wu-zhuang-tai
+        title: 无状态(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:24
+      - songId: dan-xin
+        title: 担心(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:14
+      - songId: luan-le
+        title: 乱了(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:39
+      - songId: yang
+        title: 痒(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 3:47
+      - songId: hei-mao-bai-mao
+        title: 黑猫白猫(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 5:05
+      - songId: leng-jing-qing-shen
+        title: 冷井情深(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:13
+      - songId: wo-hen-chou-dan-shi-wo-hen-wen-rou
+        title: 我很丑但是我很温柔(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 3:49
+      - songId: zui-hou-yi-ye
+        title: 最后一夜(Live In Summer)
+        pending: true
+        disc: 2
+        duration: 4:06
+  - id: pei-wo-ge-chang-recut
+    title: 陪我歌唱（苏打绿版）
+    kind: recut
+    releasedAt: 2023-02-17
+    tracks:
+      - songId: ni-nan
+        title: 呢喃
+        pending: true
+        disc: 1
+      - songId: pei-wo-ge-chang
+        title: 陪我歌唱
+        pending: true
+        disc: 1
+      - songId: ai-ren-dong-wu
+        title: 爱人动物
+        pending: true
+        disc: 1
+      - songId: chi-dao-qian-nian
+        title: 迟到千年
+        pending: true
+        disc: 1
+      - songId: ji-nian
+        title: 记念
+        pending: true
+        disc: 1
+      - songId: piao-fu
+        versionId: pei-wo-ge-chang-recut-1
+        disc: 1
+      - songId: zhi-zhu-tian-kong
+        title: 蜘蛛天空（Classical Version）
+        pending: true
+        disc: 1
+      - songId: lan-yan-jing
+        title: 蓝眼睛
+        pending: true
+        disc: 1
+      - songId: wo-zhi-zai-hu-ni
+        title: 我只在乎你
+        pending: true
+        disc: 1
+      - songId: creep-wei-shou-lu
+        title: Creep（未收录）
+        pending: true
+        disc: 1
+      - songId: luo-sheng-men
+        title: 罗生门
+        pending: true
+        disc: 2
+      - songId: kuai-le-song
+        title: 快乐颂
+        pending: true
+        disc: 2
+      - songId: bei-yu-shang-tou
+        title: 被雨伤透
+        pending: true
+        disc: 2
+      - songId: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
+        title: 游荡~不能遗忘的全部都在左边
+        pending: true
+        disc: 2
+      - songId: zai-ni-sheng-ming-zhong-da-yi-ge-cha
+        title: 在你生命中打一个岔
+        pending: true
+        disc: 2
+      - songId: you-lun-yu-bing-shan
+        title: 邮轮与冰山
+        pending: true
+        disc: 2
+      - songId: luo-mo
+        title: 落寞
+        pending: true
+        disc: 2
+      - songId: yu-zhong-de-cao-chang
+        title: 雨中的操场
+        pending: true
+        disc: 2
+      - songId: mi-lu
+        title: 迷鹿
+        pending: true
+        disc: 2
+      - songId: bai-ri-gao-bie
+        title: 百日告别
+        pending: true
+        disc: 2
+  - id: shi-nian-yi-ke-recut
+    title: 十年一刻（苏打绿版）
+    kind: recut
+    releasedAt: 2024-01-24
+    tracks:
+      - songId: fei-yu
+        versionId: shi-nian-yi-ke-recut-1
+        disc: 1
+      - songId: ri-guang
+        versionId: shi-nian-yi-ke-recut-1
+        disc: 1
+      - songId: hong-xie-n-hai
+        title: 红鞋女孩（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 3:06
+      - songId: ke-ai-de-mei-gui-hua
+        title: 可爱的玫瑰花（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 3:18
+      - songId: close-to-you
+        title: Close To You（Live in summer）
+        pending: true
+        disc: 1
+        duration: 4:08
+      - songId: qian-ruan-de-shou
+        title: 牵阮的手（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 3:53
+      - songId: zhui-zhui-zhui
+        title: 追追追（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 4:29
+      - songId: xiao-nao-ren-jian
+        title: 笑闹人间（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 3:24
+      - songId: shi-nian-yi-ke
+        title: 十年一刻（苏打绿版）
+        pending: true
+        disc: 1
+        duration: 4:21
+      - songId: bei-yi-wang-de-shi-guang
+        title: 被遗忘的时光（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:33
+      - songId: teardrop
+        title: Teardrop（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:59
+      - songId: xin-suan
+        title: 心酸（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:03
+      - songId: dong-jing-can-guan-de-china-girl
+        title: 东京餐馆的China Girl（Live in summer）
+        pending: true
+        disc: 2
+        duration: 5:10
+      - songId: huo-guang
+        title: 火光（Live in summer）
+        pending: true
+        disc: 2
+        duration: 3:58
+      - songId: qing-ren-de-yan-lei
+        title: 情人的眼泪（Live in summer）
+        pending: true
+        disc: 2
+        duration: 5:21
+      - songId: yi-xiang-dao-ni-ya
+        title: 一想到你呀（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:20
+      - songId: wo-yuan-yi-cheng-li-de-yue-guang-zhi-shao-hai-you-ni
+        title: 我愿意 + 城里的月光 + 至少还有你（Live in summer）
+        pending: true
+        disc: 2
+        duration: 8:43
+      - songId: xi-huan-ni-xian-zai-de-yang-zi
+        title: 喜欢你现在的样子（Live in summer）
+        pending: true
+        disc: 2
+        duration: 3:35
+  - id: ni-zai-fan-nao-shen-me-recut
+    title: 你在烦恼什么（苏打绿版）
+    kind: recut
+    releasedAt: 2024-01-26
+    tracks:
+      - songId: pian-ke-yong-heng
+        versionId: recut
+        disc: 1
+      - songId: xing-fu-e-du
+        versionId: recut
+        disc: 1
+      - songId: ni-bei-xie-zai-wo-de-ge-li
+        versionId: recut
+        disc: 1
+      - songId: ru-guo-ning-jie-jiu-shi-ai
+        versionId: recut
+        disc: 1
+      - songId: xi-huan-ji-mo
+        versionId: recut
+        disc: 1
+      - songId: yan-wo
+        versionId: recut
+        disc: 1
+      - songId: jian
+        versionId: recut
+        disc: 1
+      - songId: dang-wo-men-yi-qi-zou-guo
+        versionId: recut
+        disc: 1
+      - songId: lang-man-pai
+        versionId: recut
+        disc: 1
+      - songId: kong-zhi-kuang
+        versionId: recut
+        disc: 1
+      - songId: ni-zai-fan-nao-shen-me
+        versionId: recut
+        disc: 1
+      - songId: yi-qi-wo-wo
+        title: 一起喔喔（苏打绿版）
+        pending: true
+        disc: 2
+        duration: 4:10
+      - songId: bu-hao
+        title: 不好（苏打绿版）
+        pending: true
+        disc: 2
+        duration: 3:56
+      - songId: huang-hun-de-gu-xiang
+        title: 黄昏的故乡（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:20
+      - songId: han-a-mo
+        title: 憨阿嬷（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:34
+      - songId: xiao-shi-hou
+        title: 小时候（苏打绿版）
+        pending: true
+        disc: 2
+        duration: 4:19
+      - songId: yellow-wo-zui-qin-ai-de
+        title: Yellow + 我最亲爱的（苏打绿版）
+        pending: true
+        disc: 2
+        duration: 5:43
+      - songId: mei-you-yan-chou-de-ri-zi
+        title: 没有烟抽的日子（Live in summer）
+        pending: true
+        disc: 2
+        duration: 5:29
+      - songId: dao-bai
+        title: 岛呗（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:49
+  - id: chun-ri-guang-recut
+    title: 春・日光（苏打绿版）
+    kind: recut
+    releasedAt: 2024-05-30
+    tracks:
+      - songId: rong-xue-zhi-qian
+        versionId: recut
+        disc: 1
+      - songId: mu-shen-da-shang-chun-se-de-huo-che-er
+        versionId: recut
+        disc: 1
+      - songId: ri-guang
+        versionId: recut
+        disc: 1
+      - songId: zai-wo-men-zhi-jian
+        versionId: recut
+        disc: 1
+      - songId: pei-yue-1
+        versionId: recut
+        disc: 1
+      - songId: ge-zhan-ting-kao
+        versionId: recut
+        disc: 1
+      - songId: yi-qian-zuo-pen-quan
+        versionId: recut
+        disc: 1
+      - songId: jiao-xiang-meng
+        versionId: recut
+        disc: 1
+      - songId: yi-ci-yuan-de-mei-gui
+        versionId: recut
+        disc: 1
+      - songId: pei-yue-2
+        versionId: recut
+        disc: 1
+      - songId: xi-xi-zhi-hou
+        versionId: recut
+        disc: 1
+      - songId: zao-dian-hui-jia
+        versionId: recut
+        disc: 1
+      - songId: hai-yang
+        title: 海洋（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:15
+      - songId: yue-liang-shi-zhe
+        title: 月亮使者（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:38
+      - songId: yuan-liang
+        title: 原谅（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:35
+      - songId: track-78
+        title: わすれない（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:06
+      - songId: jiu-yue
+        title: 九月（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:24
+      - songId: mei-cuo
+        title: 美错（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:11
+      - songId: tian-di-ji
+        title: 天地记（Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:17
+      - songId: the-rose
+        title: The Rose （Live in summer）
+        pending: true
+        disc: 2
+        duration: 4:04
+      - songId: love-is-everything
+        title: Love Is Everything （Live in summer）
+        pending: true
+        disc: 2
+        duration: 5:59
+  - id: xia-kuang-re-recut
+    title: 夏／狂热（苏打绿版）
+    kind: recut
+    releasedAt: 2024-08-30
+    tracks:
+      - songId: zhang-sheng-luo-xia
+        versionId: recut
+        disc: 1
+      - songId: ta-xia-le-xia-tian
+        versionId: recut
+        disc: 1
+      - songId: kou-bai-ying-wen-shi-1
+        versionId: recut
+        disc: 1
+      - songId: chan-xiang
+        versionId: recut
+        disc: 1
+      - songId: bao-wei
+        versionId: recut
+        disc: 1
+      - songId: yu-hua-yuan
+        versionId: recut
+        disc: 1
+      - songId: kou-bai-ying-wen-shi-2
+        versionId: recut
+        disc: 1
+      - songId: bi-de-yu-lang
+        versionId: recut
+        disc: 1
+      - songId: gong-wu
+        versionId: recut
+        disc: 1
+      - songId: wu-mian
+        versionId: recut
+        disc: 1
+      - songId: kou-bai-ying-wen-shi-3
+        versionId: recut
+        disc: 1
+      - songId: kuang-re
+        versionId: recut
+        disc: 1
+      - songId: shan-dong
+        versionId: recut
+        disc: 1
+      - songId: jin-wei-lai
+        versionId: recut
+        disc: 1
+      - songId: kai-dao-tu-mi
+        title: 开到荼蘼（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: zhan
+        title: 战（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: wo-zai-ou-zhou-da-dian-hua-gei-ni
+        title: 我在欧洲打电话给你（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: the-blower-s-daughter
+        title: The Blower's Daughter（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: you-oughta-know
+        title: You Oughta Know（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: smells-like-teen-spirit
+        title: Smells Like Teen Spirit（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: don-t-break-my-heart
+        title: Don't Break My Heart（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: hua-fang-gu-niang
+        title: 花房姑娘（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: big-dream
+        title: Big Dream（Live In Summer）
+        pending: true
+        disc: 1
+  - id: qiu-gu-shu-recut
+    title: 秋：故事（苏打绿版）
+    kind: recut
+    releasedAt: 2024-11-08
+    tracks:
+      - songId: gu-shi
+        versionId: recut
+        disc: 1
+      - songId: cong-yi-pian-luo-ye-kai-shi
+        versionId: recut
+        disc: 1
+      - songId: interlude-1
+        versionId: recut
+        disc: 1
+      - songId: du-chu-de-shi-hou
+        versionId: recut
+        disc: 1
+      - songId: wo-hao-xiang-ni
+        versionId: recut
+        disc: 1
+      - songId: soliloquy-1
+        versionId: recut
+        disc: 1
+      - songId: tou-xian-de-chi-bang
+        versionId: recut
+        disc: 1
+      - songId: tian-tian-qing-lang
+        versionId: recut
+        disc: 1
+      - songId: soliloquy-2
+        versionId: recut
+        disc: 1
+      - songId: shuo-le-zai-jian-yi-hou
+        versionId: recut
+        disc: 1
+      - songId: wo-men-zou-le-yi-guang-nian
+        versionId: recut
+        disc: 1
+      - songId: zai-yu-jian
+        versionId: recut
+        disc: 1
+      - songId: interlude-2
+        versionId: recut
+        disc: 1
+      - songId: shi-sui
+        versionId: recut
+        disc: 1
+      - songId: ni-xin-li-zui-hou-yi-ge
+        versionId: recut
+        disc: 1
+      - songId: xiao-xing-xing
+        versionId: recut
+        disc: 1
+      - songId: an-jing-zai-fei-teng
+        title: 安静在沸腾（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: where-have-all-the-cowboys-gone
+        title: Where Have All The Cowboys Gone?（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: be-be-your-love
+        title: Be Be Your Love（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: xue-hua
+        title: 雪の华（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: bai-nian-gu-ji
+        title: 百年孤寂（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: ying-zi
+        title: 影子（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: ye-tai-hei
+        title: 夜太黑（Live In Summer）
+        pending: true
+        disc: 1
+      - songId: lian-qu-1990
+        title: 恋曲1990（Live In Summer）
+        pending: true
+        disc: 1
+  - id: dong-wei-liao-recut
+    title: 冬　未了（苏打绿版）
+    kind: recut
+    releasedAt: 2025-02-18
+    tracks:
+      - songId: tong-kuai-de-ai-yan
+        versionId: recut
+        disc: 1
+      - songId: dui-sha-ren-kuang-zhi-kong
+        versionId: recut
+        disc: 1
+      - songId: di-ping-xian
+        versionId: recut
+        disc: 1
+      - songId: silent-track-i
+        versionId: recut
+        disc: 1
+      - songId: wo-men-bu-dong
+        versionId: recut
+        disc: 1
+      - songId: bo-wu-guan
+        versionId: recut
+        disc: 1
+      - songId: hui-che-nuo-bi-de-meng
+        versionId: recut
+        disc: 1
+      - songId: silent-track-ii
+        versionId: recut
+        disc: 1
+      - songId: xia-yu-de-ye-wan
+        versionId: recut
+        disc: 1
+      - songId: ta-ju-qi-you-shou-dian-ming
+        versionId: recut
+        disc: 1
+      - songId: everyone
+        versionId: recut
+        disc: 1
+      - songId: silent-track-iii
+        versionId: recut
+        disc: 1
+      - songId: qiang-wai-de-feng-jing
+        versionId: recut
+        disc: 1
+      - songId: wei-liao
+        versionId: recut
+        disc: 1
+      - songId: must-keep-singing
+        versionId: recut
+        disc: 1
+      - songId: dong-zhi-song-di-yi-yue-zhang-shi-du-de-kuai-ban
+        title: 冬之颂：第一乐章 适度的快板
+        pending: true
+        disc: 2
+      - songId: dong-zhi-song-di-er-yue-zhang-man-ban
+        title: 冬之颂：第二乐章 慢板
+        pending: true
+        disc: 2
+      - songId: dong-zhi-song-di-san-yue-zhang-huo-po-de-kuai-ban
+        title: 冬之颂：第三乐章 活泼的快板
+        pending: true
+        disc: 2
+      - songId: dong-zhi-song-di-si-yue-zhang-you-jing-shen-de-kuai-ban-zhuang-yan-de-kuai-ban
+        title: 冬之颂：第四乐章 有精神的快板—庄严的快板
+        pending: true
+        disc: 2
+      - songId: heng-chang-guang-nian-di-yi-yue-zhang-chuan-suo
+        title: 哼唱光年：第一乐章 穿梭
+        pending: true
+        disc: 2
+      - songId: heng-chang-guang-nian-di-er-yue-zhang-guang-nian
+        title: 哼唱光年：第二乐章 光年
+        pending: true
+        disc: 2
+      - songId: heng-chang-guang-nian-di-san-yue-zhang-meng-jing
+        title: 哼唱光年：第三乐章 梦境
+        pending: true
+        disc: 2
+      - songId: heng-chang-guang-nian-di-si-yue-zhang-zai-wo-men-zhi-jian
+        title: 哼唱光年：第四乐章 在我们之间
+        pending: true
+        disc: 2
+      - songId: chan-xiang
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: rong-xue-zhi-qian
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: ni-xin-li-zui-hou-yi-ge
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: hou-hui-mo-ji
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: chao
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: xiao-qing-ge
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: ni-zai-fan-nao-shen-me
+        versionId: dong-wei-liao-recut-3
+        disc: 3
+      - songId: xiao-xing-qun
+        title: 小星群（故事未了版）
+        pending: true
+        disc: 3

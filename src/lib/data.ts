@@ -10,6 +10,8 @@ import {
   type LyricSource,
   type Script,
   type Setlist,
+  type SongKind,
+  type TrackKind,
   type Song,
   type Version,
 } from '../data/schema';
@@ -110,6 +112,7 @@ function assertIntegrity(songs: SongView[], albums: Album[], setlists: Setlist[]
   const albumIds = new Set(albums.map((album) => album.id));
   for (const album of albums) {
     for (const track of album.tracks) {
+      if (!track.songId || track.pending) continue; // 非歌曲轨道 / 待补充曲目
       const song = songs.find((item) => item.id === track.songId);
       if (!song) {
         problems.push(`专辑 ${album.id} 引用了不存在的作品：${track.songId}`);
@@ -159,8 +162,9 @@ export const songs: SongView[] = songsData.songs.map((song, index) => {
   return { ...song, number: index + 1, folio, versions, primary };
 });
 
+/** 专辑按发行时间倒序（精确到日） */
 export const albums: Album[] = [...albumsData.albums].sort((a, b) =>
-  a.releasedAt.localeCompare(b.releasedAt),
+  b.releasedAt.localeCompare(a.releasedAt),
 );
 
 export const setlists: Setlist[] = [...setlistsData.setlists].sort((a, b) =>
@@ -168,6 +172,28 @@ export const setlists: Setlist[] = [...setlistsData.setlists].sort((a, b) =>
 );
 
 assertIntegrity(songs, albums, setlists);
+
+/** 专辑类型标签：复刻 = ALBUM + 复刻 两个标签 */
+export type AlbumTagId = 'album' | 'ep' | 'single' | 'live' | 'compilation' | 'recut';
+
+export function albumTags(kind: Album['kind']): AlbumTagId[] {
+  switch (kind) {
+    case 'studio':
+      return ['album'];
+    case 'recut':
+      return ['album', 'recut'];
+    case 'live':
+      return ['live'];
+    case 'single':
+      return ['single'];
+    case 'ep':
+      return ['ep'];
+    case 'compilation':
+      return ['compilation'];
+    default:
+      return ['album'];
+  }
+}
 
 /* --------------------------------------------------------------------------
    查询
@@ -181,20 +207,105 @@ export function albumBySlug(slug: string): Album | undefined {
   return albums.find((album) => album.id === slug);
 }
 
-export function albumTracks(album: Album): { song: SongView; version: VersionView }[] {
-  return album.tracks.flatMap((track) => {
-    const song = songBySlug(track.songId);
-    if (!song) return [];
-    const version = track.versionId
-      ? song.versions.find((v) => v.id === track.versionId)
-      : song.primary;
-    const resolved = version ?? song.primary;
-    return [{ song, version: resolved }];
+export type AlbumTrack =
+  | { type: 'song'; no: number; disc: number; song: SongView; version: VersionView }
+  | {
+      type: 'other';
+      no: number;
+      disc: number;
+      title: string;
+      track: TrackKind;
+      duration?: string;
+    }
+  | {
+      type: 'pending';
+      no: number;
+      disc: number;
+      songId: string;
+      title: string;
+      duration?: string;
+    };
+
+/** 专辑曲目：歌曲会解析出作品与录音，非歌曲轨道（间奏/口白/静音）只保留标题与位置 */
+export function albumTracks(album: Album): AlbumTrack[] {
+  const counters = new Map<number, number>();
+
+  return album.tracks.flatMap((track): AlbumTrack[] => {
+    const disc = track.disc ?? 1;
+    const no = (counters.get(disc) ?? 0) + 1;
+    counters.set(disc, no);
+
+    if (track.pending && track.songId) {
+      return [
+        {
+          type: 'pending',
+          no,
+          disc,
+          songId: track.songId,
+          title: track.title ?? '',
+          duration: track.duration,
+        },
+      ];
+    }
+
+    if (track.songId) {
+      const song = songBySlug(track.songId);
+      if (!song) return [];
+      const version = track.versionId
+        ? song.versions.find((v) => v.id === track.versionId)
+        : song.primary;
+      return [{ type: 'song', no, disc, song, version: version ?? song.primary }];
+    }
+
+    return [
+      {
+        type: 'other',
+        no,
+        disc,
+        title: track.title ?? '',
+        track: track.track ?? 'interlude',
+        duration: track.duration,
+      },
+    ];
   });
 }
 
-export function albumsOfSong(songId: string): Album[] {
-  return albums.filter((album) => album.tracks.some((track) => track.songId === songId));
+/** 只取歌曲轨道 */
+export function albumSongs(album: Album): Extract<AlbumTrack, { type: 'song' }>[] {
+  return albumTracks(album).filter(
+    (track): track is Extract<AlbumTrack, { type: 'song' }> => track.type === 'song',
+  );
+}
+
+/** 一个作品所在的专辑，以及该专辑用的是哪个录音版本 */
+export function appearances(song: SongView): { album: Album; version: VersionView }[] {
+  const seen = new Set<string>();
+  const result: { album: Album; version: VersionView }[] = [];
+
+  for (const album of albums) {
+    for (const track of album.tracks) {
+      if (!track.songId || track.songId !== song.id) continue;
+      if (seen.has(album.id)) break;
+      const version = track.versionId
+        ? song.versions.find((item) => item.id === track.versionId)
+        : song.primary;
+      seen.add(album.id);
+      result.push({ album, version: version ?? song.primary });
+      break;
+    }
+  }
+  return result;
+}
+
+/** 该版本显示的标题：版本有标题就用版本的（复刻版后缀、标点），否则用作品标题 */
+export function displayTitle(song: SongView, version?: VersionView): string {
+  return version?.title ?? song.title;
+}
+
+/** 作品页的规范地址：第一个版本用短链，其余版本带版本段 */
+export function songHref(song: SongView, version?: VersionView): string {
+  if (!version || version.id === song.primary.id) return `/lyrics/${song.id}`;
+  return `/lyrics/${song.id}/${version.id}`;
 }
 
 /** 作品所属专辑（取第一个录音版本的 albumId） */
@@ -277,12 +388,13 @@ export type SpectrumRow = {
 
 export function spectrumRows(): SpectrumRow[] {
   const major = dominantLyricist();
-  return albums
+  return [...albums]
+    .sort((a, b) => a.releasedAt.localeCompare(b.releasedAt))
     .filter((album) => album.tracks.length > 0)
     .map((album) => ({
       title: album.title,
       year: album.releasedAt.slice(0, 4),
-      marks: albumTracks(album).map(({ version }) => ({
+      marks: albumSongs(album).map(({ version }) => ({
         major:
           !major || (version.credits?.lyricist ?? []).includes(major),
         label: `${album.title} · ${version.songTitle}`,

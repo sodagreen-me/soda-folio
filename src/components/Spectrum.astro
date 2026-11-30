@@ -15,12 +15,13 @@ export interface SpectrumRow {
 
 interface Props {
   rows: SpectrumRow[];
-  majorLabel: string;
-  otherLabel: string;
+  majorLabel?: string;
+  otherLabel?: string;
   emptyText?: string;
 }
 
 const { rows, majorLabel, otherLabel, emptyText } = Astro.props;
+const showLegend = Boolean(majorLabel && otherLabel);
 
 const WIDTH = 728;
 const GUTTER = 104;
@@ -68,7 +69,7 @@ const bars = rows.flatMap((row, rowIndex) =>
           class="block h-auto w-full max-sm:min-w-[620px]"
           viewBox={`0 0 ${WIDTH} ${height}`}
           role="img"
-          aria-label={`${majorLabel} / ${otherLabel}`}
+          aria-label={showLegend ? `${majorLabel} / ${otherLabel}` : undefined}
         >
           {lanes.map((lane) => (
             <g>
@@ -106,14 +107,20 @@ const bars = rows.flatMap((row, rowIndex) =>
           ))}
         </svg>
       </div>
-      <figcaption class="mt-2.5 text-xs text-muted">
-        <span class="mr-4 inline-flex items-center gap-1.5">
-          <i class="inline-block size-2.5 rounded-[2px] bg-ink/60"></i>{majorLabel}
-        </span>
-        <span class="inline-flex items-center gap-1.5">
-          <i class="inline-block size-2.5 rounded-[2px] bg-brand"></i>{otherLabel}
-        </span>
-      </figcaption>
+      {
+        showLegend && (
+          <figcaption class="mt-2.5 flex flex-wrap gap-4 text-xs text-muted">
+            <span class="inline-flex items-center gap-1.5">
+              <i class="inline-block size-2.5 rounded-[2px] bg-ink/60" />
+              {majorLabel}
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i class="inline-block size-2.5 rounded-[2px] bg-brand" />
+              {otherLabel}
+            </span>
+          </figcaption>
+        )
+      }
     </figure>
   )
 }

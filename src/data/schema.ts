@@ -66,14 +66,23 @@ export const versionSchema = z.object({
   isrc: z.string().optional(),
   credits: creditsSchema.optional(),
   lyrics: lyricsSchema.optional(),
+  /** 版本标题：复刻版带（苏打绿版）后缀、四季间奏在复刻版里用标点 */
+  title: z.string().optional(),
   note: z.string().optional(),
 });
 export type Version = z.infer<typeof versionSchema>;
 
 /* — 作品 — */
+export const SONG_KINDS = ['song', 'interlude', 'narration', 'silence'] as const;
+export type SongKind = (typeof SONG_KINDS)[number];
+
 export const songSchema = z.object({
   id: nonEmpty.regex(SLUG, 'id 只能用小写字母、数字和连字符'),
   title: nonEmpty,
+  /** 作品类别：歌曲 / 间奏 / 口白 / 静音（后三种也编号，但不是歌词正文） */
+  kind: z.enum(SONG_KINDS).default('song'),
+  /** 演唱者；本站以苏打绿为主，之后可区分其他演唱者 */
+  artist: z.string().default('苏打绿'),
   titleEn: z.string().optional(),
   aliases: z.array(nonEmpty).default([]),
   versions: z.array(versionSchema).min(1, '至少需要一个录音版本'),
@@ -83,9 +92,15 @@ export type Song = z.infer<typeof songSchema>;
 /* — 专辑 — */
 export const ALBUM_KINDS = ['studio', 'live', 'compilation', 'single', 'ep', 'recut'] as const;
 
+/** 非歌曲轨道类型 */
+export const TRACK_KINDS = ['interlude', 'narration', 'silence', 'instrumental'] as const;
+export type TrackKind = (typeof TRACK_KINDS)[number];
+
 export const albumSchema = z.object({
   id: nonEmpty.regex(SLUG),
   title: nonEmpty,
+  /** 发行主体；之后会有鱼丁糸、吴青峰等 */
+  artist: z.string().default('苏打绿'),
   titleEn: z.string().optional(),
   kind: z.enum(ALBUM_KINDS),
   releasedAt: nonEmpty.regex(DATE, '日期格式 YYYY / YYYY-MM / YYYY-MM-DD'),
@@ -93,10 +108,29 @@ export const albumSchema = z.object({
   note: z.string().optional(),
   tracks: z
     .array(
-      z.object({
-        songId: nonEmpty,
-        versionId: z.string().optional(),
-      }),
+      z
+        .object({
+          /** 歌曲轨道 */
+          songId: z.string().optional(),
+          versionId: z.string().optional(),
+          /** 非歌曲轨道：间奏 / 口白 / 静音，标题照原作（四季专辑的标点标题） */
+          title: z.string().optional(),
+          track: z.enum(TRACK_KINDS).optional(),
+          duration: z.string().regex(/^\d{1,2}:\d{2}$/).optional(),
+          /** 碟号，默认 1；复刻与冬 未了原版都是多碟 */
+          disc: z.number().int().min(1).default(1),
+          /** 待补充：作品还没入库，先按 songId 生成链接（暂时 404） */
+          pending: z.boolean().default(false),
+        })
+        .refine((track) => Boolean(track.songId) || Boolean(track.title), {
+          message: '曲目需要 songId 或 title',
+        })
+        .refine((track) => !(track.songId && track.title) || track.pending, {
+          message: '曲目不能同时是歌曲和独立标题（pending 除外）',
+        })
+        .refine((track) => !track.pending || Boolean(track.songId && track.title), {
+          message: 'pending 曲目需要同时给 songId 与 title',
+        }),
     )
     .default([]),
 });

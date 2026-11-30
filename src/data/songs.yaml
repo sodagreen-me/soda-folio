@@ -1,29 +1,1538 @@
-# 作品
-# 顺序即收录顺序，编号 F.001 起按此生成；
-# versions 的先后即版本字母 a/b/c。
-#
-# 示例（不要直接启用，按需删掉注释）：
-# songs:
-#   - id: xiao-yu-zhou
-#     title: 小宇宙
-#     titleEn: Little Universe
-#     versions:
-#       - id: "2006"
-#         kind: studio
-#         albumId: xiao-yu-zhou
-#         releasedAt: "2006"
-#         credits:
-#           lyricist: [吴青峰]
-#           composer: [吴青峰]
-#           arranger: [苏打绿]
-#         lyrics:
-#           - source: booklet        # 歌词本（默认显示）
-#             script: zh-Hant
-#             stanzas:
-#               - ["第一行", "第二行"]
-#               - ["副歌第一行"]
-#           - source: streaming      # 流媒体（可选，没有就不显示切换）
-#             script: zh-Hans
-#             stanzas:
-#               - ["第一行", "第二行"]
-songs: []
+songs:
+  - id: hou-hui-mo-ji
+    title: 后悔莫及
+    aliases:
+      - 後悔莫及
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 3:40
+      - id: recut
+        title: 后悔莫及（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 3:45
+      - id: dong-wei-liao-recut-3
+        title: 后悔莫及（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: fei-yu
+    title: 飞鱼
+    aliases:
+      - 飛魚
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:37
+      - id: recut
+        title: 飞鱼（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:41
+      - id: shi-nian-yi-ke-recut-1
+        title: 飞鱼（苏打绿版）
+        kind: studio
+        albumId: shi-nian-yi-ke-recut
+        releasedAt: 2024-01-24
+        duration: 5:04
+  - id: oh-oh-oh-oh
+    title: Oh Oh Oh Oh......
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:13
+      - id: recut
+        title: Oh Oh Oh Oh......（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:16
+  - id: that-moment-is-over
+    title: That Moment Is Over
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:43
+      - id: recut
+        title: That Moment Is Over（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:41
+  - id: shi-wo-de-hai
+    title: 是我的海
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 5:51
+      - id: recut
+        title: 是我的海（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 5:59
+  - id: piao-fu
+    title: 漂浮
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 6:01
+      - id: recut
+        title: 漂浮（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 6:05
+      - id: pei-wo-ge-chang-recut-1
+        title: 漂浮（Soda Version）
+        kind: studio
+        albumId: pei-wo-ge-chang-recut
+        releasedAt: 2023-02-17
+  - id: pin-l
+    title: 频率
+    aliases:
+      - 頻率
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 5:47
+      - id: recut
+        title: 频率（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 5:49
+  - id: ni-wo
+    title: 你喔！
+    aliases:
+      - 你喔
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:14
+      - id: recut
+        title: 你喔！（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:17
+  - id: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+    title: 降落练习存在孪生基因
+    aliases:
+      - 降落練習存在孿生基因
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:43
+      - id: recut
+        title: 降落练习存在孪生基因（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:45
+  - id: xiang-dui-lun-iv
+    title: 相对论IV
+    aliases:
+      - 相對論IV
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 4:44
+      - id: recut
+        title: 相对论IV（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:59
+  - id: kui
+    title: 窥
+    aliases:
+      - 窺
+    versions:
+      - id: "2005"
+        kind: studio
+        albumId: sodagreen-2005
+        releasedAt: 2005-09-03
+        duration: 5:04
+      - id: recut
+        title: 窥（苏打绿版）
+        kind: studio
+        albumId: sodagreen-2005-recut
+        releasedAt: 2022-01-13
+        duration: 4:55
+  - id: you-are-you-will
+    title: You Are, You Will
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:38
+        isrc: TWF670600301
+      - id: recut
+        title: You Are, You Will（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: xiao-yu-zhou
+    title: 小宇宙
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:24
+        isrc: TWF670600302
+      - id: recut
+        title: 小宇宙（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: xiao-qing-ge
+    title: 小情歌
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:33
+        isrc: TWF670600303
+      - id: recut
+        title: 小情歌（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+      - id: dong-wei-liao-recut-3
+        title: 小情歌（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: fu-hao
+    title: 符号
+    aliases:
+      - 符號
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:36
+        isrc: TWF670600304
+      - id: recut
+        title: 符号（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: zan-shi-shi-kong
+    title: 暂时失控
+    aliases:
+      - 暫時失控
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 3:24
+        isrc: TWF670600305
+      - id: recut
+        title: 暂时失控（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: bei-yu-kun-zhu-de-cheng-shi
+    title: 被雨困住的城市
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:18
+        isrc: TWF670600306
+      - id: recut
+        title: 被雨困住的城市（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: yi-jing
+    title: 已经
+    aliases:
+      - 已經
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 1:52
+        isrc: TWF670600307
+      - id: recut
+        title: 已经（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: chao
+    title: 吵
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 5:02
+        isrc: TWF670600308
+      - id: recut
+        title: 吵（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+      - id: dong-wei-liao-recut-3
+        title: 吵（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: bei-zhe-ni
+    title: 背着你
+    aliases:
+      - 背著你
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:26
+        isrc: TWF670600309
+      - id: recut
+        title: 背着你（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: zhui-luo
+    title: 坠落
+    aliases:
+      - 墜落
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:31
+        isrc: TWF670600310
+      - id: recut
+        title: 坠落（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: wu-yan-ge
+    title: 无言歌
+    aliases:
+      - 無言歌
+    versions:
+      - id: "2006"
+        kind: studio
+        albumId: xiao-yu-zhou
+        releasedAt: 2006-10-20
+        duration: 4:44
+        isrc: TWF670600311
+      - id: recut
+        title: 无言歌（苏打绿版）
+        kind: studio
+        albumId: xiao-yu-zhou-recut
+        releasedAt: 2022-02-18
+  - id: you-le
+    title: 游乐
+    aliases:
+      - 遊樂
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 3:13
+      - id: recut
+        title: 游乐（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 3:15
+  - id: hua-cha
+    title: 花茶
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 5:30
+      - id: recut
+        title: 花茶（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:30
+  - id: si-ji-kuang-xiang
+    title: 四季狂想
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 4:10
+      - id: recut
+        title: 四季狂想（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 4:10
+  - id: zuo-bian
+    title: 左边
+    aliases:
+      - 左邊
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 4:18
+      - id: recut
+        title: 左边（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 4:21
+  - id: wu-yu-lun-bi-de-mei-li
+    title: 无与伦比的美丽
+    aliases:
+      - 無與倫比的美麗
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 5:06
+      - id: recut
+        title: 无与伦比的美丽（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:07
+  - id: bai-ri-chu-mo-de-yue-qiu
+    title: 白日出没的月球
+    aliases:
+      - 白日出沒的月球
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 5:55
+      - id: recut
+        title: 白日出没的月球（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:51
+  - id: zhe-tian
+    title: 这天
+    aliases:
+      - 這天
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 5:04
+      - id: recut
+        title: 这天（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:08
+  - id: jian-dan-sheng-huo
+    title: 简单生活
+    aliases:
+      - 簡單生活
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 4:56
+      - id: recut
+        title: 简单生活（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:56
+  - id: cheng-shi
+    title: 城市
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 5:10
+      - id: recut
+        title: 城市（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 5:15
+  - id: xiang-xin
+    title: 相信
+    versions:
+      - id: "2007"
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li
+        releasedAt: 2007-11-02
+        duration: 7:07
+      - id: recut
+        title: 相信（苏打绿版）
+        kind: studio
+        albumId: wu-yu-lun-bi-de-mei-li-recut
+        releasedAt: 2023-02-03
+        duration: 7:45
+  - id: rong-xue-zhi-qian
+    title: 融雪之前
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 4:15
+      - id: recut
+        title: 融雪之前（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 4:13
+      - id: dong-wei-liao-recut-3
+        title: 融雪之前（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: mu-shen-da-shang-chun-se-de-huo-che-er
+    title: 牧神搭上春色的火车，而
+    aliases:
+      - 牧神搭上春色的火車，而
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 1:19
+      - id: recut
+        title: 牧神搭上春色的火车，而（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 1:19
+  - id: ri-guang
+    title: 日光
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 3:02
+      - id: shi-nian-yi-ke-recut-1
+        title: 日光（苏打绿版）
+        kind: studio
+        albumId: shi-nian-yi-ke-recut
+        releasedAt: 2024-01-24
+        duration: 4:08
+      - id: recut
+        title: 日光（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 3:03
+  - id: zai-wo-men-zhi-jian
+    title: 在我们之间
+    aliases:
+      - 在我們之間
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 3:19
+      - id: recut
+        title: 在我们之间（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 3:18
+  - id: pei-yue-1
+    title: 配乐1
+    kind: interlude
+    versions:
+      - id: "2009"
+        kind: instrumental
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 1:03
+      - id: recut
+        title: ·
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 1:04
+  - id: ge-zhan-ting-kao
+    title: 各站停靠：
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 4:04
+      - id: recut
+        title: 各站停靠：（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 4:05
+  - id: yi-qian-zuo-pen-quan
+    title: 一千座喷泉
+    aliases:
+      - 一千座噴泉
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 2:34
+      - id: recut
+        title: 一千座喷泉（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 2:37
+  - id: jiao-xiang-meng
+    title: 交响梦
+    aliases:
+      - 交響夢
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 4:43
+      - id: recut
+        title: 交响梦（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 4:47
+  - id: yi-ci-yuan-de-mei-gui
+    title: 异次元的玫瑰
+    aliases:
+      - 異次元的玫瑰
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 3:11
+      - id: recut
+        title: 异次元的玫瑰（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 3:11
+  - id: pei-yue-2
+    title: 配乐2
+    kind: interlude
+    versions:
+      - id: "2009"
+        kind: instrumental
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 0:19
+      - id: recut
+        title: ··
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 0:19
+  - id: xi-xi-zhi-hou
+    title: 嬉戏之后
+    aliases:
+      - 嬉戲之後
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 3:15
+      - id: recut
+        title: 嬉戏之后（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 3:15
+  - id: zao-dian-hui-jia
+    title: 早点回家
+    aliases:
+      - 早點回家
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: chun-ri-guang
+        releasedAt: 2009-05-08
+        duration: 3:52
+      - id: recut
+        title: 早点回家（苏打绿版）
+        kind: studio
+        albumId: chun-ri-guang-recut
+        releasedAt: 2024-05-30
+        duration: 4:00
+  - id: zhang-sheng-luo-xia
+    title: 掌声落下
+    aliases:
+      - 掌聲落下
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 2:49
+      - id: recut
+        title: 掌声落下（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: ta-xia-le-xia-tian
+    title: 他夏了夏天
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 5:04
+      - id: recut
+        title: 他夏了夏天（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: kou-bai-ying-wen-shi-1
+    title: 口白 - 英文诗 1
+    kind: narration
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 0:18
+      - id: recut
+        title: ／
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: chan-xiang
+    title: 蝉想
+    aliases:
+      - 蟬想
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 4:43
+      - id: recut
+        title: 蝉想（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+      - id: dong-wei-liao-recut-3
+        title: 蝉想（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: bao-wei
+    title: 包围
+    aliases:
+      - 包圍
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 4:26
+      - id: recut
+        title: 包围（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: yu-hua-yuan
+    title: 御花园
+    aliases:
+      - 御花園
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 2:53
+      - id: recut
+        title: 御花园（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: kou-bai-ying-wen-shi-2
+    title: 口白 - 英文诗 2
+    kind: narration
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 0:14
+      - id: recut
+        title: ／／
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: bi-de-yu-lang
+    title: 彼得与狼
+    aliases:
+      - 彼得與狼
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 3:41
+      - id: recut
+        title: 彼得与狼（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: gong-wu
+    title: 共舞
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 3:30
+      - id: recut
+        title: 共舞（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: wu-mian
+    title: 无眠
+    aliases:
+      - 無眠
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 3:46
+      - id: recut
+        title: 无眠（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: kou-bai-ying-wen-shi-3
+    title: 口白 - 英文诗 3
+    kind: narration
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 0:14
+      - id: recut
+        title: ／／／
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: kuang-re
+    title: 狂热
+    aliases:
+      - 狂熱
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 3:26
+      - id: recut
+        title: 狂热（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: shan-dong
+    title: 煽动
+    aliases:
+      - 煽動
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 4:28
+      - id: recut
+        title: 煽动（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: jin-wei-lai
+    title: 近未来
+    aliases:
+      - 近未來
+    versions:
+      - id: "2009"
+        kind: studio
+        albumId: xia-kuang-re
+        releasedAt: 2009-09-11
+        duration: 6:29
+      - id: recut
+        title: 近未来（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+  - id: pian-ke-yong-heng
+    title: 片刻永恒
+    aliases:
+      - 片刻永恆
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 1:33
+      - id: recut
+        title: 片刻永恒（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 1:32
+  - id: xing-fu-e-du
+    title: 幸福额度
+    aliases:
+      - 幸福額度
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:59
+      - id: recut
+        title: 幸福额度（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 5:00
+  - id: ni-bei-xie-zai-wo-de-ge-li
+    title: 你被写在我的歌里
+    aliases:
+      - 你被寫在我的歌裡
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:35
+      - id: recut
+        title: 你被写在我的歌里（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:37
+  - id: ru-guo-ning-jie-jiu-shi-ai
+    title: 如果凝结就是爱
+    aliases:
+      - 如果凝結就是愛
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 5:11
+      - id: recut
+        title: 如果凝结就是爱（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 5:12
+  - id: xi-huan-ji-mo
+    title: 喜欢寂寞
+    aliases:
+      - 喜歡寂寞
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:25
+      - id: recut
+        title: 喜欢寂寞（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:26
+  - id: yan-wo
+    title: 燕窝
+    aliases:
+      - 燕窩
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 5:02
+      - id: recut
+        title: 燕窝（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 5:03
+  - id: jian
+    title: 茧
+    aliases:
+      - 繭
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:01
+      - id: recut
+        title: 茧（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:01
+  - id: dang-wo-men-yi-qi-zou-guo
+    title: 当我们一起走过
+    aliases:
+      - 當我們一起走過
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:45
+      - id: recut
+        title: 当我们一起走过（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:48
+  - id: lang-man-pai
+    title: 浪漫派
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 3:26
+      - id: recut
+        title: 浪漫派（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 3:31
+  - id: kong-zhi-kuang
+    title: 控制狂
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:13
+      - id: recut
+        title: 控制狂（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:11
+  - id: ni-zai-fan-nao-shen-me
+    title: 你在烦恼什么
+    aliases:
+      - 你在煩惱什麼
+    versions:
+      - id: "2011"
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me
+        releasedAt: 2011-11-11
+        duration: 4:35
+      - id: recut
+        title: 你在烦恼什么（苏打绿版）
+        kind: studio
+        albumId: ni-zai-fan-nao-shen-me-recut
+        releasedAt: 2024-01-26
+        duration: 4:45
+      - id: dong-wei-liao-recut-3
+        title: 你在烦恼什么（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: gu-shi
+    title: 故事
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:39
+      - id: recut
+        title: 故事（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: cong-yi-pian-luo-ye-kai-shi
+    title: 从一片落叶开始
+    aliases:
+      - 從一片落葉開始
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 3:34
+      - id: recut
+        title: 从一片落叶开始（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: interlude-1
+    title: Interlude 1
+    kind: interlude
+    versions:
+      - id: "2013"
+        kind: instrumental
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 0:23
+      - id: recut
+        title: ：
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: du-chu-de-shi-hou
+    title: 独处的时候
+    aliases:
+      - 獨處的時候
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:34
+      - id: recut
+        title: 独处的时候（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: wo-hao-xiang-ni
+    title: 我好想你
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 5:26
+      - id: recut
+        title: 我好想你（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: soliloquy-1
+    title: Soliloquy 1
+    kind: narration
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 0:18
+      - id: recut
+        title: ：：
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: tou-xian-de-chi-bang
+    title: 偷闲的翅膀
+    aliases:
+      - 偷閒的翅膀
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:29
+      - id: recut
+        title: 偷闲的翅膀（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: tian-tian-qing-lang
+    title: 天天晴朗
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:17
+      - id: recut
+        title: 天天晴朗（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: soliloquy-2
+    title: Soliloquy 2
+    kind: narration
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 0:24
+      - id: recut
+        title: ：：：
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: shuo-le-zai-jian-yi-hou
+    title: 说了再见以后
+    aliases:
+      - 說了再見以後
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:30
+      - id: recut
+        title: 说了再见以后（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: wo-men-zou-le-yi-guang-nian
+    title: 我们走了一光年
+    aliases:
+      - 我們走了一光年
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 3:34
+      - id: recut
+        title: 我们走了一光年（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: zai-yu-jian
+    title: 再遇见
+    aliases:
+      - 再遇見
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:35
+      - id: recut
+        title: 再遇见（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: interlude-2
+    title: Interlude 2
+    kind: interlude
+    versions:
+      - id: "2013"
+        kind: instrumental
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 0:20
+      - id: recut
+        title: ：：：：
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: shi-sui
+    title: 拾穗
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 3:44
+      - id: recut
+        title: 拾穗（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: ni-xin-li-zui-hou-yi-ge
+    title: 你心里最后一个
+    aliases:
+      - 你心裡最後一個
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 4:20
+      - id: recut
+        title: 你心里最后一个（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+      - id: dong-wei-liao-recut-3
+        title: 你心里最后一个（故事未了版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: xiao-xing-xing
+    title: 小星星
+    versions:
+      - id: "2013"
+        kind: studio
+        albumId: qiu-gu-shu
+        releasedAt: 2013-09-18
+        duration: 6:06
+      - id: recut
+        title: 小星星（苏打绿版）
+        kind: studio
+        albumId: qiu-gu-shu-recut
+        releasedAt: 2024-11-08
+  - id: tong-kuai-de-ai-yan
+    title: 痛快的哀艳
+    aliases:
+      - 痛快的哀艷
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 6:00
+      - id: recut
+        title: 痛快的哀艳（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: dui-sha-ren-kuang-zhi-kong
+    title: 对杀人狂指控
+    aliases:
+      - 對殺人狂指控
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 3:54
+      - id: recut
+        title: 对杀人狂指控（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: di-ping-xian
+    title: 地平线
+    aliases:
+      - 地平線
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 4:16
+      - id: recut
+        title: 地平线（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: silent-track-i
+    title: Silent Track I
+    kind: silence
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 0:05
+      - id: recut
+        title: ：
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: wo-men-bu-dong
+    title: 我们不懂
+    aliases:
+      - 我們不懂
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 5:26
+      - id: recut
+        title: 我们不懂（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: bo-wu-guan
+    title: 博物馆
+    aliases:
+      - 博物館
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 4:33
+      - id: recut
+        title: 博物馆（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: hui-che-nuo-bi-de-meng
+    title: 回车诺比的梦
+    aliases:
+      - 回車諾比的夢
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 3:35
+      - id: recut
+        title: 回车诺比的梦（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: silent-track-ii
+    title: Silent Track II
+    kind: silence
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 0:06
+      - id: recut
+        title: ／
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: xia-yu-de-ye-wan
+    title: 下雨的夜晚
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 4:30
+      - id: recut
+        title: 下雨的夜晚（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: ta-ju-qi-you-shou-dian-ming
+    title: 他举起右手点名
+    aliases:
+      - 他舉起右手點名
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 3:42
+      - id: recut
+        title: 他举起右手点名（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: everyone
+    title: Everyone
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 4:20
+      - id: recut
+        title: Everyone（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: silent-track-iii
+    title: Silent Track III
+    kind: silence
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 0:04
+      - id: recut
+        title: ·
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: qiang-wai-de-feng-jing
+    title: 墙外的风景
+    aliases:
+      - 牆外的風景
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 4:46
+      - id: recut
+        title: 墙外的风景（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: wei-liao
+    title: 未了
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 5:06
+      - id: recut
+        title: 未了（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
+  - id: must-keep-singing
+    title: Must Keep Singing
+    versions:
+      - id: "2015"
+        kind: studio
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+        duration: 6:44
+      - id: recut
+        title: Must Keep Singing（苏打绿版）
+        kind: studio
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18

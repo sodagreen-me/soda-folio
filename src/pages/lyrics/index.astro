@@ -3,36 +3,68 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import EmptyState from '../../components/EmptyState.astro';
 import SongRow from '../../components/SongRow.astro';
 import { DEFAULT_LANG, t } from '../../i18n/ui';
-import { songs } from '../../lib/data';
+import { songs, type SongView } from '../../lib/data';
+import { initialOf, pinyinSortKey } from '../../lib/pinyin';
 
 const lang = DEFAULT_LANG;
+
+const groups = new Map<string, SongView[]>();
+for (const song of songs) {
+  const letter = initialOf(song.title);
+  const list = groups.get(letter) ?? [];
+  list.push(song);
+  groups.set(letter, list);
+}
+
+for (const list of groups.values()) {
+  list.sort((a, b) => pinyinSortKey(a.title).localeCompare(pinyinSortKey(b.title)));
+}
+
+const letters = [...groups.keys()].sort((a, b) => (a === '#' ? 1 : b === '#' ? -1 : a.localeCompare(b)));
 ---
 
 <BaseLayout title={t(lang, 'lyrics.title')}>
   <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
-  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="lyrics.title">
+  <h1
+    class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]"
+    data-i18n="lyrics.title"
+  >
     {t(lang, 'lyrics.title')}
   </h1>
-  <p class="mt-2 text-[12.5px] text-muted" data-i18n="lyrics.intro">
-    {t(lang, 'lyrics.intro')}
-  </p>
+  <p class="mt-2 text-[12.5px] text-muted" data-i18n="lyrics.intro">{t(lang, 'lyrics.intro')}</p>
 
-  <section class="mt-8">
-    {
-      songs.length === 0 ? (
+  {
+    songs.length === 0 ? (
+      <div class="mt-8">
         <EmptyState />
-      ) : (
-        <>
-          <p class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted">
+      </div>
+    ) : (
+      <>
+        <nav
+          class="mt-6 flex flex-wrap gap-x-3 gap-y-1 text-[12.5px] tabular-nums"
+          aria-label={t(lang, 'lyrics.byInitial')}
+        >
+          {letters.map((letter) => (
+            <a href={`#letter-${letter}`} class="text-muted hover:text-brand hover:no-underline">
+              {letter}
+            </a>
+          ))}
+          <span class="ml-auto text-muted">
             {t(lang, 'lyrics.count', { n: songs.length })}
-          </p>
-          <ul class="m-0 list-none border-t border-line p-0">
-            {songs.map((song) => (
-              <SongRow song={song} />
-            ))}
-          </ul>
-        </>
-      )
-    }
-  </section>
+          </span>
+        </nav>
+
+        {letters.map((letter) => (
+          <section id={`letter-${letter}`} class="mt-8 scroll-mt-24">
+            <h2 class="mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">{letter}</h2>
+            <ul class="m-0 list-none border-t border-line p-0">
+              {(groups.get(letter) ?? []).map((song) => (
+                <SongRow song={song} />
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    )
+  }
 </BaseLayout>

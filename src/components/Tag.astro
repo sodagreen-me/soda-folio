@@ -1,0 +1,10 @@
+---
+interface Props {
+  id: string;
+  label: string;
+}
+
+const { id, label } = Astro.props;
+---
+
+<span class:list={['tag', `tag-${id}`]}>{label}</span>

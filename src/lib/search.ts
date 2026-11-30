@@ -6,7 +6,6 @@ import { tokenize } from './tokenize';
 export interface SearchDoc {
   id: string;
   title: string;
-  titleEn: string;
   aliases: string;
   folio: string;
   pinyin: string;
@@ -16,10 +15,10 @@ export interface SearchDoc {
 }
 
 export const searchOptions = {
-  fields: ['title', 'titleEn', 'aliases', 'pinyin', 'initials', 'lyrics'],
-  storeFields: ['title', 'titleEn', 'folio', 'url'],
+  fields: ['title', 'aliases', 'pinyin', 'initials', 'lyrics'],
+  storeFields: ['title', 'folio', 'url'],
   searchOptions: {
-    boost: { title: 4, titleEn: 2, aliases: 2, pinyin: 3, initials: 3 },
+    boost: { title: 4, aliases: 2, pinyin: 3, initials: 3 },
     prefix: true,
     fuzzy: 0.2,
   },
@@ -33,7 +32,7 @@ function lyricsText(stanzas: readonly (readonly string[])[] | undefined): string
 
 export function searchDocs(): SearchDoc[] {
   return songs.map((song) => {
-    const titles = [song.title, song.titleEn ?? '', ...song.aliases].filter(Boolean);
+    const titles = [song.title, ...song.aliases].filter(Boolean);
     const lyrics = song.versions
       .flatMap((version) =>
         (version.lyrics ?? []).map((sheet) => lyricsText(sheet.stanzas)),
@@ -43,7 +42,6 @@ export function searchDocs(): SearchDoc[] {
     return {
       id: song.id,
       title: song.title,
-      titleEn: song.titleEn ?? '',
       aliases: song.aliases.join(' '),
       folio: song.folio,
       pinyin: pinyin(titles.join(' '), { toneType: 'none', type: 'array' }).join(''),

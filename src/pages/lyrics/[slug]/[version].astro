@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SongArticle from '../../../components/SongArticle.astro';
-import { songs, type SongView, type VersionView } from '../../../lib/data';
+import { displayTitle, songs, type SongView, type VersionView } from '../../../lib/data';
 
 export function getStaticPaths() {
   return songs.flatMap((song) =>
@@ -23,6 +23,6 @@ const { song, version } = Astro.props;
 const label = version.label ?? version.releasedAt ?? version.id;
 ---
 
-<BaseLayout title={`${song.title} · ${label}`} description={`${song.title} ${label} 歌词`}>
+<BaseLayout title={displayTitle(song, version)} description={`${song.title} ${label} 歌词`}>
   <SongArticle song={song} version={version} />
 </BaseLayout>

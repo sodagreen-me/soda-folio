@@ -95,6 +95,7 @@ songs:
 albums:
   - id: xiao-yu-zhou
     title: 小宇宙
+    artist: 苏打绿          # 缺省即苏打绿；鱼丁糸/吴青峰的作品写这里
     kind: studio              # studio | live | compilation | single | ep | recut
     releasedAt: "2006"
     note: ""                  # 可选，页面上的一段说明
@@ -102,6 +103,11 @@ albums:
       - songId: xiao-yu-zhou
       - songId: xiao-qing-ge
         versionId: "2006"     # 可选，省略则取该作品的第一个版本
+
+      # 非歌曲轨道：四季专辑里的间奏/口白/静音，标题照原作（就是标点）
+      - title: "・"
+        track: interlude       # interlude | narration | silence
+        duration: "1:03"
 ```
 
 ### setlists.yaml
@@ -129,11 +135,114 @@ setlists:
 选择会记在浏览器本地，换页后保持。同一来源可以有多份不同 `script` 的稿子，
 页面按站点默认字形（简体）取用，取不到就用第一份。
 
+### 同一首歌出现在多张专辑
+
+原专和复刻收录同一首作品，用版本区分即可——专辑的曲目里写 `versionId`，指向该专辑实际使用的那次录音：
+
+```yaml
+# albums.yaml
+- id: yuan            # 2006 原专
+  tracks:
+    - songId: xiao-yu-zhou
+      versionId: orig
+
+- id: fuke            # 2022 复刻
+  tracks:
+    - songId: xiao-yu-zhou
+      versionId: recut
+    - songId: xiao-yu-zhou
+      versionId: live   # 同一张专辑也可以收同曲的另一个版本
+```
+
+- 作品共用一个页面「同一首歌」，不同录音各有地址：`/lyrics/xiao-yu-zhou`（第一个版本）、`/lyrics/xiao-yu-zhou/recut`。
+- 从专辑页点进去，落到的是**该专辑使用的那一版**，不会跳到原版。
+- 作品页顶部版本标签可在各录音间跳转；底部「收录于」列出所有收录它的专辑；「同专辑」也按各自的版本链接。
+
+> 版本 id（`orig` / `recut`）只要求在同一作品内唯一，不同作品可以重名。
+
+### 版本标题（复刻版）
+
+同一首歌在不同录音里可以显示不同标题：版本上写 `title` 即可，不写就用作品标题。
+
+```yaml
+versions:
+  - id: orig
+    title: 小宇宙            # 可选，缺省用 song.title
+  - id: recut
+    title: 小宇宙（苏打绿版）  # 复刻版统一带（苏打绿版）后缀
+```
+
+### 非歌曲轨道
+
+四季专辑里有 12 条不是歌的轨道（春的 `・`、夏的 `/`、秋的 `:`、冬的 `:` `/` `.`），
+它们是乐队用标点做的间奏/口白/静音。写法是 `title` + `track` + `duration`：
+
+- 出现在专辑曲目表里，占原来的轨位，不生成页面、不进歌词索引、不占编号。
+- `track` 取 `interlude`（间奏）、`narration`（口白）、`silence`（静音）。
+
+> 四季专辑的 12 条已经**作为作品编号**（`kind: interlude|narration|silence`），
+> 标题用原始专辑名，复刻版接入时用 `version.title` 改成全角标点：
+>
+> | 原版标题 | 复刻版标题 |
+> | --- | --- |
+> | 配乐1 | `·` |
+> | 配乐2 | `··` |
+> | 口白 - 英文诗 1 / 2 / 3 | `／` / `／／` / `／／／` |
+> | Interlude 1 | `：` |
+> | Soliloquy 1 | `：：` |
+> | Soliloquy 2 | `：：：` |
+> | Interlude 2 | `：：：：` |
+> | Silent Track I / II / III | `：` / `／` / `·` |
+>
+> 标点一律全角，且中间不留空格。
+
+### 多碟专辑
+
+曲目有 `disc` 字段（默认 1）。专辑页按碟分组，**编号在碟内重新起算**，碟数大于 1 时显示 `CD 1` / `CD 2`。
+
+```yaml
+tracks:
+  - songId: xiao-yu-zhou
+    disc: 1
+  - title: "第二乐章 慢板"     # 非歌曲轨道
+    track: instrumental
+    duration: "4:47"
+    disc: 2
+```
+
+### 复刻与待补充曲目
+
+10 张复刻（`kind: recut`）已接入，CD1 逐位对应原版专辑，自动生成带 `（苏打绿版）` 的版本标题。
+
+附赠碟里**还没有入库的曲目**用 `pending` 占位，先给死链，等录入后链接自然就通：
+
+```yaml
+tracks:
+  - songId: wo-de-wei-lai-bu-shi-meng   # 未来的作品 id
+    title: 我的未来不是梦（Live In Summer）
+    pending: true
+    duration: "4:02"
+```
+
+`pending` 曲目：有链接（当前 404）、不进歌词索引、不占编号、不参与完整性校验。
+目前共 109 条待补充。
+
 ### 编号规则
 
 - `F.001` 起，按 `songs.yaml` 的顺序生成，**不手写**；调整顺序即调整编号。
 - 版本字母 `a/b/c` 按 `versions` 顺序生成。
 - 构建时会交叉校验：作品 id 唯一、专辑曲目引用存在、版本引用存在、演出引用存在。
+
+## 页面上的小功能
+
+- 歌词索引：按拼音首字母分组，**组内按完整拼音排序**；每行带「苏打绿」标签（绿色），用于之后区分其他演唱者。
+- 专辑索引：**先按演唱者分组**（苏打绿 → 鱼丁糸 → 吴青峰 → 其他），组内按发行时间倒序、日期精确到日；类型标签跟在专辑名后面，带色：
+  `ALBUM`（蓝墨）、`复刻`（琥珀，复刻专辑同时带 `ALBUM` + `复刻`）、`LIVE`（砖红）、`SINGLE`（靛蓝）、`EP`（紫）、`COMPILATION`（青灰）。
+- 站内不显示英文译名，标题只用作品本名。
+
+- 歌词索引按拼音首字母分组，顶部有 A–Z 跳转。
+- 歌词页右上角：分享歌词（复制当前版本的正文 + 编号 + 链接）、字号三档（小/中/大，记在本地）。
+- 歌词来源（歌词本/流媒体）与字号、主题一起存在 localStorage。
 
 ## 一些约定
 

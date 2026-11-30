@@ -99,9 +99,94 @@
     margin-bottom: 0;
   }
 
+  /* 字号三档：挂在属性上，避免与基础字号互相覆盖 */
+  [data-lyrics-size="s"] .lyrics {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  [data-lyrics-size="m"] .lyrics {
+    font-size: 16.5px;
+  }
+
+  [data-lyrics-size="l"] .lyrics {
+    font-size: 18.5px;
+    line-height: 1.85;
+  }
+
+  /* 标签：跟在名字后面的小色块 */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 0.42em;
+    border-radius: 3px;
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+
+  .tag-artist {
+    background: rgba(24, 121, 78, 0.1);
+    color: #18794e;
+  }
+
+  .tag-album {
+    background: rgba(47, 72, 88, 0.11);
+    color: #2f4858;
+  }
+
+  .tag-recut {
+    background: rgba(168, 116, 26, 0.13);
+    color: #7a5410;
+  }
+
+  .tag-live {
+    background: rgba(180, 69, 53, 0.11);
+    color: #9c3b2e;
+  }
+
+  .tag-single {
+    background: rgba(46, 110, 142, 0.11);
+    color: #2c6480;
+  }
+
+  .tag-ep {
+    background: rgba(107, 91, 123, 0.11);
+    color: #5e4f6e;
+  }
+
+  .tag-compilation {
+    background: rgba(92, 122, 131, 0.11);
+    color: #4e6a72;
+  }
+
+  [data-theme="dark"] .tag-artist { background: rgba(61, 190, 132, 0.16); color: #7fd9ac; }
+  [data-theme="dark"] .tag-album { background: rgba(133, 170, 190, 0.16); color: #a9c6d4; }
+  [data-theme="dark"] .tag-recut { background: rgba(217, 164, 65, 0.18); color: #e0b463; }
+  [data-theme="dark"] .tag-live { background: rgba(224, 122, 106, 0.16); color: #e89a8c; }
+  [data-theme="dark"] .tag-single { background: rgba(127, 178, 201, 0.16); color: #9ac4d6; }
+  [data-theme="dark"] .tag-ep { background: rgba(185, 169, 201, 0.16); color: #c9bbd8; }
+  [data-theme="dark"] .tag-compilation { background: rgba(159, 184, 191, 0.16); color: #b7ccd2; }
+
   @media (max-width: 560px) {
     .lyrics {
       font-size: 16px;
+    }
+
+    [data-lyrics-size="s"] .lyrics {
+      font-size: 14.5px;
+    }
+
+    [data-lyrics-size="m"] .lyrics {
+      font-size: 16px;
+    }
+
+    [data-lyrics-size="l"] .lyrics {
+      font-size: 18px;
     }
   }
 }

@@ -7,7 +7,9 @@ import { dominantLyricist, spectrumRows } from '../lib/data';
 const lang = DEFAULT_LANG;
 const rows = spectrumRows();
 const major = dominantLyricist();
-const majorLabel = major ? `${major} 作词` : t(lang, 'spectrum.legendMajor');
+// 没有署名数据时不编造图例，只画密度
+const majorLabel = major ? `${major} 作词` : undefined;
+const otherLabel = major ? t(lang, 'spectrum.legendOther') : undefined;
 ---
 
 <BaseLayout title={t(lang, 'spectrum.title')}>
@@ -23,8 +25,15 @@ const majorLabel = major ? `${major} 作词` : t(lang, 'spectrum.legendMajor');
     <Spectrum
       rows={rows}
       majorLabel={majorLabel}
-      otherLabel={t(lang, 'spectrum.legendOther')}
+      otherLabel={otherLabel}
       emptyText={t(lang, 'spectrum.empty')}
     />
+    {
+      !major && rows.length > 0 && (
+        <p class="mt-3 text-xs leading-relaxed text-muted" data-i18n="spectrum.noCredits">
+          {t(lang, 'spectrum.noCredits')}
+        </p>
+      )
+    }
   </section>
 </BaseLayout>

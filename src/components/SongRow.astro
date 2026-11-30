@@ -1,4 +1,5 @@
 ---
+import Tag from './Tag.astro';
 import type { SongView } from '../lib/data';
 
 interface Props {
@@ -17,7 +18,7 @@ const year = song.primary.releasedAt?.slice(0, 4) ?? '';
     <span class="w-8 shrink-0 text-xs tabular-nums text-muted">{song.folio.slice(2)}</span>
     <span class="min-w-0 flex-1">
       {song.title}
-      {song.titleEn && <em class="ml-2 text-[13px] not-italic text-muted">{song.titleEn}</em>}
+      <span class="ml-2 inline-block align-[0.15em]"><Tag id="artist" label={song.artist} /></span>
     </span>
     <span class="shrink-0 text-[11.5px] tabular-nums text-muted">{year}</span>
   </a>

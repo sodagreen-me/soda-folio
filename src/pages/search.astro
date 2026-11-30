@@ -42,10 +42,10 @@ const lang = DEFAULT_LANG;
   import MiniSearch from 'minisearch';
   import { tokenize } from '../lib/tokenize';
 
-  const FIELDS = ['title', 'titleEn', 'aliases', 'pinyin', 'initials', 'lyrics'];
-  const STORED = ['title', 'titleEn', 'folio', 'url'];
+  const FIELDS = ['title', 'aliases', 'pinyin', 'initials', 'lyrics'];
+  const STORED = ['title', 'folio', 'url'];
 
-  type Hit = { url: string; title: string; titleEn?: string; folio?: string };
+  type Hit = { url: string; title: string; folio?: string };
 
   const form = document.getElementById('search-form');
   const input = document.getElementById('q') as HTMLInputElement | null;
@@ -86,13 +86,6 @@ const lang = DEFAULT_LANG;
       title.className = 'min-w-0 flex-1';
       title.textContent = hit.title;
 
-      if (hit.titleEn) {
-        const en = document.createElement('em');
-        en.className = 'ml-2 text-[13px] not-italic text-muted';
-        en.textContent = hit.titleEn;
-        title.appendChild(en);
-      }
-
       a.append(folio, title);
       li.appendChild(a);
       list.appendChild(li);
@@ -114,7 +107,7 @@ const lang = DEFAULT_LANG;
     const hits = index.search(value, {
       prefix: true,
       fuzzy: 0.2,
-      boost: { title: 4, titleEn: 2, aliases: 2, pinyin: 3, initials: 3 },
+      boost: { title: 4, aliases: 2, pinyin: 3, initials: 3 },
     }) as unknown as Hit[];
 
     hint.classList.add('hidden');
