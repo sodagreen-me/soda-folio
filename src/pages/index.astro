@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EmptyState from '../components/EmptyState.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+import { recentVersions, stats } from '../lib/data';
+
+const lang = DEFAULT_LANG;
+
+const entries = [
+  { href: '/lyrics', key: 'nav.lyrics' as const, count: stats.songs },
+  { href: '/albums', key: 'nav.albums' as const, count: stats.albums },
+  { href: '/setlists', key: 'nav.setlists' as const, count: stats.setlists },
+  { href: '/spectrum', key: 'nav.spectrum' as const, count: 0 },
+  { href: '/stats', key: 'nav.stats' as const, count: 0 },
+  { href: '/about', key: 'nav.about' as const, count: 0 },
+];
+
+const recent = recentVersions(5);
+---
+
+<BaseLayout>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]">
+    苏打绿<span class="ml-2 align-[0.3em] font-sans text-xs font-normal tracking-[0.14em] text-muted uppercase"
+      >Sodagreen</span
+    >
+  </h1>
+  <p class="mt-3 max-w-[34em] text-[15px] leading-[1.85] text-muted">
+    {t(lang, 'site.tagline')}
+  </p>
+
+  <form action="/search" method="get" class="mt-6 flex h-10 items-center gap-2 rounded-lg border border-line px-3 focus-within:border-brand">
+    <input
+      type="search"
+      name="q"
+      class="min-w-0 flex-1 border-0 bg-transparent text-[14.5px] text-ink outline-none"
+      placeholder={t(lang, 'search.placeholder')}
+      data-i18n-placeholder="search.placeholder"
+      aria-label={t(lang, 'search.label')}
+    />
+    <span class="rounded border border-line px-1.5 text-[11px] text-muted">/</span>
+  </form>
+
+  <section class="mt-10">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="home.entries">
+      {t(lang, 'home.entries')}
+    </h2>
+    <ul class="m-0 list-none border-t border-line p-0">
+      {
+        entries.map((entry) => (
+          <li class="border-b border-line">
+            <a
+              href={entry.href}
+              class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+            >
+              <span class="flex-1" data-i18n={entry.key}>
+                {t(lang, entry.key)}
+              </span>
+              {entry.count > 0 && (
+                <span class="text-[11.5px] tabular-nums text-muted">{entry.count}</span>
+              )}
+              <span class="text-[13px] text-muted">→</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="mt-10">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="home.recent">
+      {t(lang, 'home.recent')}
+    </h2>
+    {
+      recent.length === 0 ? (
+        <EmptyState />
+      ) : (
+        <ul class="m-0 list-none border-t border-line p-0">
+          {recent.map((version) => (
+            <li class="border-b border-line">
+              <a
+                href={`/lyrics/${version.songId}`}
+                class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+              >
+                <span class="flex-1">{version.songTitle}</span>
+                <span class="text-[11.5px] tabular-nums text-muted">{version.releasedAt}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+
+  <section class="mt-10">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="home.about">
+      {t(lang, 'home.about')}
+    </h2>
+    <p class="m-0 max-w-[34em] text-sm leading-[1.85] text-muted" data-i18n="home.aboutText">
+      {t(lang, 'home.aboutText')}
+    </p>
+  </section>
+</BaseLayout>

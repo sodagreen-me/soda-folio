@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EmptyState from '../../components/EmptyState.astro';
+import SongRow from '../../components/SongRow.astro';
+import { DEFAULT_LANG, t } from '../../i18n/ui';
+import { songs } from '../../lib/data';
+
+const lang = DEFAULT_LANG;
+---
+
+<BaseLayout title={t(lang, 'lyrics.title')}>
+  <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="lyrics.title">
+    {t(lang, 'lyrics.title')}
+  </h1>
+  <p class="mt-2 text-[12.5px] text-muted" data-i18n="lyrics.intro">
+    {t(lang, 'lyrics.intro')}
+  </p>
+
+  <section class="mt-8">
+    {
+      songs.length === 0 ? (
+        <EmptyState />
+      ) : (
+        <>
+          <p class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted">
+            {t(lang, 'lyrics.count', { n: songs.length })}
+          </p>
+          <ul class="m-0 list-none border-t border-line p-0">
+            {songs.map((song) => (
+              <SongRow song={song} />
+            ))}
+          </ul>
+        </>
+      )
+    }
+  </section>
+</BaseLayout>

@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+import { stats } from '../lib/data';
+
+const lang = DEFAULT_LANG;
+const items = [
+  { key: 'stats.songs' as const, value: stats.songs },
+  { key: 'stats.albums' as const, value: stats.albums },
+  { key: 'stats.setlists' as const, value: stats.setlists },
+  { key: 'stats.versions' as const, value: stats.versions },
+];
+---
+
+<BaseLayout title={t(lang, 'stats.title')}>
+  <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="stats.title">
+    {t(lang, 'stats.title')}
+  </h1>
+  <p class="mt-2 text-[12.5px] text-muted" data-i18n="stats.intro">
+    {t(lang, 'stats.intro')}
+  </p>
+
+  <dl class="mt-8 grid grid-cols-2 gap-px border border-line bg-line sm:grid-cols-4">
+    {
+      items.map((item) => (
+        <div class="bg-paper px-4 py-5">
+          <dt class="text-[11px] tracking-[0.16em] text-muted uppercase" data-i18n={item.key}>
+            {t(lang, item.key)}
+          </dt>
+          <dd class="mt-1 m-0 font-serif text-[28px] leading-none tabular-nums">{item.value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+</BaseLayout>

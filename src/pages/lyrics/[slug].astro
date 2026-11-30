@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SongArticle from '../../components/SongArticle.astro';
+import { songs, type SongView } from '../../lib/data';
+
+export function getStaticPaths() {
+  return songs.map((song) => ({
+    params: { slug: song.id },
+    props: { song },
+  }));
+}
+
+interface Props {
+  song: SongView;
+}
+
+const { song } = Astro.props;
+---
+
+<BaseLayout title={song.title} description={`${song.title} 歌词`}>
+  <SongArticle song={song} version={song.primary} />
+</BaseLayout>

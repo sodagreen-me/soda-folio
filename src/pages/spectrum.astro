@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Spectrum from '../components/Spectrum.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+import { dominantLyricist, spectrumRows } from '../lib/data';
+
+const lang = DEFAULT_LANG;
+const rows = spectrumRows();
+const major = dominantLyricist();
+const majorLabel = major ? `${major} 作词` : t(lang, 'spectrum.legendMajor');
+---
+
+<BaseLayout title={t(lang, 'spectrum.title')}>
+  <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="spectrum.title">
+    {t(lang, 'spectrum.title')}
+  </h1>
+  <p class="mt-2 max-w-[34em] text-[12.5px] leading-[1.8] text-muted" data-i18n="spectrum.intro">
+    {t(lang, 'spectrum.intro')}
+  </p>
+
+  <section class="mt-8">
+    <Spectrum
+      rows={rows}
+      majorLabel={majorLabel}
+      otherLabel={t(lang, 'spectrum.legendOther')}
+      emptyText={t(lang, 'spectrum.empty')}
+    />
+  </section>
+</BaseLayout>

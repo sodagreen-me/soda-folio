@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* — 设计变量：颜色只用于链接、当前项、标签与图表例外 — */
+:root {
+  --paper: #fbfcfb;
+  --ink: #1f2422;
+  --surface: #f2f5f3;
+  --line: #e1e6e3;
+  --muted: #67716c;
+  --brand: #18794e;
+  --brand-soft: rgba(24, 121, 78, 0.075);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: #131614;
+  --ink: #e7eae8;
+  --surface: #1a1e1c;
+  --line: #2b312e;
+  --muted: #98a29c;
+  --brand: #3dbe84;
+  --brand-soft: rgba(61, 190, 132, 0.12);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Noto Serif TC", "Noto Serif SC", "Songti SC", "STSong", serif;
+  --font-brand: "Space Grotesk", var(--font-sans);
+  --font-kai: "LXGW WenKai", "Kaiti SC", "Kaiti TC", serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 72px;
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--brand);
+    text-underline-offset: 2px;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--brand-soft);
+  }
+}
+
+@layer components {
+  /* 版心：768px 单栏 */
+  .wrap {
+    width: 100%;
+    max-width: 768px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+
+  /* 歌词正文 */
+  .lyrics {
+    max-width: 33em;
+    font-size: 16.5px;
+    line-height: 1.95;
+  }
+
+  .lyrics p {
+    margin: 0 0 1.25em;
+  }
+
+  .lyrics p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 560px) {
+    .lyrics {
+      font-size: 16px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

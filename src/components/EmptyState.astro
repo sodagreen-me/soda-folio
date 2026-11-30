@@ -1,0 +1,21 @@
+---
+interface Props {
+  text?: string;
+  hint?: string;
+}
+
+const { text, hint } = Astro.props;
+---
+
+<div class="rounded-lg border border-dashed border-line px-5 py-10 text-center">
+  <p class="m-0 text-sm text-muted" {...(text ? {} : { 'data-i18n': 'empty.default' })}>
+    {text ?? '尚未录入。'}
+  </p>
+  {
+    hint && (
+      <p class="mt-1.5 text-xs text-muted/80" data-i18n="empty.dataHint">
+        {hint}
+      </p>
+    )
+  }
+</div>

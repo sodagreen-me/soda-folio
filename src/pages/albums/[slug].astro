@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EmptyState from '../../components/EmptyState.astro';
+import Meta from '../../components/Meta.astro';
+import { DEFAULT_LANG, t } from '../../i18n/ui';
+import { albumTracks, albums, type Album } from '../../lib/data';
+
+export function getStaticPaths() {
+  return albums.map((album) => ({
+    params: { slug: album.id },
+    props: { album },
+  }));
+}
+
+interface Props {
+  album: Album;
+}
+
+const { album } = Astro.props;
+const lang = DEFAULT_LANG;
+const tracks = albumTracks(album);
+
+const rows = [
+  { labelKey: 'album.date' as const, value: album.releasedAt },
+  { labelKey: 'album.kind' as const, valueKey: `kind.${album.kind}` as const },
+];
+---
+
+<BaseLayout title={album.title} description={`${album.title} 曲目`}>
+  <p class="mt-6 mb-3.5 text-xs text-muted">
+    <a href="/albums" class="text-muted hover:text-brand" data-i18n="nav.albums">
+      {t(lang, 'nav.albums')}
+    </a>
+  </p>
+
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
+    {album.title}
+    {album.titleEn && (
+      <span
+        class="ml-2.5 align-[0.3em] font-sans text-xs font-normal tracking-[0.14em] whitespace-nowrap text-muted uppercase"
+      >
+        {album.titleEn}
+      </span>
+    )}
+  </h1>
+
+  <div class="mt-2 flex flex-wrap gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
+    <span class="tabular-nums">{album.releasedAt.slice(0, 4)}</span>
+    <span>{t(lang, `kind.${album.kind}`)}</span>
+    {tracks.length > 0 && <span>{t(lang, 'album.trackCount', { n: tracks.length })}</span>}
+  </div>
+
+  {
+    album.note && (
+      <p class="mt-4 max-w-[34em] text-[15px] leading-[1.85] text-muted">{album.note}</p>
+    )
+  }
+
+  <section class="mt-8">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="albums.tracks">
+      {t(lang, 'albums.tracks')}
+    </h2>
+    {
+      tracks.length === 0 ? (
+        <EmptyState />
+      ) : (
+        <ul class="m-0 list-none border-t border-line p-0">
+          {tracks.map((track, index) => (
+            <li class="border-b border-line">
+              <a
+                href={`/lyrics/${track.song.id}`}
+                class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+              >
+                <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <span class="min-w-0 flex-1">
+                  {track.song.title}
+                  {track.song.titleEn && (
+                    <em class="ml-2 text-[13px] not-italic text-muted">{track.song.titleEn}</em>
+                  )}
+                </span>
+                <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
+                  {track.song.folio}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+
+  <Meta rows={rows} />
+</BaseLayout>

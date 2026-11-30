@@ -1,0 +1,3 @@
+# 演出歌单
+# entries 里用 songId 引用作品；翻唱或未收录曲目用 title 直接写。
+setlists: []

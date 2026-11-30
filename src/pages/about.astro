@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+
+const lang = DEFAULT_LANG;
+---
+
+<BaseLayout title={t(lang, 'about.title')}>
+  <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="about.title">
+    {t(lang, 'about.title')}
+  </h1>
+
+  <section class="mt-9">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="about.about">
+      {t(lang, 'about.about')}
+    </h2>
+    <p class="m-0 max-w-[34em] text-sm leading-[1.85]" data-i18n="home.aboutText">
+      {t(lang, 'home.aboutText')}
+    </p>
+  </section>
+
+  <section class="mt-8">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="about.data">
+      {t(lang, 'about.data')}
+    </h2>
+    <p class="m-0 max-w-[34em] text-sm leading-[1.85]" data-i18n="about.dataText">
+      {t(lang, 'about.dataText')}
+    </p>
+  </section>
+
+  <section class="mt-8">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted">
+      仓库
+    </h2>
+    <p class="m-0 text-sm leading-[1.85]">
+      <a href="https://github.com/sodagreen-me/soda-folio" rel="noopener noreferrer" target="_blank"
+        >github.com/sodagreen-me/soda-folio</a
+      >
+    </p>
+  </section>
+</BaseLayout>

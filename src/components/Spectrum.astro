@@ -1,0 +1,141 @@
+---
+import { scaleBand } from 'd3-scale';
+import EmptyState from './EmptyState.astro';
+
+export interface SpectrumMark {
+  major: boolean;
+  label: string;
+}
+
+export interface SpectrumRow {
+  title: string;
+  year: string;
+  marks: SpectrumMark[];
+}
+
+interface Props {
+  rows: SpectrumRow[];
+  majorLabel: string;
+  otherLabel: string;
+  emptyText?: string;
+}
+
+const { rows, majorLabel, otherLabel, emptyText } = Astro.props;
+
+const WIDTH = 728;
+const GUTTER = 104;
+const ROW_H = 22;
+const BAR_H = 10;
+const MAX_CELL = 17;
+const MIN_BAR = 2;
+
+const total = rows.reduce((sum, row) => sum + row.marks.length, 0);
+const maxMarks = Math.max(1, ...rows.map((row) => row.marks.length));
+const height = rows.length * ROW_H + 8;
+const cell = Math.min(MAX_CELL, (WIDTH - GUTTER) / maxMarks);
+
+// d3-scale 只负责行的纵向分带，横向是固定格宽
+const yBand = scaleBand<number>()
+  .domain(rows.map((_, index) => index))
+  .range([0, rows.length * ROW_H])
+  .paddingInner(0.16);
+
+const lanes = rows.map((row, index) => ({
+  title: row.title,
+  year: row.year,
+  y: yBand(index) ?? index * ROW_H,
+}));
+
+const bars = rows.flatMap((row, rowIndex) =>
+  row.marks.map((mark, markIndex) => ({
+    key: `${rowIndex}-${markIndex}`,
+    x: GUTTER + markIndex * cell,
+    y: (yBand(rowIndex) ?? rowIndex * ROW_H) + 2,
+    width: Math.max(cell - 3, MIN_BAR),
+    major: mark.major,
+    label: mark.label,
+  })),
+);
+---
+
+{
+  total === 0 ? (
+    <EmptyState text={emptyText} />
+  ) : (
+    <figure class="m-0">
+      <div class="overflow-x-auto pb-1">
+        <svg
+          class="block h-auto w-full max-sm:min-w-[620px]"
+          viewBox={`0 0 ${WIDTH} ${height}`}
+          role="img"
+          aria-label={`${majorLabel} / ${otherLabel}`}
+        >
+          {lanes.map((lane) => (
+            <g>
+              <text x="0" y={lane.y + BAR_H - 1} class="spec-label">
+                {lane.title}
+              </text>
+              <text
+                x={GUTTER - 20}
+                y={lane.y + BAR_H - 1}
+                text-anchor="end"
+                class="spec-label"
+              >
+                {lane.year}
+              </text>
+              <line
+                x1="0"
+                y1={lane.y + BAR_H + 4}
+                x2={WIDTH}
+                y2={lane.y + BAR_H + 4}
+                class="spec-rule"
+              />
+            </g>
+          ))}
+          {bars.map((bar) => (
+            <rect
+              x={bar.x}
+              y={bar.y}
+              width={bar.width}
+              height={BAR_H}
+              rx="1"
+              class={bar.major ? 'spec-major' : 'spec-other'}
+            >
+              <title>{bar.label}</title>
+            </rect>
+          ))}
+        </svg>
+      </div>
+      <figcaption class="mt-2.5 text-xs text-muted">
+        <span class="mr-4 inline-flex items-center gap-1.5">
+          <i class="inline-block size-2.5 rounded-[2px] bg-ink/60"></i>{majorLabel}
+        </span>
+        <span class="inline-flex items-center gap-1.5">
+          <i class="inline-block size-2.5 rounded-[2px] bg-brand"></i>{otherLabel}
+        </span>
+      </figcaption>
+    </figure>
+  )
+}
+
+<style>
+  .spec-label {
+    font-family: var(--font-sans);
+    font-size: 9.5px;
+    fill: var(--muted);
+  }
+
+  .spec-rule {
+    stroke: var(--line);
+    stroke-width: 1;
+  }
+
+  .spec-major {
+    fill: var(--ink);
+    opacity: 0.62;
+  }
+
+  .spec-other {
+    fill: var(--brand);
+  }
+</style>

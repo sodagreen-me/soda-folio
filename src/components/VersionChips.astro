@@ -1,0 +1,36 @@
+---
+import type { SongView } from '../lib/data';
+
+interface Props {
+  song: SongView;
+  currentId: string;
+  basePath: string;
+}
+
+const { song, currentId, basePath } = Astro.props;
+
+const hrefFor = (id: string) =>
+  song.primary.id === id ? basePath : `${basePath}/${id}`;
+---
+
+<ul class="mt-4 flex flex-wrap gap-2 p-0 text-[13px]">
+  {
+    song.versions.map((version) => (
+      <li class="list-none">
+        <a
+          href={hrefFor(version.id)}
+          class:list={[
+            'inline-flex items-baseline gap-[7px] rounded-md border px-2.5 py-[3px] whitespace-nowrap hover:no-underline',
+            version.id === currentId
+              ? 'border-brand bg-brand-soft text-brand'
+              : 'border-line text-muted hover:border-brand hover:text-brand',
+          ]}
+          aria-current={version.id === currentId ? 'true' : undefined}
+        >
+          <span>{version.label ?? version.releasedAt ?? version.id}</span>
+          <span class="text-[11px] opacity-75">{version.letter}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>

@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EmptyState from '../../components/EmptyState.astro';
+import Meta from '../../components/Meta.astro';
+import { DEFAULT_LANG, t } from '../../i18n/ui';
+import { setlistEntries, setlists, type Setlist } from '../../lib/data';
+
+export function getStaticPaths() {
+  return setlists.map((setlist) => ({
+    params: { slug: setlist.id },
+    props: { setlist },
+  }));
+}
+
+interface Props {
+  setlist: Setlist;
+}
+
+const { setlist } = Astro.props;
+const lang = DEFAULT_LANG;
+const entries = setlistEntries(setlist);
+
+const rows = [
+  { labelKey: 'setlist.date' as const, value: setlist.date },
+  { labelKey: 'setlist.venue' as const, value: [setlist.city, setlist.venue].filter(Boolean).join(' · ') },
+  { labelKey: 'setlist.tour' as const, value: setlist.tour },
+];
+---
+
+<BaseLayout title={`${setlist.date} ${setlist.city ?? ''}`.trim()}>
+  <p class="mt-6 mb-3.5 text-xs text-muted">
+    <a href="/setlists" class="text-muted hover:text-brand" data-i18n="nav.setlists">
+      {t(lang, 'nav.setlists')}
+    </a>
+  </p>
+
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
+    {setlist.date}
+    {setlist.city && <span class="ml-2.5 text-[15px] font-normal text-muted">{setlist.city}</span>}
+  </h1>
+
+  {
+    setlist.note && (
+      <p class="mt-3 max-w-[34em] text-[15px] leading-[1.85] text-muted">{setlist.note}</p>
+    )
+  }
+
+  <section class="mt-8">
+    <h2 class="mb-2 text-[13px] font-semibold tracking-[0.04em] text-muted" data-i18n="setlists.songs">
+      {t(lang, 'setlists.songs')}
+    </h2>
+    {
+      entries.length === 0 ? (
+        <EmptyState />
+      ) : (
+        <ol class="m-0 list-none border-t border-line p-0">
+          {entries.map((entry, index) => (
+            <li class="flex items-baseline gap-3.5 border-b border-line px-1 py-3">
+              <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <span class="min-w-0 flex-1">
+                {entry.song ? (
+                  <a href={`/lyrics/${entry.song.id}`} class="text-ink hover:text-brand">
+                    {entry.song.title}
+                  </a>
+                ) : (
+                  <span class="text-ink">{entry.title}</span>
+                )}
+                {entry.note && <span class="ml-2 text-[12.5px] text-muted">{entry.note}</span>}
+              </span>
+            </li>
+          ))}
+        </ol>
+      )
+    }
+  </section>
+
+  <Meta rows={rows} />
+</BaseLayout>

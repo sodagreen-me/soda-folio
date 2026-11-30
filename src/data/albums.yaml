@@ -1,0 +1,3 @@
+# 专辑
+# tracks 里引用 songs.yaml 的 id；versionId 可省略（取该作品第一个版本）。
+albums: []

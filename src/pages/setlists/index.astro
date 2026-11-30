@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EmptyState from '../../components/EmptyState.astro';
+import { DEFAULT_LANG, t } from '../../i18n/ui';
+import { setlists } from '../../lib/data';
+
+const lang = DEFAULT_LANG;
+---
+
+<BaseLayout title={t(lang, 'setlists.title')}>
+  <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
+  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="setlists.title">
+    {t(lang, 'setlists.title')}
+  </h1>
+  <p class="mt-2 text-[12.5px] text-muted" data-i18n="setlists.intro">
+    {t(lang, 'setlists.intro')}
+  </p>
+
+  <section class="mt-8">
+    {
+      setlists.length === 0 ? (
+        <EmptyState />
+      ) : (
+        <ul class="m-0 list-none border-t border-line p-0">
+          {setlists.map((setlist) => (
+            <li class="border-b border-line">
+              <a
+                href={`/setlists/${setlist.id}`}
+                class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
+              >
+                <span class="w-[6.5rem] shrink-0 text-xs tabular-nums text-muted">
+                  {setlist.date}
+                </span>
+                <span class="min-w-0 flex-1">
+                  {[setlist.city, setlist.venue].filter(Boolean).join(' · ') || setlist.tour}
+                </span>
+                <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
+                  {setlist.entries.length > 0 ? setlist.entries.length : ''}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </section>
+</BaseLayout>

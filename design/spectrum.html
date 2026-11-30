@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hans" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>创作光谱 | SODA·FOLIO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+TC:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css" />
+<link rel="stylesheet" href="folio.css" />
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">SODA·FOLIO</a>
+    <nav>
+      <a href="song.html">歌词</a>
+      <a href="album.html">专辑</a>
+      <a href="#">演出歌单</a>
+      <a href="spectrum.html" aria-current="page">创作光谱</a>
+      <a href="#">统计</a>
+      <a href="#">关于</a>
+    </nav>
+    <button class="theme-btn" data-theme-toggle aria-pressed="false">深色</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="crumb">创作光谱</p>
+
+  <h1>创作光谱<span class="en">Spectrum</span></h1>
+  <p class="lede">
+    每行一张专辑，每格一首歌。深色是吴青峰作词，绿色是他人作词。八张原版专辑排在一起，能看到二十年里创作的密度。
+  </p>
+
+  <figure style="margin: 30px 0 0">
+    <div class="scrollx">
+      <svg class="spectrum" data-spectrum></svg>
+    </div>
+    <span class="scroll-hint">← 左右滑动 →</span>
+    <div class="legend">
+      <span><i style="background: var(--fg); opacity: .62"></i>吴青峰作词</span>
+      <span><i style="background: var(--brand)"></i>他人作词</span>
+    </div>
+    <figcaption>
+      示意数据：曲目数与作者归属为占位值。正式版由制作名单生成，专辑页、歌词页、本页共用同一份数据。
+    </figcaption>
+  </figure>
+
+  <section class="sec">
+    <h2>单曲光谱 · 小宇宙</h2>
+    <div class="bar" role="img" aria-label="小宇宙：词 吴青峰，曲 吴青峰，编曲 苏打绿">
+      <div style="flex: 3; background: var(--fg); opacity: .62"></div>
+      <div style="flex: 3; background: var(--brand)"></div>
+      <div style="flex: 6; background: var(--border)"></div>
+    </div>
+    <div class="barlabels">
+      <div style="flex: 3"><b>词</b>吴青峰</div>
+      <div style="flex: 3"><b>曲</b>吴青峰</div>
+      <div style="flex: 6"><b>编曲</b>苏打绿 · 六人</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>说明</h2>
+    <p class="lede">
+      同一份署名数据，可以同时生成专辑页的曲目信息、歌词页的元信息、这里的两张图和统计页的构成比例。所以图上只用两种颜色。
+    </p>
+  </section>
+
+  <footer class="ftr">
+    粉丝自发制作，非官方站 · 统计口径以制作名单为准<br />
+    <a href="index.html">返回首页</a> · <a href="album.html">小宇宙</a> · <a href="song.html">歌词页</a>
+  </footer>
+
+</main>
+
+<script src="folio.js"></script>
+</body>
+</html>

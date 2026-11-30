@@ -1,0 +1,212 @@
+---
+import '../styles/global.css';
+import { DEFAULT_LANG, getMessages, t } from '../i18n/ui';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+const lang = DEFAULT_LANG;
+const messages = getMessages();
+const pageTitle = title ? `${title} | SODA·FOLIO` : 'SODA·FOLIO';
+const pageDescription = description ?? t(lang, 'site.description');
+const path = Astro.url.pathname;
+
+const navItems = [
+  { href: '/lyrics', key: 'nav.lyrics' },
+  { href: '/albums', key: 'nav.albums' },
+  { href: '/setlists', key: 'nav.setlists' },
+  { href: '/spectrum', key: 'nav.spectrum' },
+  { href: '/stats', key: 'nav.stats' },
+  { href: '/about', key: 'nav.about' },
+] as const;
+
+const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`);
+---
+
+<!doctype html>
+<html lang={lang} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#18794e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+TC:wght@400;500&family=Space+Grotesk:wght@400;500&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css"
+    />
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('folio-theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.dataset.theme = saved;
+          }
+        } catch (error) {}
+      })();
+    </script>
+  </head>
+
+  <body class="min-h-dvh">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-md focus:border focus:border-line focus:bg-paper focus:px-3 focus:py-1.5 focus:text-sm"
+      data-i18n="a11y.skip">{t(lang, 'a11y.skip')}</a
+    >
+
+    <header class="sticky top-0 z-20 border-b border-line bg-paper/86 backdrop-blur-md">
+      <div class="wrap flex h-12 items-center gap-5 max-sm:h-auto max-sm:flex-wrap max-sm:pb-2">
+        <a
+          href="/"
+          class="font-brand text-[12px] font-medium tracking-[0.22em] whitespace-nowrap text-ink uppercase hover:text-brand hover:no-underline"
+          >SODA·FOLIO</a
+        >
+        <nav
+          class="ml-auto flex min-w-0 gap-4 overflow-x-auto text-[13.5px] max-sm:order-3 max-sm:w-full max-sm:gap-3.5 max-sm:pb-0.5"
+          aria-label="站点导航"
+        >
+          {
+            navItems.map((item) => (
+              <a
+                href={item.href}
+                class:list={[
+                  'whitespace-nowrap text-muted hover:text-brand hover:no-underline',
+                  isCurrent(item.href) && 'text-ink',
+                ]}
+                aria-current={isCurrent(item.href) ? 'page' : undefined}
+                data-i18n={item.key}
+              >
+                {t(lang, item.key)}
+              </a>
+            ))
+          }
+        </nav>
+        <button
+          type="button"
+          class="rounded-md border border-line px-2 py-1 text-xs leading-none text-muted hover:border-brand hover:text-brand max-sm:ml-auto"
+          data-theme-toggle
+          aria-pressed="false"
+          >{t(lang, 'action.theme.toDark')}</button
+        >
+        <button
+          type="button"
+          class="rounded-md border border-line px-2 py-1 text-xs leading-none text-muted hover:border-brand hover:text-brand"
+          data-lang-toggle
+          lang="zh-Hant">{t(lang, 'action.lang.toHant')}</button
+        >
+      </div>
+    </header>
+
+    <main id="main" class="wrap py-8">
+      <slot />
+    </main>
+
+    <footer class="mt-14 border-t border-line">
+      <div class="wrap flex flex-wrap items-baseline justify-between gap-2 py-4 text-xs text-muted">
+        <span data-i18n="footer.disclaimer">{t(lang, 'footer.disclaimer')}</span>
+        <span class="flex gap-3">
+          <a href="/about" class="text-muted hover:text-brand" data-i18n="nav.about"
+            >{t(lang, 'nav.about')}</a
+          >
+          <a href="/search" class="text-muted hover:text-brand" data-i18n="search.label"
+            >{t(lang, 'search.label')}</a
+          >
+        </span>
+      </div>
+    </footer>
+
+    <script is:inline define:vars={{ dict: messages, startLang: lang }}>
+      (function () {
+        var root = document.documentElement;
+        var THEME_KEY = 'folio-theme';
+        var LANG_KEY = 'folio-lang';
+
+        function themeLabel(theme, lang) {
+          var key = theme === 'dark' ? 'action.theme.toLight' : 'action.theme.toDark';
+          return (dict[lang] && dict[lang][key]) || '';
+        }
+
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          var button = document.querySelector('[data-theme-toggle]');
+          if (button) {
+            button.textContent = themeLabel(theme, root.lang || startLang);
+            button.setAttribute('aria-pressed', String(theme === 'dark'));
+          }
+        }
+
+        function applyLang(lang) {
+          root.lang = lang;
+          document.querySelectorAll('[data-i18n]').forEach(function (node) {
+            var value = dict[lang] && dict[lang][node.dataset.i18n];
+            if (value) node.textContent = value;
+          });
+          document.querySelectorAll('[data-i18n-placeholder]').forEach(function (node) {
+            var value = dict[lang] && dict[lang][node.dataset.i18nPlaceholder];
+            if (value) node.setAttribute('placeholder', value);
+          });
+          var toggle = document.querySelector('[data-lang-toggle]');
+          if (toggle) {
+            toggle.textContent =
+              lang === 'zh-Hant'
+                ? dict[lang]['action.lang.toHans']
+                : dict[lang]['action.lang.toHant'];
+            toggle.setAttribute('lang', lang === 'zh-Hant' ? 'zh-Hans' : 'zh-Hant');
+          }
+          applyTheme(root.dataset.theme || 'light');
+        }
+
+        applyTheme(root.dataset.theme || 'light');
+        try {
+          applyLang(localStorage.getItem(LANG_KEY) || startLang);
+        } catch (error) {
+          applyLang(startLang);
+        }
+
+        var themeButton = document.querySelector('[data-theme-toggle]');
+        if (themeButton) {
+          themeButton.addEventListener('click', function () {
+            var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try {
+              localStorage.setItem(THEME_KEY, next);
+            } catch (error) {}
+          });
+        }
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
+          var target = event.target;
+          var tag = target && target.tagName ? target.tagName.toLowerCase() : '';
+          if (tag === 'input' || tag === 'textarea' || (target && target.isContentEditable)) return;
+          var search = document.querySelector('input[type="search"]');
+          if (!search) return;
+          event.preventDefault();
+          search.focus();
+        });
+
+        var langButton = document.querySelector('[data-lang-toggle]');
+        if (langButton) {
+          langButton.addEventListener('click', function () {
+            var next = root.lang === 'zh-Hant' ? 'zh-Hans' : 'zh-Hant';
+            applyLang(next);
+            try {
+              localStorage.setItem(LANG_KEY, next);
+            } catch (error) {}
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

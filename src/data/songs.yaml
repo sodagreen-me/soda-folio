@@ -1,0 +1,29 @@
+# 作品
+# 顺序即收录顺序，编号 F.001 起按此生成；
+# versions 的先后即版本字母 a/b/c。
+#
+# 示例（不要直接启用，按需删掉注释）：
+# songs:
+#   - id: xiao-yu-zhou
+#     title: 小宇宙
+#     titleEn: Little Universe
+#     versions:
+#       - id: "2006"
+#         kind: studio
+#         albumId: xiao-yu-zhou
+#         releasedAt: "2006"
+#         credits:
+#           lyricist: [吴青峰]
+#           composer: [吴青峰]
+#           arranger: [苏打绿]
+#         lyrics:
+#           - source: booklet        # 歌词本（默认显示）
+#             script: zh-Hant
+#             stanzas:
+#               - ["第一行", "第二行"]
+#               - ["副歌第一行"]
+#           - source: streaming      # 流媒体（可选，没有就不显示切换）
+#             script: zh-Hans
+#             stanzas:
+#               - ["第一行", "第二行"]
+songs: []

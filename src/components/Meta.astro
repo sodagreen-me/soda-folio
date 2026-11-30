@@ -1,0 +1,40 @@
+---
+import { DEFAULT_LANG, t, type MessageKey } from '../i18n/ui';
+
+interface Row {
+  labelKey?: MessageKey;
+  label?: string;
+  valueKey?: MessageKey;
+  value?: string;
+}
+
+interface Props {
+  rows: Row[];
+}
+
+const { rows } = Astro.props;
+const lang = DEFAULT_LANG;
+---
+
+<dl
+  class="mt-8 grid grid-cols-[4.5em_minmax(0,1fr)] gap-x-3 gap-y-[3px] rounded-md border-l-[3px] border-line bg-surface px-4 py-3.5 text-[13.5px]"
+>
+  {
+    rows.map((row) => (
+      <>
+        <dt class="text-muted" data-i18n={row.labelKey}>
+          {row.labelKey ? t(lang, row.labelKey) : row.label}
+        </dt>
+        <dd class="m-0">
+          {row.valueKey ? (
+            <span data-i18n={row.valueKey}>{t(lang, row.valueKey)}</span>
+          ) : row.value ? (
+            row.value
+          ) : (
+            <span class="text-muted opacity-70">—</span>
+          )}
+        </dd>
+      </>
+    ))
+  }
+</dl>
