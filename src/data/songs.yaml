@@ -124,7 +124,7 @@ songs:
         releasedAt: 2022-01-13
         duration: 6:05
       - id: pei-wo-ge-chang-recut-1
-        title: 漂浮（Soda Version）
+        title: 漂浮（Soda Version）（苏打绿版）
         kind: studio
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
@@ -682,7 +682,7 @@ songs:
         releasedAt: 2009-05-08
         duration: 1:03
       - id: recut
-        title: ·
+        title: ・
         kind: studio
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-03
@@ -759,7 +759,7 @@ songs:
         releasedAt: 2009-05-08
         duration: 0:19
       - id: recut
-        title: ··
+        title: ・・
         kind: studio
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-03
@@ -960,16 +960,6 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 3:46
-      - id: recut
-        title: 无眠（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
-        releasedAt: 2024-08-30
-      - id: er-shi-nian-yi-ke-10
-        kind: live
-        title: 无眠（二十年一刻Live）
-        albumId: er-shi-nian-yi-ke
-        releasedAt: 2025-10-31
   - id: kou-bai-ying-wen-shi-3
     title: 口白 - 英文诗 3
     kind: narration
@@ -1086,12 +1076,14 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:35
+        artist: 苏打绿/Ella陈嘉桦
       - id: recut
-        title: 你被写在我的歌里（苏打绿版）
+        title: 你被写在我的歌里 (feat. 陈嘉桦)（苏打绿版）
         kind: studio
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
         duration: 4:37
+        artist: 苏打绿/Ella陈嘉桦
       - id: er-shi-nian-yi-ke-4
         kind: live
         title: 你被写在我的歌里（二十年一刻Live）
@@ -1236,11 +1228,12 @@ songs:
         releasedAt: 2011-11-11
         duration: 4:35
       - id: recut
-        title: 你在烦恼什么（苏打绿版）
+        title: 你在烦恼什么 (feat. 舒米恩)（苏打绿版）
         kind: studio
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
         duration: 4:45
+        artist: 苏打绿/舒米恩
       - id: dong-wei-liao-recut-3
         title: 你在烦恼什么（故事未了版）
         kind: studio
@@ -1274,6 +1267,11 @@ songs:
         albumId: gu-shi-recut-single
         releasedAt: 2024-09-27
         title: 故事（苏打绿版）
+      - id: dong-wei-liao-recut-cd3-story
+        kind: live
+        title: 故事（故事未了版）
+        albumId: dong-wei-liao-recut
+        releasedAt: 2025-02-18
   - id: cong-yi-pian-luo-ye-kai-shi
     title: 从一片落叶开始
     aliases:
@@ -1284,11 +1282,13 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 3:34
+        artist: 苏打绿/Priscilla Ahn
       - id: recut
-        title: 从一片落叶开始（苏打绿版）
+        title: 从一片落叶开始 (feat. Priscilla Ahn)（苏打绿版）
         kind: studio
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
+        artist: 苏打绿/Priscilla Ahn
   - id: interlude-1
     title: Interlude 1
     kind: interlude
@@ -1680,7 +1680,7 @@ songs:
         releasedAt: 2015-11-04
         duration: 0:04
       - id: recut
-        title: ·
+        title: ・
         kind: studio
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
@@ -1735,7 +1735,7 @@ songs:
     versions:
       - id: sodagreen-2005-recut-x12
         kind: studio
-        title: 空气中的视听与幻觉(苏打绿版)
+        title: 空气中的视听与幻觉（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
       - id: kong-qi-zhong-de-shi-ting-ep-1
@@ -1752,7 +1752,7 @@ songs:
         releasedAt: 2025-10-31
       - id: pei-wo-ge-chang-recut-x4
         kind: live
-        title: 迟到千年
+        title: 迟到千年（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
       - id: chi-dao-qian-nian-1
@@ -1802,7 +1802,7 @@ songs:
         releasedAt: 2006-12-15
       - id: xiao-yu-zhou-recut-x12
         kind: studio
-        title: 我的未来不是梦
+        title: 我的未来不是梦（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: lan-yan-jing
@@ -1810,7 +1810,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-x8
         kind: live
-        title: 蓝眼睛
+        title: 蓝眼睛（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
       - id: lan-yan-jing-1
@@ -1831,7 +1831,7 @@ songs:
         releasedAt: 2012-03-30
       - id: qiu-gu-shu-recut-x17
         kind: studio
-        title: 安静在沸腾（Live In Summer）
+        title: 安静在沸腾（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: bu-gan-ji-mo
@@ -1879,7 +1879,7 @@ songs:
         releasedAt: 2015-09-22
       - id: pei-wo-ge-chang-recut-x20
         kind: live
-        title: 百日告别
+        title: 百日告别（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: wo-lai-ni
@@ -2238,7 +2238,7 @@ songs:
         title: 落寞（苏打绿版）
       - id: pei-wo-ge-chang-recut-x17
         kind: live
-        title: 落寞
+        title: 落寞（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: air
@@ -2251,7 +2251,7 @@ songs:
         title: Air（Remix）
       - id: sodagreen-2005-recut-f17
         kind: studio
-        title: Air(苏打绿版)
+        title: Air（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: zun-yu
@@ -2264,7 +2264,7 @@ songs:
         title: 飞鱼（Intro）
       - id: sodagreen-2005-recut-f13
         kind: studio
-        title: 鳟鱼(苏打绿版)
+        title: 鳟鱼（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: believe-in-music
@@ -2277,7 +2277,7 @@ songs:
         title: Believe In Music（Live）
       - id: sodagreen-2005-recut-f14
         kind: studio
-        title: Believe In Music(苏打绿版)
+        title: Believe In Music（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: zhi-zhu-tian-kong
@@ -2294,12 +2294,12 @@ songs:
         releasedAt: 2008-05-02
       - id: sodagreen-2005-recut-f15
         kind: studio
-        title: 蜘蛛天空(苏打绿版)
+        title: 蜘蛛天空（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
       - id: pei-wo-ge-chang-recut-f7
         kind: live
-        title: 蜘蛛天空（Classical Version）
+        title: 蜘蛛天空（Classical Version）（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: i-don-t-care
@@ -2312,7 +2312,7 @@ songs:
         title: I Don't Care（Live）
       - id: sodagreen-2005-recut-f16
         kind: studio
-        title: I Don't Care(苏打绿版)
+        title: I Don't Care（苏打绿版）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: ji-nian
@@ -2324,7 +2324,7 @@ songs:
         releasedAt: 2008-05-02
       - id: pei-wo-ge-chang-recut-f5
         kind: live
-        title: 记念
+        title: 记念（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: creep
@@ -2334,11 +2334,6 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: pei-wo-ge-chang-recut-f10
-        kind: live
-        title: Creep（未收录）
-        albumId: pei-wo-ge-chang-recut
-        releasedAt: 2023-02-17
   - id: wo-zhi-zai-hu-ni
     title: 我只在乎你
     versions:
@@ -2348,7 +2343,7 @@ songs:
         releasedAt: 2008-05-02
       - id: pei-wo-ge-chang-recut-f9
         kind: live
-        title: 我只在乎你
+        title: 我只在乎你（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: ni-nan
@@ -2360,7 +2355,7 @@ songs:
         releasedAt: 2008-05-02
       - id: pei-wo-ge-chang-recut-f1
         kind: live
-        title: 呢喃
+        title: 呢喃（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: pei-wo-ge-chang
@@ -2372,7 +2367,7 @@ songs:
         releasedAt: 2008-05-02
       - id: pei-wo-ge-chang-recut-f2
         kind: live
-        title: 陪我歌唱
+        title: 陪我歌唱（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
       - id: er-shi-nian-yi-ke-f17
@@ -2394,7 +2389,7 @@ songs:
         title: 爱人动物（Demo）
       - id: pei-wo-ge-chang-recut-f3
         kind: live
-        title: 爱人动物
+        title: 爱人动物（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: hong-xie-nv-hai
@@ -2464,7 +2459,7 @@ songs:
         title: 雨中的操场（Live）
       - id: pei-wo-ge-chang-recut-f18
         kind: live
-        title: 雨中的操场
+        title: 雨中的操场（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: xiao-nao-ren-jian
@@ -2486,6 +2481,16 @@ songs:
         kind: live
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
+      - id: recut
+        title: 无眠（苏打绿版）
+        kind: studio
+        albumId: xia-kuang-re-recut
+        releasedAt: 2024-08-30
+      - id: er-shi-nian-yi-ke-10
+        kind: live
+        title: 无眠（二十年一刻Live）
+        albumId: er-shi-nian-yi-ke
+        releasedAt: 2025-10-31
   - id: bu-hao
     title: 不好
     versions:
@@ -2496,7 +2501,7 @@ songs:
         artist: Pada/苏打绿
       - id: ni-zai-fan-nao-shen-me-recut-f13
         kind: studio
-        title: 不好（苏打绿版）
+        title: 不好 (feat. Pada)（苏打绿版）
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
         artist: 苏打绿/Pada
@@ -2506,7 +2511,7 @@ songs:
     versions:
       - id: sodagreen-2005-recut-f18
         kind: live
-        title: ㄐㄧㄢ视(Live In Summer)
+        title: ㄐㄧㄢ视（Live in Summer）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: you-chou
@@ -2514,7 +2519,7 @@ songs:
     versions:
       - id: sodagreen-2005-recut-f19
         kind: live
-        title: 忧愁(Live In Summer)
+        title: 忧愁（Live in Summer）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: pretty-thing
@@ -2522,7 +2527,7 @@ songs:
     versions:
       - id: sodagreen-2005-recut-f20
         kind: live
-        title: Pretty Thing(Live In Summer)
+        title: Pretty Thing（Live in Summer）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: that-i-would-be-good
@@ -2530,7 +2535,7 @@ songs:
     versions:
       - id: sodagreen-2005-recut-f21
         kind: live
-        title: That I Would Be Good(Live In Summer)
+        title: That I Would Be Good（Live in Summer）
         albumId: sodagreen-2005-recut
         releasedAt: 2022-01-13
   - id: yu-er-li-bu-kai-shui
@@ -2538,7 +2543,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f13
         kind: studio
-        title: 鱼儿离不开水
+        title: 鱼儿离不开水（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: bi-jing
@@ -2546,7 +2551,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f14
         kind: studio
-        title: 毕竟
+        title: 毕竟（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: rootless-tree
@@ -2554,7 +2559,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f15
         kind: studio
-        title: Rootless Tree
+        title: Rootless Tree（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: cash-machine
@@ -2562,7 +2567,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f16
         kind: studio
-        title: Cash Machine
+        title: Cash Machine（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: xing-fu
@@ -2570,7 +2575,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f17
         kind: studio
-        title: 幸福
+        title: 幸福（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: xiao-tian-shi
@@ -2578,7 +2583,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f18
         kind: studio
-        title: 小天使
+        title: 小天使（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: xin-qing-dian-ti
@@ -2586,7 +2591,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f19
         kind: studio
-        title: 心情电梯
+        title: 心情电梯（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: leave-me-alone
@@ -2594,7 +2599,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f20
         kind: studio
-        title: Leave Me Alone
+        title: Leave Me Alone（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: qi-lai
@@ -2602,7 +2607,7 @@ songs:
     versions:
       - id: xiao-yu-zhou-recut-f21
         kind: studio
-        title: 起来
+        title: 起来（Live in Summer）
         albumId: xiao-yu-zhou-recut
         releasedAt: 2022-02-18
   - id: wo-shi-yi-ke-qiu-tian-de-shu
@@ -2610,7 +2615,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f11
         kind: live
-        title: 我是一颗秋天的树(Live In Summer)
+        title: 我是一颗秋天的树（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: ling-guang
@@ -2618,7 +2623,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f12
         kind: live
-        title: 灵光(Live In Summer)
+        title: 灵光（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: ru-guo-ni-leng
@@ -2626,7 +2631,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f13
         kind: live
-        title: 如果你冷(Live In Summer)
+        title: 如果你冷（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: wu-zhuang-tai
@@ -2634,7 +2639,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f14
         kind: live
-        title: 无状态(Live In Summer)
+        title: 无状态（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: dan-xin
@@ -2642,7 +2647,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f15
         kind: live
-        title: 担心(Live In Summer)
+        title: 担心（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: luan-le
@@ -2650,7 +2655,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f16
         kind: live
-        title: 乱了(Live In Summer)
+        title: 乱了（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: yang
@@ -2658,7 +2663,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f17
         kind: live
-        title: 痒(Live In Summer)
+        title: 痒（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: hei-mao-bai-mao
@@ -2666,7 +2671,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f18
         kind: live
-        title: 黑猫白猫(Live In Summer)
+        title: 黑猫白猫（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: leng-jing-qing-shen
@@ -2674,7 +2679,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f19
         kind: live
-        title: 冷井情深(Live In Summer)
+        title: 冷井情深（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: wo-hen-chou-dan-shi-wo-hen-wen-rou
@@ -2682,7 +2687,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f20
         kind: live
-        title: 我很丑但是我很温柔(Live In Summer)
+        title: 我很丑但是我很温柔（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: zui-hou-yi-ye
@@ -2690,7 +2695,7 @@ songs:
     versions:
       - id: wu-yu-lun-bi-de-mei-li-recut-f21
         kind: live
-        title: 最后一夜(Live In Summer)
+        title: 最后一夜（Live in Summer）
         albumId: wu-yu-lun-bi-de-mei-li-recut
         releasedAt: 2023-02-03
   - id: luo-sheng-men
@@ -2698,7 +2703,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f11
         kind: live
-        title: 罗生门
+        title: 罗生门（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: kuai-le-song
@@ -2706,7 +2711,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f12
         kind: live
-        title: 快乐颂
+        title: 快乐颂（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: bei-yu-shang-tou
@@ -2714,7 +2719,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f13
         kind: live
-        title: 被雨伤透
+        title: 被雨伤透（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
@@ -2722,7 +2727,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f14
         kind: live
-        title: 游荡~不能遗忘的全部都在左边
+        title: 游荡~不能遗忘的全部都在左边（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: zai-ni-sheng-ming-zhong-da-yi-ge-cha
@@ -2730,7 +2735,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f15
         kind: live
-        title: 在你生命中打一个岔
+        title: 在你生命中打一个岔（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: you-lun-yu-bing-shan
@@ -2738,7 +2743,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f16
         kind: live
-        title: 邮轮与冰山
+        title: 邮轮与冰山（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: mi-lu
@@ -2746,7 +2751,7 @@ songs:
     versions:
       - id: pei-wo-ge-chang-recut-f19
         kind: live
-        title: 迷鹿
+        title: 迷鹿（苏打绿版）
         albumId: pei-wo-ge-chang-recut
         releasedAt: 2023-02-17
   - id: close-to-you
@@ -2754,7 +2759,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f5
         kind: live
-        title: Close To You（Live in summer）
+        title: Close To You（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: bei-yi-wang-de-shi-guang
@@ -2762,7 +2767,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f10
         kind: live
-        title: 被遗忘的时光（Live in summer）
+        title: 被遗忘的时光（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: teardrop
@@ -2770,7 +2775,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f11
         kind: live
-        title: Teardrop（Live in summer）
+        title: Teardrop（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: xin-suan
@@ -2778,7 +2783,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f12
         kind: live
-        title: 心酸（Live in summer）
+        title: 心酸（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: dong-jing-can-guan-de-china-girl
@@ -2786,7 +2791,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f13
         kind: live
-        title: 东京餐馆的China Girl（Live in summer）
+        title: 东京餐馆的China Girl（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: huo-guang
@@ -2794,7 +2799,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f14
         kind: live
-        title: 火光（Live in summer）
+        title: 火光（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: qing-ren-de-yan-lei
@@ -2802,7 +2807,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f15
         kind: live
-        title: 情人的眼泪（Live in summer）
+        title: 情人的眼泪（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: yi-xiang-dao-ni-ya
@@ -2810,7 +2815,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f16
         kind: live
-        title: 一想到你呀（Live in summer）
+        title: 一想到你呀（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: wo-yuan-yi-cheng-li-de-yue-guang-zhi-shao-hai-you-ni
@@ -2818,7 +2823,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f17
         kind: live
-        title: 我愿意 + 城里的月光 + 至少还有你（Live in summer）
+        title: 我愿意 + 城里的月光 + 至少还有你（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: xi-huan-ni-xian-zai-de-yang-zi
@@ -2826,7 +2831,7 @@ songs:
     versions:
       - id: shi-nian-yi-ke-recut-f18
         kind: live
-        title: 喜欢你现在的样子（Live in summer）
+        title: 喜欢你现在的样子（Live in Summer）
         albumId: shi-nian-yi-ke-recut
         releasedAt: 2024-01-26
   - id: huang-hun-de-gu-xiang
@@ -2834,7 +2839,7 @@ songs:
     versions:
       - id: ni-zai-fan-nao-shen-me-recut-f14
         kind: live
-        title: 黄昏的故乡（Live in summer）
+        title: 黄昏的故乡（Live in Summer）
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
   - id: han-a-mo
@@ -2842,7 +2847,7 @@ songs:
     versions:
       - id: ni-zai-fan-nao-shen-me-recut-f15
         kind: live
-        title: 憨阿嬷（Live in summer）
+        title: 憨阿嬷（Live in Summer）
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
   - id: yellow-wo-zui-qin-ai-de
@@ -2858,7 +2863,7 @@ songs:
     versions:
       - id: ni-zai-fan-nao-shen-me-recut-f18
         kind: live
-        title: 没有烟抽的日子（Live in summer）
+        title: 没有烟抽的日子（Live in Summer）
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
   - id: dao-bai
@@ -2866,7 +2871,7 @@ songs:
     versions:
       - id: ni-zai-fan-nao-shen-me-recut-f19
         kind: live
-        title: 岛呗（Live in summer）
+        title: 岛呗（Live in Summer）
         albumId: ni-zai-fan-nao-shen-me-recut
         releasedAt: 2024-01-26
   - id: hai-yang
@@ -2874,7 +2879,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f13
         kind: live
-        title: 海洋（Live in summer）
+        title: 海洋（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: yue-liang-shi-zhe
@@ -2882,7 +2887,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f14
         kind: live
-        title: 月亮使者（Live in summer）
+        title: 月亮使者（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: yuan-liang
@@ -2890,7 +2895,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f15
         kind: live
-        title: 原谅（Live in summer）
+        title: 原谅（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: track-78
@@ -2898,7 +2903,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f16
         kind: live
-        title: わすれない（Live in summer）
+        title: わすれない（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: jiu-yue
@@ -2906,7 +2911,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f17
         kind: live
-        title: 九月（Live in summer）
+        title: 九月（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: mei-cuo
@@ -2914,7 +2919,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f18
         kind: live
-        title: 美错（Live in summer）
+        title: 美错（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: tian-di-ji
@@ -2922,7 +2927,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f19
         kind: live
-        title: 天地记（Live in summer）
+        title: 天地记（Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: the-rose
@@ -2930,7 +2935,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f20
         kind: live
-        title: The Rose （Live in summer）
+        title: The Rose （Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: love-is-everything
@@ -2938,7 +2943,7 @@ songs:
     versions:
       - id: chun-ri-guang-recut-f21
         kind: live
-        title: Love Is Everything （Live in summer）
+        title: Love Is Everything （Live in Summer）
         albumId: chun-ri-guang-recut
         releasedAt: 2024-05-30
   - id: kai-dao-tu-mi
@@ -2946,7 +2951,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f15
         kind: live
-        title: 开到荼蘼（Live In Summer）
+        title: 开到荼蘼（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: zhan
@@ -2954,7 +2959,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f16
         kind: live
-        title: 战（Live In Summer）
+        title: 战（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: wo-zai-ou-zhou-da-dian-hua-gei-ni
@@ -2962,7 +2967,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f17
         kind: live
-        title: 我在欧洲打电话给你（Live In Summer）
+        title: 我在欧洲打电话给你（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: the-blower-s-daughter
@@ -2970,7 +2975,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f18
         kind: live
-        title: The Blower's Daughter（Live In Summer）
+        title: The Blower's Daughter（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: you-oughta-know
@@ -2978,7 +2983,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f19
         kind: live
-        title: You Oughta Know（Live In Summer）
+        title: You Oughta Know（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: smells-like-teen-spirit
@@ -2986,7 +2991,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f20
         kind: live
-        title: Smells Like Teen Spirit（Live In Summer）
+        title: Smells Like Teen Spirit（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: don-t-break-my-heart
@@ -2994,7 +2999,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f21
         kind: live
-        title: Don't Break My Heart（Live In Summer）
+        title: Don't Break My Heart（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: hua-fang-gu-niang
@@ -3002,7 +3007,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f22
         kind: live
-        title: 花房姑娘（Live In Summer）
+        title: 花房姑娘（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: big-dream
@@ -3010,7 +3015,7 @@ songs:
     versions:
       - id: xia-kuang-re-recut-f23
         kind: live
-        title: Big Dream（Live In Summer）
+        title: Big Dream（Live in Summer）
         albumId: xia-kuang-re-recut
         releasedAt: 2024-08-30
   - id: where-have-all-the-cowboys-gone
@@ -3018,7 +3023,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f18
         kind: live
-        title: Where Have All The Cowboys Gone?（Live In Summer）
+        title: Where Have All The Cowboys Gone?（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: be-be-your-love
@@ -3026,7 +3031,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f19
         kind: live
-        title: Be Be Your Love（Live In Summer）
+        title: Be Be Your Love（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: xue-hua
@@ -3034,7 +3039,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f20
         kind: live
-        title: 雪の华（Live In Summer）
+        title: 雪の华（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: bai-nian-gu-ji
@@ -3042,7 +3047,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f21
         kind: live
-        title: 百年孤寂（Live In Summer）
+        title: 百年孤寂（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: ying-zi
@@ -3050,7 +3055,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f22
         kind: live
-        title: 影子（Live In Summer）
+        title: 影子（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: ye-tai-hei
@@ -3058,7 +3063,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f23
         kind: live
-        title: 夜太黑（Live In Summer）
+        title: 夜太黑（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: lian-qu-1990
@@ -3066,7 +3071,7 @@ songs:
     versions:
       - id: qiu-gu-shu-recut-f24
         kind: live
-        title: 恋曲1990（Live In Summer）
+        title: 恋曲1990（Live in Summer）
         albumId: qiu-gu-shu-recut
         releasedAt: 2024-11-08
   - id: dong-zhi-song-di-yi-yue-zhang-shi-du-de-kuai-ban
@@ -3077,6 +3082,11 @@ songs:
         title: 冬之颂：第一乐章 适度的快板
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
+      - id: dong-wei-liao-cd2-1
+        kind: instrumental
+        title: 第一乐章 适度的快板
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
   - id: dong-zhi-song-di-er-yue-zhang-man-ban
     title: 冬之颂：第二乐章 慢板
     versions:
@@ -3085,6 +3095,11 @@ songs:
         title: 冬之颂：第二乐章 慢板
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
+      - id: dong-wei-liao-cd2-2
+        kind: instrumental
+        title: 第二乐章 慢板
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
   - id: dong-zhi-song-di-san-yue-zhang-huo-po-de-kuai-ban
     title: 冬之颂：第三乐章 活泼的快板
     versions:
@@ -3093,6 +3108,11 @@ songs:
         title: 冬之颂：第三乐章 活泼的快板
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
+      - id: dong-wei-liao-cd2-3
+        kind: instrumental
+        title: 第三乐章 活泼的快板
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
   - id: dong-zhi-song-di-si-yue-zhang-you-jing-shen-de-kuai-ban-zhuang-yan-de-kuai-ban
     title: 冬之颂：第四乐章 有精神的快板—庄严的快板
     versions:
@@ -3101,6 +3121,11 @@ songs:
         title: 冬之颂：第四乐章 有精神的快板—庄严的快板
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
+      - id: dong-wei-liao-cd2-4
+        kind: instrumental
+        title: 第四乐章 有精神的快板 - 庄严的快板
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
   - id: heng-chang-guang-nian-di-yi-yue-zhang-chuan-suo
     title: 哼唱光年：第一乐章 穿梭
     versions:
@@ -3141,3 +3166,27 @@ songs:
         title: 小星群（故事未了版）
         albumId: dong-wei-liao-recut
         releasedAt: 2025-02-18
+  - id: cold-star
+    title: Cold Star
+    versions:
+      - id: dong-wei-liao-cd2-coldstar
+        kind: instrumental
+        title: Cold Star
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+  - id: weird-cat
+    title: Weird Cat
+    versions:
+      - id: dong-wei-liao-cd2-weirdcat
+        kind: instrumental
+        title: Weird Cat
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04
+  - id: four-seasons
+    title: Four Seasons
+    versions:
+      - id: dong-wei-liao-cd2-fourseasons
+        kind: instrumental
+        title: Four Seasons
+        albumId: dong-wei-liao
+        releasedAt: 2015-11-04

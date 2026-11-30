@@ -239,33 +239,26 @@ albums:
         versionId: "2015"
       - songId: must-keep-singing
         versionId: "2015"
-      - title: 第一乐章 适度的快板
-        track: instrumental
-        duration: 6:04
+      - songId: dong-zhi-song-di-yi-yue-zhang-shi-du-de-kuai-ban
+        versionId: dong-wei-liao-cd2-1
         disc: 2
-      - title: 第二乐章 慢板
-        track: instrumental
-        duration: 4:47
+      - songId: dong-zhi-song-di-er-yue-zhang-man-ban
+        versionId: dong-wei-liao-cd2-2
         disc: 2
-      - title: 第三乐章 活泼的快板
-        track: instrumental
-        duration: 4:32
+      - songId: dong-zhi-song-di-san-yue-zhang-huo-po-de-kuai-ban
+        versionId: dong-wei-liao-cd2-3
         disc: 2
-      - title: 第四乐章 有精神的快板 - 庄严的快板
-        track: instrumental
-        duration: 6:12
+      - songId: dong-zhi-song-di-si-yue-zhang-you-jing-shen-de-kuai-ban-zhuang-yan-de-kuai-ban
+        versionId: dong-wei-liao-cd2-4
         disc: 2
-      - title: Cold Star
-        track: instrumental
-        duration: 4:20
+      - songId: cold-star
+        versionId: dong-wei-liao-cd2-coldstar
         disc: 2
-      - title: Weird Cat
-        track: instrumental
-        duration: 2:55
+      - songId: weird-cat
+        versionId: dong-wei-liao-cd2-weirdcat
         disc: 2
-      - title: Four Seasons
-        track: instrumental
-        duration: 6:10
+      - songId: four-seasons
+        versionId: dong-wei-liao-cd2-fourseasons
         disc: 2
   - id: sodagreen-2005-recut
     title: 同名专辑（苏打绿版）
@@ -505,9 +498,6 @@ albums:
         disc: 1
       - songId: wo-zhi-zai-hu-ni
         versionId: pei-wo-ge-chang-recut-f9
-        disc: 1
-      - songId: creep
-        versionId: pei-wo-ge-chang-recut-f10
         disc: 1
       - songId: luo-sheng-men
         versionId: pei-wo-ge-chang-recut-f11
@@ -767,7 +757,7 @@ albums:
       - songId: gong-wu
         versionId: recut
         disc: 1
-      - songId: wu-mian
+      - songId: wu-mian-guo-yu-ban
         versionId: recut
         disc: 1
       - songId: kou-bai-ying-wen-shi-3
@@ -962,6 +952,9 @@ albums:
       - songId: heng-chang-guang-nian-di-si-yue-zhang-zai-wo-men-zhi-jian
         versionId: dong-wei-liao-recut-f23
         disc: 2
+      - songId: gu-shi
+        versionId: dong-wei-liao-recut-cd3-story
+        disc: 3
       - songId: chan-xiang
         versionId: dong-wei-liao-recut-3
         disc: 3
@@ -1308,7 +1301,7 @@ albums:
         versionId: er-shi-nian-yi-ke-8
       - songId: kong-zhi-kuang
         versionId: er-shi-nian-yi-ke-9
-      - songId: wu-mian
+      - songId: wu-mian-guo-yu-ban
         versionId: er-shi-nian-yi-ke-10
       - songId: dang-wo-men-yi-qi-zou-guo
         versionId: er-shi-nian-yi-ke-11
@@ -1449,6 +1442,7 @@ albums:
     tracks:
       - songId: wei-liao
         versionId: wei-liao-recut-single-1
+    recut: true
   - id: gu-shi-recut-single
     title: 故事（苏打绿版）
     kind: single
@@ -1456,6 +1450,7 @@ albums:
     tracks:
       - songId: gu-shi
         versionId: gu-shi-recut-single-1
+    recut: true
   - id: kong-zhi-kuang-recut-single
     title: 控制狂（苏打绿版）
     kind: single
@@ -1463,6 +1458,7 @@ albums:
     tracks:
       - songId: kong-zhi-kuang
         versionId: kong-zhi-kuang-recut-single-1
+    recut: true
   - id: shi-nian-yi-ke-recut-single
     title: 十年一刻（苏打绿版）
     kind: single
@@ -1470,6 +1466,7 @@ albums:
     tracks:
       - songId: shi-nian-yi-ke
         versionId: shi-nian-yi-ke-recut-single-1
+    recut: true
   - id: luo-mo-recut-single
     title: 落寞（苏打绿版）
     kind: single
@@ -1477,6 +1474,7 @@ albums:
     tracks:
       - songId: luo-mo
         versionId: luo-mo-recut-single-1
+    recut: true
   - id: zhe-tian-recut-single
     title: 这天（苏打绿版）
     kind: single
@@ -1484,3 +1482,4 @@ albums:
     tracks:
       - songId: zhe-tian
         versionId: zhe-tian-recut-single-1
+    recut: true
