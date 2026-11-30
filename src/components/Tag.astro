@@ -1,4 +1,6 @@
 ---
+import { toHant } from '../lib/zh';
+
 interface Props {
   id: string;
   label: string;
@@ -7,4 +9,4 @@ interface Props {
 const { id, label } = Astro.props;
 ---
 
-<span class:list={['tag', `tag-${id}`]}>{label}</span>
+<span class:list={['tag', `tag-${id}`]} data-zh data-hans={label} data-hant={toHant(label)}>{label}</span>

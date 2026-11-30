@@ -43,9 +43,9 @@ const lang = DEFAULT_LANG;
   import { tokenize } from '../lib/tokenize';
 
   const FIELDS = ['title', 'aliases', 'pinyin', 'initials', 'lyrics'];
-  const STORED = ['title', 'folio', 'url'];
+  const STORED = ['title', 'titleHant', 'folio', 'url'];
 
-  type Hit = { url: string; title: string; folio?: string };
+  type Hit = { url: string; title: string; titleHant?: string; folio?: string };
 
   const form = document.getElementById('search-form');
   const input = document.getElementById('q') as HTMLInputElement | null;
@@ -84,7 +84,8 @@ const lang = DEFAULT_LANG;
 
       const title = document.createElement('span');
       title.className = 'min-w-0 flex-1';
-      title.textContent = hit.title;
+      const hant = document.documentElement.lang === 'zh-Hant';
+      title.textContent = hant ? (hit.titleHant ?? hit.title) : hit.title;
 
       a.append(folio, title);
       li.appendChild(a);

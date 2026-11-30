@@ -67,7 +67,7 @@ function readFile<T>(name: string, schema: ZodType<T>): T {
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz';
 
 export function folioOf(index: number): string {
-  return `F.${String(index + 1).padStart(3, '0')}`;
+  return `S.${String(index + 1).padStart(3, '0')}`;
 }
 
 export type VersionView = Version & {
@@ -148,9 +148,33 @@ function assertIntegrity(songs: SongView[], albums: Album[], setlists: Setlist[]
   }
 }
 
-export const songs: SongView[] = songsData.songs.map((song, index) => {
+const firstSeen = (song: Song): string => {
+  const dates = song.versions
+    .map((version) => version.releasedAt)
+    .filter((date): date is string => Boolean(date))
+    .sort();
+  return dates[0] ?? '9999';
+};
+
+// 编号按「作品首次出现」的时间排，早的在前；同日保持数据顺序
+const orderedSongs = songsData.songs
+  .map((song, index) => ({ song, index }))
+  .sort(
+    (a, b) =>
+      firstSeen(a.song).localeCompare(firstSeen(b.song)) || a.index - b.index,
+  );
+
+export const songs: SongView[] = orderedSongs.map(({ song }, index) => {
   const folio = folioOf(index);
-  const versions: VersionView[] = song.versions.map((version, vi) => ({
+
+  // 版本按发行时间排序（早的在前），版本字母 a/b/c 随之分配
+  const ordered = [...song.versions].sort((a, b) => {
+    const da = a.releasedAt ?? '';
+    const db = b.releasedAt ?? '';
+    return da.localeCompare(db);
+  });
+
+  const versions: VersionView[] = ordered.map((version, vi) => ({
     ...version,
     letter: LETTERS[vi] ?? String(vi + 1),
     songId: song.id,
@@ -176,23 +200,22 @@ assertIntegrity(songs, albums, setlists);
 /** 专辑类型标签：复刻 = ALBUM + 复刻 两个标签 */
 export type AlbumTagId = 'album' | 'ep' | 'single' | 'live' | 'compilation' | 'recut';
 
-export function albumTags(kind: Album['kind']): AlbumTagId[] {
-  switch (kind) {
-    case 'studio':
-      return ['album'];
-    case 'recut':
-      return ['album', 'recut'];
-    case 'live':
-      return ['live'];
-    case 'single':
-      return ['single'];
-    case 'ep':
-      return ['ep'];
-    case 'compilation':
-      return ['compilation'];
-    default:
-      return ['album'];
+export function albumTags(album: Pick<Album, 'kind' | 'recut' | 'tags'>): AlbumTagId[] {
+  if (album.tags && album.tags.length > 0) {
+    const base = album.tags as AlbumTagId[];
+    return album.recut ? [...base, 'recut'] : base;
   }
+  const base: AlbumTagId =
+    album.kind === 'live'
+      ? 'live'
+      : album.kind === 'single'
+        ? 'single'
+        : album.kind === 'ep'
+          ? 'ep'
+          : album.kind === 'compilation'
+            ? 'compilation'
+            : 'album';
+  return album.recut ? [base, 'recut'] : [base];
 }
 
 /* --------------------------------------------------------------------------
@@ -294,7 +317,9 @@ export function appearances(song: SongView): { album: Album; version: VersionVie
       break;
     }
   }
-  return result;
+
+  // 收录于：按发行时间从旧到新
+  return result.sort((a, b) => a.album.releasedAt.localeCompare(b.album.releasedAt));
 }
 
 /** 该版本显示的标题：版本有标题就用版本的（复刻版后缀、标点），否则用作品标题 */

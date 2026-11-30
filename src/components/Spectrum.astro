@@ -1,5 +1,6 @@
 ---
 import { scaleBand } from 'd3-scale';
+import { toHant } from '../lib/zh';
 import EmptyState from './EmptyState.astro';
 
 export interface SpectrumMark {
@@ -73,7 +74,14 @@ const bars = rows.flatMap((row, rowIndex) =>
         >
           {lanes.map((lane) => (
             <g>
-              <text x="0" y={lane.y + BAR_H - 1} class="spec-label">
+              <text
+                x="0"
+                y={lane.y + BAR_H - 1}
+                class="spec-label"
+                data-zh
+                data-hans={lane.title}
+                data-hant={toHant(lane.title)}
+              >
                 {lane.title}
               </text>
               <text

@@ -152,6 +152,10 @@ const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`)
             var value = dict[lang] && dict[lang][node.dataset.i18n];
             if (value) node.textContent = value;
           });
+          document.querySelectorAll('[data-zh]').forEach(function (node) {
+            var value = lang === 'zh-Hant' ? node.dataset.hant : node.dataset.hans;
+            if (value) node.textContent = value;
+          });
           document.querySelectorAll('[data-i18n-placeholder]').forEach(function (node) {
             var value = dict[lang] && dict[lang][node.dataset.i18nPlaceholder];
             if (value) node.setAttribute('placeholder', value);

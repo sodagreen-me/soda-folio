@@ -1,0 +1,12 @@
+---
+import { toHant } from '../lib/zh';
+
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+const hant = toHant(text);
+---
+
+<span data-zh data-hans={text} data-hant={hant}>{text}</span>

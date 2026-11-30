@@ -1,11 +1,13 @@
 import MiniSearch from 'minisearch';
 import { pinyin } from 'pinyin-pro';
 import { songs } from './data';
+import { toHant } from './zh';
 import { tokenize } from './tokenize';
 
 export interface SearchDoc {
   id: string;
   title: string;
+  titleHant: string;
   aliases: string;
   folio: string;
   pinyin: string;
@@ -16,7 +18,7 @@ export interface SearchDoc {
 
 export const searchOptions = {
   fields: ['title', 'aliases', 'pinyin', 'initials', 'lyrics'],
-  storeFields: ['title', 'folio', 'url'],
+  storeFields: ['title', 'titleHant', 'folio', 'url'],
   searchOptions: {
     boost: { title: 4, aliases: 2, pinyin: 3, initials: 3 },
     prefix: true,
@@ -42,6 +44,7 @@ export function searchDocs(): SearchDoc[] {
     return {
       id: song.id,
       title: song.title,
+      titleHant: toHant(song.title),
       aliases: song.aliases.join(' '),
       folio: song.folio,
       pinyin: pinyin(titles.join(' '), { toneType: 'none', type: 'array' }).join(''),

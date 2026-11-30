@@ -1,6 +1,7 @@
 ---
 import EmptyState from './EmptyState.astro';
 import Tag from './Tag.astro';
+import Title from './Title.astro';
 import Meta from './Meta.astro';
 import VersionChips from './VersionChips.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
@@ -83,8 +84,8 @@ const hasChoice = panels.length > 1;
 </p>
 
 <h1 class="m-0 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
-  {displayTitle(song, version)}
-  <Tag id="artist" label={song.artist} />
+  <Title text={displayTitle(song, version)} />
+  <Tag id="artist" label={version.artist ?? song.artist} />
 </h1>
 
 <div class="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
@@ -203,7 +204,7 @@ const hasChoice = panels.length > 1;
             ]}
             title={item.version.label ?? item.version.releasedAt ?? ''}
           >
-            {item.album.title}
+            <Title text={item.album.title} />
           </a>
         </>
       ))}
@@ -222,7 +223,7 @@ const hasChoice = panels.length > 1;
         <>
           {index > 0 && <span class="px-1.5 text-muted/50">/</span>}
           <a href={track.href} class="text-ink hover:text-brand">
-            {track.label}
+            <Title text={track.label} />
           </a>
         </>
       ))}

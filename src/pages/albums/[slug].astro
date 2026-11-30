@@ -4,6 +4,7 @@ import EmptyState from '../../components/EmptyState.astro';
 import Meta from '../../components/Meta.astro';
 import { DEFAULT_LANG, t } from '../../i18n/ui';
 import Tag from '../../components/Tag.astro';
+import Title from '../../components/Title.astro';
 import { albumTags, albumTracks, albums, displayTitle, songHref, type Album } from '../../lib/data';
 
 export function getStaticPaths() {
@@ -29,7 +30,8 @@ const discs = [...new Set(tracks.map((track) => track.disc))]
 
 const rows = [
   { labelKey: 'album.date' as const, value: album.releasedAt },
-  { labelKey: 'album.kind' as const, valueKey: `kind.${album.kind}` as const },
+  ...(album.streamingAt ? [{ labelKey: 'album.streaming' as const, value: album.streamingAt }] : []),
+  ...(album.releaseNote ? [{ labelKey: 'album.releaseNote' as const, value: album.releaseNote }] : []),
 ];
 ---
 
@@ -41,16 +43,16 @@ const rows = [
   </p>
 
   <h1 class="m-0 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em] text-balance">
-    {album.title}
-    <Tag id="artist" label={album.artist} />
-    {albumTags(album.kind).map((id) => (
+    <Title text={album.title} />
+    <Tag id="artist" label={album.credit ?? album.artist} />
+    {albumTags(album).map((id) => (
       <Tag id={id} label={t(lang, `tag.${id}`)} />
     ))}
   </h1>
 
   <div class="mt-2 flex flex-wrap gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
     <span class="tabular-nums">{album.releasedAt}</span>
-    {songCount > 0 && <span>{t(lang, 'album.trackCount', { n: songCount })}</span>}
+    {tracks.length > 0 && <span>{t(lang, 'album.trackCount', { n: tracks.length })}</span>}
   </div>
 
   {
@@ -68,10 +70,18 @@ const rows = [
         <EmptyState />
       ) : (
         discs.map((group, groupIndex) => (
-          <div class:list={[groupIndex > 0 && 'mt-8']}>
+          <div class:list={[groupIndex > 0 && 'mt-10']}>
             {discs.length > 1 && (
-              <h3 class="mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">
-                {t(lang, 'album.disc', { n: group.disc })}
+              <h3 class="mb-2 flex items-baseline justify-between text-[13px] font-semibold tracking-[0.1em] text-ink">
+                <span>
+                  {t(lang, 'album.disc', { n: group.disc })}
+                  {album.discTitles?.[group.disc - 1] && (
+                    <span class="ml-2 font-normal text-muted">{album.discTitles[group.disc - 1]}</span>
+                  )}
+                </span>
+                <span class="text-[11px] font-normal tracking-[0.06em] text-muted">
+                  {t(lang, 'album.discTracks', { n: group.items.length })}
+                </span>
               </h3>
             )}
             <ul class="m-0 list-none border-t border-line p-0">
@@ -86,7 +96,7 @@ const rows = [
                         {String(track.no).padStart(2, '0')}
                       </span>
                       <span class="min-w-0 flex-1">
-                        {displayTitle(track.song, track.version)}
+                        <Title text={displayTitle(track.song, track.version)} />
                         {track.song.kind !== 'song' && (
                           <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${track.song.kind}`}>
                             {t(lang, `track.${track.song.kind}`)}
@@ -111,7 +121,7 @@ const rows = [
                       <span class="w-[2.5ch] shrink-0 text-xs tabular-nums text-muted">
                         {String(track.no).padStart(2, '0')}
                       </span>
-                      <span class="min-w-0 flex-1">{track.title}</span>
+                      <span class="min-w-0 flex-1"><Title text={track.title} /></span>
                       <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
                         {track.duration ?? ''}
                       </span>
@@ -124,7 +134,7 @@ const rows = [
                         {String(track.no).padStart(2, '0')}
                       </span>
                       <span class="min-w-0 flex-1 text-[15px]">
-                        {track.title}
+                        <Title text={track.title} />
                         <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${track.track}`}>
                           {t(lang, `track.${track.track}`)}
                         </span>

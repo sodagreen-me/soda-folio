@@ -4,7 +4,7 @@ import { z } from 'zod';
  * 数据层 schema。
  * 约定：
  * - 一切内容来自 src/data/*.yaml，构建时用本文件校验，校验失败即构建失败。
- * - 编号（F.001）与版本字母（a/b/c）由此处的顺序推导，不手写。
+ * - 编号（S.001）与版本字母（a/b/c）由此处的顺序推导，不手写。
  */
 
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
@@ -68,6 +68,8 @@ export const versionSchema = z.object({
   lyrics: lyricsSchema.optional(),
   /** 版本标题：复刻版带（苏打绿版）后缀、四季间奏在复刻版里用标点 */
   title: z.string().optional(),
+  /** 版本级演唱者：个别版本是合唱/客座时覆盖作品级艺人 */
+  artist: z.string().optional(),
   note: z.string().optional(),
 });
 export type Version = z.infer<typeof versionSchema>;
@@ -90,7 +92,7 @@ export const songSchema = z.object({
 export type Song = z.infer<typeof songSchema>;
 
 /* — 专辑 — */
-export const ALBUM_KINDS = ['studio', 'live', 'compilation', 'single', 'ep', 'recut'] as const;
+export const ALBUM_KINDS = ['studio', 'live', 'compilation', 'single', 'ep'] as const;
 
 /** 非歌曲轨道类型 */
 export const TRACK_KINDS = ['interlude', 'narration', 'silence', 'instrumental'] as const;
@@ -99,11 +101,23 @@ export type TrackKind = (typeof TRACK_KINDS)[number];
 export const albumSchema = z.object({
   id: nonEmpty.regex(SLUG),
   title: nonEmpty,
-  /** 发行主体；之后会有鱼丁糸、吴青峰等 */
+  /** 分组用的发行主体（苏打绿 / 鱼丁糸 / 吴青峰） */
   artist: z.string().default('苏打绿'),
+  /** 发行者署名（可含合作者），显示成标签；缺省同 artist */
+  credit: z.string().optional(),
   titleEn: z.string().optional(),
   kind: z.enum(ALBUM_KINDS),
+  /** 复刻：可与 studio / live 叠加，界面上是 [ALBUM|LIVE] + [复刻] 两个标签 */
+  recut: z.boolean().default(false),
+  /** 手动指定类型标签（如迷你实况同时挂 LIVE + EP）；不写则按 kind 推导 */
+  tags: z.array(z.string()).optional(),
+  /** 分碟名称，索引 0 对应 CD1 */
+  discTitles: z.array(z.string()).optional(),
   releasedAt: nonEmpty.regex(DATE, '日期格式 YYYY / YYYY-MM / YYYY-MM-DD'),
+  /** 流媒体上线日；与实体发行日不同时用 */
+  streamingAt: z.string().regex(DATE).optional(),
+  /** 发行备注：放在元数据区的「发行备注」一行 */
+  releaseNote: z.string().optional(),
   cover: z.string().optional(),
   note: z.string().optional(),
   tracks: z
