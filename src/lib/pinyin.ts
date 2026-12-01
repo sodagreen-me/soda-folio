@@ -1,4 +1,20 @@
-import { pinyin } from 'pinyin-pro';
+import { customPinyin, pinyin } from 'pinyin-pro';
+
+/**
+ * 多音字按词定音。
+ *
+ * pinyin-pro 默认取常用读音，歌名里的「喔」是叹词，读 o 而不是 wo：
+ * 「你喔！」ni-o、「一起喔喔」yi-qi-o-o。
+ * 只覆盖整词，歌词里「喔喔喔」（鸡鸣）依旧读 wo。
+ *
+ * 所有模块只从这里拿 pinyin，保证词典一定已注册。
+ */
+customPinyin({
+  你喔: 'ni o',
+  一起喔喔: 'yi qi o o',
+});
+
+export { pinyin };
 
 /** 取标题的拼音首字母，用于索引分组；拉丁字母直接用，其余归到 # */
 export function initialOf(title: string): string {

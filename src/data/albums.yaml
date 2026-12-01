@@ -18,7 +18,7 @@ albums:
         versionId: "2005"
       - songId: pin-l
         versionId: "2005"
-      - songId: ni-wo
+      - songId: ni-o
         versionId: "2005"
       - songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
         versionId: "2005"
@@ -286,7 +286,7 @@ albums:
       - songId: pin-l
         versionId: recut
         disc: 1
-      - songId: ni-wo
+      - songId: ni-o
         versionId: recut
         disc: 1
       - songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
@@ -629,7 +629,7 @@ albums:
       - songId: ni-zai-fan-nao-shen-me
         versionId: recut
         disc: 1
-      - songId: yi-qi-wo-wo
+      - songId: yi-qi-o-o
         versionId: ni-zai-fan-nao-shen-me-recut-x12
         disc: 2
       - songId: bu-hao
@@ -1090,11 +1090,11 @@ albums:
     kind: ep
     releasedAt: 2014-04-11
     tracks:
-      - songId: yi-qi-wo-wo
+      - songId: yi-qi-o-o
         versionId: yi-qi-o-o-1
-      - songId: yi-qi-wo-wo
+      - songId: yi-qi-o-o
         versionId: yi-qi-o-o-2
-      - songId: yi-qi-wo-wo
+      - songId: yi-qi-o-o
         versionId: yi-qi-o-o-3
   - id: bai-ri-gao-bie
     title: 百日告别

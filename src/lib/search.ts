@@ -1,5 +1,5 @@
 import MiniSearch from 'minisearch';
-import { pinyin } from 'pinyin-pro';
+import { pinyin } from './pinyin';
 import { songs } from './data';
 import { toHant } from './zh';
 import { tokenize } from './tokenize';

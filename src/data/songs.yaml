@@ -157,7 +157,7 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-  - id: ni-wo
+  - id: ni-o
     title: 你喔！
     aliases:
       - 你喔
@@ -1848,7 +1848,7 @@ songs:
         kind: studio
         albumId: wei-guang
         releasedAt: 2014-07-06
-  - id: yi-qi-wo-wo
+  - id: yi-qi-o-o
     title: 一起喔喔
     versions:
       - id: ni-zai-fan-nao-shen-me-recut-x12
