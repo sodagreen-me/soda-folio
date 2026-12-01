@@ -2,31 +2,64 @@
 
 ## Project Overview
 
-SODA·FOLIO 是一个面向苏打绿（Sodagreen）粉丝的歌词、歌单、创作光谱全收集项目。
+SODA·FOLIO 是面向苏打绿（Sodagreen）粉丝的作品档案：歌词、专辑、演出歌单与创作光谱。
 
-Folio 使用「册叶」的含义，既指包含许多内容的小册子，也呼应吴青峰的「册叶」概念。
+「Folio」取「册叶」之意——既指包含许多内容的小册子，也呼应吴青峰的「册叶」概念。
+
+当前状态：**243 首作品 / 56 张发行物 / 451 个录音版本**。歌词、歌单尚未录入，详见 README 的「待补充」。
 
 ## Tech Stack
 
-- **Framework**: Astro 6 + Tailwind 4
-- **Language**: TypeScript (strict mode)
+- **Framework**: Astro 6.4（静态输出，无后端）
+- **CSS**: Tailwind 4，**通过 `@tailwindcss/postcss` 接入**
+  - 不要改用 `@tailwindcss/vite`：Astro 6 自带 Vite 8（rolldown），该插件会报
+    `Missing field tsconfigPaths on BindingViteResolvePluginConfig.resolveOptions`。
+- **Language**: TypeScript strict（`astro/tsconfigs/strict` + `noUncheckedIndexedAccess`）
 - **Dev Server Port**: 5380
 - **Package Manager**: npm
-- **Data**: YAML/JSON 入库 + Zod schema；未来提供 npm 包，提供歌词数据
-- **Chart**: 手写 SVG/CSS + d3-scale
-- **Search**: MiniSearch + pinyin-pro 建拼音索引
+- **Data**: YAML + Zod（构建期校验，失败即中断构建）
+- **Chart**: 手写 SVG + `d3-scale`
+- **Search**: `minisearch` + `pinyin-pro`，构建时产出 `/search-index`
+- **繁简**: 界面文案走 i18n；标题在构建期用 `opencc-js` 转繁体（devDependency，不进浏览器）
 
-## Project Features
+命令：`npm run dev` / `build` / `preview` / `check`。
 
-- **页面标题**：Home | SODA·FOLIO，子标题示例：Lyrics | SODA·FOLIO
-- **主题色**：#18794E（绿），次主题色：rgba(16,185,129,0.14)；可自定义主题
-- **响应式设计**：mobile-first，所有设备适配
-- **性能优先**：图片响应式加载、字体 CDN + swap
-- **纯静态页面**：无需后端，可部署到任意静态托管服务
-- **语言**：中文为主，默认简体，可切繁体
-- **外部字体**：默认字体（正文）、霞鹜文楷（歌词艺术风格）、Noto Serif TC/SC（中文艺术风格）、Space Grotesk（品牌英文）
+## Project Structure
 
-## 参考项目
+```
+src/data/      songs.yaml / albums.yaml / setlists.yaml / schema.ts
+src/lib/       data.ts（读取校验推导）、search.ts、tokenize.ts、pinyin.ts、zh.ts
+src/i18n/      ui.ts（简繁界面文案）
+src/layouts/   BaseLayout.astro（导航、主题、繁简、字体）
+src/components/ SongRow、SongArticle、VersionChips、Meta、Tag、Title、Spectrum、EmptyState
+src/pages/     路由
+design/        风格样张，纯静态、不参与构建
+```
 
-- 内部项目：[sodagreen.me](https://sodagreen.me)、[play.sodagreen.me](https://play.sodagreen.me)
-- 外部项目：[mayday.blue](https://mayday.blue)、[anpu.me](https://anpu.me)
+## 编辑数据时必须遵守
+
+1. **不要手写编号**。`S.001` 由作品首次发行日期推导，版本字母 `a/b/c` 按发行时间升序推导。
+2. **版本 id 只需在作品内唯一**；跨作品可以重名。
+3. **发行日期**：`releasedAt` 记「能听到的日期」——专辑取整专可完整收听的日期，单曲取最先上线的日期；
+   后上线渠道、分批上线的碟写进 `releaseNote`；分碟差异同时写进版本级 `releasedAt`。
+   **不要写「把版本日期同步成专辑日期」的脚本**，会覆盖分碟与先行单曲。
+4. **复刻**用 `recut: true` 叠加在 `kind` 上，不要新增 `kind: recut`；复刻正规专辑是 `studio+recut`，
+   复刻实况是 `live+recut`。
+5. **括号全角**：`（苏打绿版）`、`（Live in Summer）`；`(feat. …)` 保持半角。
+6. **四季标点**（间奏轨道）用全角：春 `・`、夏 `／`、秋 `：`、冬 `：` `／` `・`。
+   CD2 的交响作品（冬之颂、哼唱光年）不加 `（苏打绿版）` 后缀。
+7. 作品还没入库时用 `pending: true` 占位（给死链），作品建好后链接自动连通。
+8. 合作署名：`album.artist` 只写分组主体（苏打绿），合作者写 `album.credit` 或版本级 `version.artist`。
+
+## UI / 风格约定
+
+- 768px 单栏、纸/墨两色底、品牌绿 `#18794E` 只用于链接、当前项、标签与光谱例外块。
+- 标签跟在名字后面：艺人「苏打绿」（绿）、类型 `ALBUM`/`EP`/`SINGLE`/`LIVE`（各自配色）、复刻另加「复刻」。
+- 不显示英文译名；拉丁标题属于原名，保留。
+- 移动端：顶栏两行、光谱横向滚动（min-width 620px），任何页面不得出现横向溢出。
+- 歌词正文按数据里的 `script` 决定简繁，不做自动转换；标题才做构建期转换。
+
+## 参考
+
+- 内部：[sodagreen.me](https://sodagreen.me)、[play.sodagreen.me](https://play.sodagreen.me)
+- 外部：[anpu.me](https://anpu.me)（版式与信息密度参考）、[mayday.blue](https://mayday.blue)
