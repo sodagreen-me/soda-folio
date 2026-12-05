@@ -1040,13 +1040,13 @@ albums:
     kind: ep
     releasedAt: 2004-07-17
     tracks:
-      - songId: zun-yu
+      - songId: fei-yu-intro
         versionId: fei-yu-single-1
       - songId: fei-yu
         versionId: fei-yu-single-2
       - songId: fei-yu
         versionId: fei-yu-single-3
-      - songId: fei-yu
+      - songId: zun-yu
         versionId: fei-yu-single-4
   - id: wo-de-wei-lai-bu-shi-meng
     title: 我的未来不是梦
@@ -1487,3 +1487,76 @@ albums:
       - songId: zhe-tian
         versionId: zhe-tian-rerecorded-single-1
     rerecorded: true
+  - id: sha-fa-li-you-sha-fa-radio-single
+    title: 沙发里有沙发Radio
+    artist: 鱼丁糸
+    kind: single
+    releasedAt: 2020-08-07
+    tracks:
+      - songId: sha-fa-li-you-sha-fa-radio
+        versionId: sha-fa-li-you-sha-fa-radio-single-1
+  - id: zhong-dian-qi-dian-single
+    title: 终点起点
+    artist: 鱼丁糸
+    kind: single
+    releasedAt: 2021-06-25
+    note: 《池堂怪谈》先行单曲
+    tracks:
+      - songId: zhong-dian-qi-dian
+        versionId: zhong-dian-qi-dian-single-1
+  - id: jiu-qi-guai-single
+    title: 我就奇怪
+    artist: 鱼丁糸
+    kind: single
+    releasedAt: 2021-07-30
+    note: 《池堂怪谈》先行单曲
+    tracks:
+      - songId: jiu-qi-guai
+        versionId: jiu-qi-guai-single-1
+  - id: feng-mi-ren-shen-single
+    title: 蜂蜜人蔘
+    artist: 鱼丁糸
+    kind: single
+    releasedAt: 2021-08-13
+    note: 《池堂怪谈》先行单曲
+    tracks:
+      - songId: feng-mi-ren-shen
+        versionId: feng-mi-ren-shen-single-1
+  - id: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni-single
+    title: 在世界的尽头大声地说我恨你
+    artist: 鱼丁糸
+    kind: single
+    releasedAt: 2021-08-27
+    note: 《池堂怪谈》先行单曲
+    tracks:
+      - songId: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni
+        versionId: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni-single-1
+  - id: chi-tang-guai-tan
+    title: 池堂怪谈
+    artist: 鱼丁糸
+    kind: studio
+    releasedAt: 2021-09-17
+    note: 苏打绿以分身乐团鱼丁糸名义发行的首张专辑
+    tracks:
+      - songId: qi-dian-zhong-dian
+        versionId: "2021"
+      - songId: jiu-qi-guai
+        versionId: "2021"
+      - songId: feng-mi-ren-shen
+        versionId: "2021"
+      - songId: joyful-day
+        versionId: "2021"
+      - songId: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni
+        versionId: "2021"
+      - songId: sorry-qing-chun
+        versionId: "2021"
+      - songId: nao-bo-ruo
+        versionId: "2021"
+      - songId: wo-jiu-shi-ge-pu-shi-wu-hua-de-bass-shou
+        versionId: "2021"
+      - songId: xian-shuo-xian-ying
+        versionId: "2021"
+      - songId: xing-yue-hua-huo
+        versionId: "2021"
+      - songId: zhong-dian-qi-dian
+        versionId: "2021"

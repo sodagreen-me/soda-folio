@@ -20,6 +20,14 @@ songs:
         kind: studio
         albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
+  - id: fei-yu-intro
+    title: 飞鱼（Intro）
+    kind: instrumental
+    versions:
+      - id: fei-yu-single-1
+        kind: studio
+        albumId: fei-yu-single
+        releasedAt: 2004-07-17
   - id: fei-yu
     title: 飞鱼
     aliases:
@@ -52,11 +60,6 @@ songs:
         albumId: fei-yu-single
         releasedAt: 2004-07-17
         title: 飞鱼（The Voice Remix）
-      - id: fei-yu-single-4
-        kind: studio
-        albumId: fei-yu-single
-        releasedAt: 2004-07-17
-        title: 飞鱼（Orchestral Version）
       - id: shi-nian-yi-ke-2
         kind: live
         albumId: shi-nian-yi-ke
@@ -1867,12 +1870,12 @@ songs:
         albumId: yi-qi-o-o
         releasedAt: 2014-04-11
       - id: yi-qi-o-o-2
-        kind: studio
+        kind: remix
         albumId: yi-qi-o-o
         releasedAt: 2014-04-11
         title: 一起喔喔（Chill Mix）
       - id: yi-qi-o-o-3
-        kind: studio
+        kind: remix
         albumId: yi-qi-o-o
         releasedAt: 2014-04-11
         title: 一起喔喔（Glamour Mix）
@@ -2263,11 +2266,10 @@ songs:
   - id: zun-yu
     title: 鳟鱼
     versions:
-      - id: fei-yu-single-1
+      - id: fei-yu-single-4
         kind: studio
         albumId: fei-yu-single
         releasedAt: 2004-07-17
-        title: 飞鱼（Intro）
       - id: sodagreen-2005-rerecorded-f13
         kind: rerecorded
         title: 鳟鱼（苏打绿版）
@@ -3207,3 +3209,261 @@ songs:
         title: Four Seasons
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
+  - id: sha-fa-li-you-sha-fa-radio
+    title: 沙发里有沙发Radio
+    artist: 鱼丁糸
+    aliases:
+      - 沙發裡有沙發Radio
+    versions:
+      - id: sha-fa-li-you-sha-fa-radio-single-1
+        kind: studio
+        albumId: sha-fa-li-you-sha-fa-radio-single
+        releasedAt: 2020-08-07
+        duration: 3:26
+        credits:
+          lyricist:
+            - 史俊威
+            - 吴青峰
+          composer:
+            - 谢馨仪
+            - 吴青峰
+  - id: zhong-dian-qi-dian
+    title: 终点起点
+    artist: 鱼丁糸
+    aliases:
+      - 終點起點
+    versions:
+      - id: zhong-dian-qi-dian-single-1
+        kind: studio
+        albumId: zhong-dian-qi-dian-single
+        releasedAt: 2021-06-25
+        duration: 5:02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 5:02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
+  - id: jiu-qi-guai
+    title: 我就奇怪
+    artist: 鱼丁糸
+    versions:
+      - id: jiu-qi-guai-single-1
+        kind: studio
+        albumId: jiu-qi-guai-single
+        releasedAt: 2021-07-30
+        duration: 3:25
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 谢馨仪
+            - 吴青峰
+            - 史俊威
+            - 龚钰祺
+            - 刘家凯
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 3:25
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 谢馨仪
+            - 吴青峰
+            - 史俊威
+            - 龚钰祺
+            - 刘家凯
+  - id: feng-mi-ren-shen
+    title: 蜂蜜人蔘
+    artist: 鱼丁糸
+    aliases:
+      - 蜂蜜人参
+    versions:
+      - id: feng-mi-ren-shen-single-1
+        kind: studio
+        albumId: feng-mi-ren-shen-single
+        releasedAt: 2021-08-13
+        duration: 3:57
+        credits:
+          lyricist:
+            - 程伟豪
+            - 吴青峰
+          composer:
+            - 吴青峰
+            - 刘家凯
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 3:57
+        credits:
+          lyricist:
+            - 程伟豪
+            - 吴青峰
+          composer:
+            - 吴青峰
+            - 刘家凯
+  - id: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni
+    title: 在世界的尽头大声地说我恨你
+    artist: 鱼丁糸
+    aliases:
+      - 在世界的盡頭大聲地說我恨你
+    versions:
+      - id: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni-single-1
+        kind: studio
+        albumId: zai-shi-jie-de-jin-tou-da-sheng-de-shuo-wo-hen-ni-single
+        releasedAt: 2021-08-27
+        duration: 3:56
+        credits:
+          lyricist:
+            - 吴青峰
+            - 谢馨仪
+            - 龚钰祺
+            - 史俊威
+            - 何景扬
+            - 刘家凯
+          composer:
+            - 吴青峰
+            - 何景扬
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 3:56
+        credits:
+          lyricist:
+            - 吴青峰
+            - 谢馨仪
+            - 龚钰祺
+            - 史俊威
+            - 何景扬
+            - 刘家凯
+          composer:
+            - 吴青峰
+            - 何景扬
+  - id: qi-dian-zhong-dian
+    title: 起点终点
+    artist: 鱼丁糸
+    aliases:
+      - 起點終點
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 1:31
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
+            - 龚钰祺
+  - id: joyful-day
+    title: Joyful Day
+    artist: 鱼丁糸
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 4:02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
+  - id: sorry-qing-chun
+    title: Sorry 青春
+    artist: 鱼丁糸
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 4:14
+        credits:
+          lyricist:
+            - 吴青峰
+            - 龚钰祺
+            - 程伟豪
+          composer:
+            - 吴青峰
+            - 刘家凯
+  - id: nao-bo-ruo
+    title: 脑波弱
+    artist: 鱼丁糸
+    aliases:
+      - 腦波弱
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 3:33
+        credits:
+          lyricist:
+            - 吴青峰
+            - 程伟豪
+          composer:
+            - 吴青峰
+            - 刘家凯
+  - id: wo-jiu-shi-ge-pu-shi-wu-hua-de-bass-shou
+    title: 我就是个朴实无华的Bass手
+    artist: 鱼丁糸
+    aliases:
+      - 我就是個樸實無華的Bass手
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 2:55
+        credits:
+          lyricist:
+            - 龚钰祺
+            - 谢馨仪
+            - 刘家凯
+          composer:
+            - 龚钰祺
+  - id: xian-shuo-xian-ying
+    title: 先说先赢
+    artist: 鱼丁糸
+    aliases:
+      - 先說先贏
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 3:25
+        credits:
+          lyricist:
+            - 何景扬
+          composer:
+            - 何景扬
+  - id: xing-yue-hua-huo
+    title: 星月花火
+    artist: 鱼丁糸
+    versions:
+      - id: "2021"
+        kind: studio
+        albumId: chi-tang-guai-tan
+        releasedAt: 2021-09-17
+        duration: 4:06
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威

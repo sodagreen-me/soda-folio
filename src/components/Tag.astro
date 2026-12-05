@@ -7,6 +7,14 @@ interface Props {
 }
 
 const { id, label } = Astro.props;
+
+/** 鱼丁糸的艺人标签单独用亮黄色，和「苏打绿」的绿区分 */
+const isOean = id === 'artist' && (label.includes('鱼丁糸') || label.includes('魚丁糸'));
 ---
 
-<span class:list={['tag', `tag-${id}`]} data-zh data-hans={label} data-hant={toHant(label)}>{label}</span>
+<span
+  class:list={['tag', `tag-${id}`, isOean && 'tag-artist-oean']}
+  data-zh
+  data-hans={label}
+  data-hant={toHant(label)}>{label}</span
+>

@@ -134,6 +134,12 @@
     color: #18794e;
   }
 
+  /* 鱼丁糸：亮黄系的软色块，和其他标签同一套「浅底 + 深字」 */
+  .tag-artist-oean {
+    background: rgba(255, 214, 10, 0.28);
+    color: #6f5700;
+  }
+
   .tag-album {
     background: rgba(47, 72, 88, 0.11);
     color: #2f4858;
@@ -171,6 +177,9 @@
   [data-theme="dark"] .tag-single { background: rgba(127, 178, 201, 0.16); color: #9ac4d6; }
   [data-theme="dark"] .tag-ep { background: rgba(185, 169, 201, 0.16); color: #c9bbd8; }
   [data-theme="dark"] .tag-compilation { background: rgba(159, 184, 191, 0.16); color: #b7ccd2; }
+
+  /* 深色下同样用亮黄文字，需要比 .tag-artist 的深色规则更具体 */
+  [data-theme="dark"] .tag-artist-oean { background: rgba(255, 214, 10, 0.16); color: #ffd60a; }
 
   @media (max-width: 560px) {
     .lyrics {

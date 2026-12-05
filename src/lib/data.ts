@@ -66,8 +66,19 @@ function readFile<T>(name: string, schema: ZodType<T>): T {
 
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz';
 
-export function folioOf(index: number): string {
-  return `S.${String(index + 1).padStart(3, '0')}`;
+/** 编号前缀：按演唱者分组编号，S = 苏打绿，Y = 鱼丁糸 */
+const FOLIO_PREFIXES = [
+  { artist: '苏打绿', prefix: 'S' },
+  { artist: '鱼丁糸', prefix: 'Y' },
+] as const;
+
+/** 合作署名（如 Pada/苏打绿）按其中包含的发行主体归组 */
+function folioPrefix(artist: string): string | undefined {
+  return FOLIO_PREFIXES.find(({ artist: name }) => artist.includes(name))?.prefix;
+}
+
+export function folioOf(prefix: string, index: number): string {
+  return `${prefix}.${String(index + 1).padStart(3, '0')}`;
 }
 
 export type VersionView = Version & {
@@ -156,7 +167,7 @@ const firstSeen = (song: Song): string => {
   return dates[0] ?? '9999';
 };
 
-// 编号按「作品首次出现」的时间排，早的在前；同日保持数据顺序
+// 作品按「首次出现」的时间排，早的在前；同日保持数据顺序
 const orderedSongs = songsData.songs
   .map((song, index) => ({ song, index }))
   .sort(
@@ -164,8 +175,19 @@ const orderedSongs = songsData.songs
       firstSeen(a.song).localeCompare(firstSeen(b.song)) || a.index - b.index,
   );
 
-export const songs: SongView[] = orderedSongs.map(({ song }, index) => {
-  const folio = folioOf(index);
+// 编号在各自演唱者内计数：苏打绿 S.001…、鱼丁糸 Y.001…
+const folioCounters = new Map<string, number>();
+
+export const songs: SongView[] = orderedSongs.map(({ song }) => {
+  const prefix = folioPrefix(song.artist);
+  if (!prefix) {
+    throw new Error(
+      `[data] 作品 ${song.id} 的演唱者「${song.artist}」还没有编号前缀，请在 data.ts 的 FOLIO_PREFIXES 里补上`,
+    );
+  }
+  const count = folioCounters.get(prefix) ?? 0;
+  folioCounters.set(prefix, count + 1);
+  const folio = folioOf(prefix, count);
 
   // 版本按发行时间排序（早的在前），版本字母 a/b/c 随之分配
   const ordered = [...song.versions].sort((a, b) => {
@@ -183,7 +205,7 @@ export const songs: SongView[] = orderedSongs.map(({ song }, index) => {
   }));
   const primary = versions[0];
   if (!primary) throw new Error(`[data] 作品 ${song.id} 至少需要一个版本`);
-  return { ...song, number: index + 1, folio, versions, primary };
+  return { ...song, number: count + 1, folio, versions, primary };
 });
 
 /** 专辑按发行时间倒序（精确到日） */

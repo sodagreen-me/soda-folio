@@ -1,6 +1,7 @@
 ---
 import Tag from './Tag.astro';
 import Title from './Title.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
 import type { SongView } from '../lib/data';
 
 interface Props {
@@ -8,6 +9,7 @@ interface Props {
 }
 
 const { song } = Astro.props;
+const lang = DEFAULT_LANG;
 const year = song.primary.releasedAt?.slice(0, 4) ?? '';
 ---
 
@@ -19,6 +21,11 @@ const year = song.primary.releasedAt?.slice(0, 4) ?? '';
     <span class="w-12 shrink-0 text-xs tabular-nums text-muted">{song.folio}</span>
     <span class="min-w-0 flex-1">
       <Title text={song.title} />
+      {song.kind !== 'song' && (
+        <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${song.kind}`}>
+          {t(lang, `track.${song.kind}`)}
+        </span>
+      )}
       <span class="ml-2 inline-block align-[0.15em]"><Tag id="artist" label={song.artist} /></span>
     </span>
     <span class="shrink-0 text-[11.5px] tabular-nums text-muted">{year}</span>
