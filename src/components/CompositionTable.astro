@@ -1,0 +1,315 @@
+---
+import Title from './Title.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+import { toHant } from '../lib/zh';
+import type { CompositionView, CompositionYear } from '../lib/data';
+
+interface Props {
+  groups: CompositionYear[];
+}
+
+const { groups } = Astro.props;
+const lang = DEFAULT_LANG;
+
+/** 词曲两格给读屏用的完整说法 */
+/** 数据里的中文（备注等）跟着简繁切换走 */
+function zhAttrs(text: string) {
+  return { 'data-zh': true, 'data-hans': text, 'data-hant': toHant(text) };
+}
+
+/** 备注里可以用〈标题|songId〉指向站内作品 */
+function noteSegments(note: string) {
+  const pattern = /〈([^|〉]+)\|([a-z0-9-]+)〉/g;
+  const parts: { text?: string; title?: string; id?: string }[] = [];
+  let last = 0;
+  let hit: RegExpExecArray | null;
+  while ((hit = pattern.exec(note))) {
+    if (hit.index > last) parts.push({ text: note.slice(last, hit.index) });
+    parts.push({ title: hit[1], id: hit[2] });
+    last = hit.index + hit[0].length;
+  }
+  if (last < note.length) parts.push({ text: note.slice(last) });
+  return parts;
+}
+
+function marksLabel(row: CompositionView): string {
+  const parts: string[] = [];
+  if (row.lyric) parts.push(t(lang, 'spectrum.lyricLong'));
+  if (row.music) parts.push(t(lang, 'spectrum.musicLong'));
+  return parts.join('、');
+}
+---
+
+<div class="comp">
+  {
+    groups.map((group) => (
+      <section id={group.year === null ? 'y-unknown' : `y-${group.year}`} class="scroll-mt-24">
+        <h2 class="comp-year">
+          {group.year === null ? (
+            <span data-i18n="spectrum.unknownYear">{t(lang, 'spectrum.unknownYear')}</span>
+          ) : (
+            <span class="tabular-nums">{group.year}</span>
+          )}
+          <span class="comp-count tabular-nums">
+            {group.total !== undefined
+              ? group.approx
+                ? `${group.total}+`
+                : group.total
+              : group.year === null
+                ? group.rows.length
+                : `${group.rows.length}+`}
+            <span data-i18n="spectrum.unitSongs"> {t(lang, 'spectrum.unitSongs')}</span>
+          </span>
+        </h2>
+
+        <div class="comp-head">
+          <span data-i18n="spectrum.colNumber">{t(lang, 'spectrum.colNumber')}</span>
+          <span data-i18n="spectrum.colTitle">{t(lang, 'spectrum.colTitle')}</span>
+          <span data-i18n="spectrum.colFirst">{t(lang, 'spectrum.colFirst')}</span>
+          <span data-i18n="spectrum.colNote">{t(lang, 'spectrum.colNote')}</span>
+        </div>
+
+        <ul class="m-0 list-none border-t border-line p-0">
+          {group.rows.map((row) => (
+            <li class="comp-row border-b border-line">
+              <span class:list={['comp-no', row.changed && 'is-changed']}>
+                {row.changed ? (
+                  <>
+                    <del>{row.previous}</del>
+                    <span class="comp-next">
+                      <span class="comp-arrow" aria-hidden="true">→</span>
+                      <span>{row.current}</span>
+                    </span>
+                  </>
+                ) : (
+                  <span class:list={[!row.current && 'text-muted/50']}>{row.current ?? '—'}</span>
+                )}
+              </span>
+
+              <span class="comp-title">
+                {row.song ? (
+                  <a href={`/lyrics/${row.song.id}`} class="comp-title-link">
+                    <Title text={row.title} />
+                  </a>
+                ) : (
+                  <span class="comp-title-text"><Title text={row.title} /></span>
+                )}
+                <span class="comp-marks" role="img" aria-label={marksLabel(row)}>
+                  {row.lyric && (
+                    <span data-i18n="spectrum.lyric" aria-hidden="true">
+                      {t(lang, 'spectrum.lyric')}
+                    </span>
+                  )}
+                  {row.music && (
+                    <span data-i18n="spectrum.music" aria-hidden="true">
+                      {t(lang, 'spectrum.music')}
+                    </span>
+                  )}
+                </span>
+              </span>
+
+              <span class="comp-first">
+                {row.firstYear && <span class="comp-first-year">{row.firstYear}</span>}
+                {row.firstBy && <Title text={row.firstBy} />}
+                {row.firstAlbum &&
+                  (row.firstAlbumId ? (
+                    <a class="comp-album" href={`/albums/${row.firstAlbumId}`}>《<Title text={row.firstAlbum} />》</a>
+                  ) : (
+                    <span class="comp-album">《<Title text={row.firstAlbum} />》</span>
+                  ))}
+                {!row.firstYear && !row.firstBy && !row.firstAlbum && (
+                  <span data-i18n="spectrum.unreleased">{t(lang, 'spectrum.unreleased')}</span>
+                )}
+              </span>
+
+              {(row.includes.length > 0 || row.note) && (
+                <span class="comp-note">
+                  {row.note && noteSegments(row.note).map((seg) => seg.id ? <a class="comp-album" href={`/lyrics/${seg.id}`}>〈<Title text={seg.title ?? ''} />〉</a> : <span {...zhAttrs(seg.text ?? '')}>{seg.text}</span>)}{row.includes.length > 0 && row.note && '；'}{row.includes.map((include, index) => (
+                    <Fragment>{index > 0 && '；'}{include.year && <span class="comp-year-num">{include.year}</span>}<span data-i18n="spectrum.includedIn">{t(lang, 'spectrum.includedIn')}</span>{include.albumId ? <a class="comp-album" href={`/albums/${include.albumId}`}>《<Title text={include.album ?? ''} />》</a> : include.album ? <span class="comp-album">《<Title text={include.album} />》</span> : null}</Fragment>
+                  ))}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .comp-head,
+  .comp-row {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1.3fr) minmax(0, 1.1fr) minmax(0, 1.1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+  }
+
+  .comp-year {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 2.2rem 0 0.55rem;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+  }
+
+  .comp > section:first-child .comp-year {
+    margin-top: 1.5rem;
+  }
+
+  .comp-count {
+    font-size: 10.5px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    opacity: 0.75;
+  }
+
+  .comp-head {
+    padding: 0 0.25rem 0.4rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    opacity: 0.85;
+  }
+
+  .comp-row {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .comp-no {
+    font-size: 11.5px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .comp-no.is-changed {
+    color: var(--ink);
+  }
+
+  .comp-no del {
+    color: var(--muted);
+    opacity: 0.6;
+  }
+
+  .comp-next {
+    white-space: nowrap;
+  }
+
+  .comp-arrow {
+    margin: 0 0.3em;
+    font-size: 10px;
+    color: var(--muted);
+  }
+
+  .comp-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    min-width: 0;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .comp-title-link,
+  .comp-title-text {
+    min-width: 0;
+  }
+
+  .comp-title-link {
+    color: var(--ink);
+  }
+
+  .comp-title-link:hover {
+    color: var(--brand);
+    text-decoration: none;
+  }
+
+  .comp-marks {
+    display: inline-flex;
+    flex: none;
+    gap: 0.3rem;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .comp-first {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 0.4em;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .comp-first-year {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .comp-album {
+    min-width: 0;
+  }
+
+  .comp-note {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .comp-year-num {
+    margin-right: 0.4em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  a.comp-album {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 2px;
+  }
+
+  a.comp-album:hover {
+    color: var(--brand);
+    text-decoration-color: var(--brand);
+  }
+
+  @media (max-width: 639px) {
+    .comp-head {
+      display: none;
+    }
+
+    .comp-row {
+      grid-template-columns: auto minmax(0, 1fr);
+      grid-template-areas:
+        'no title'
+        '. first'
+        '. note';
+      row-gap: 0.1rem;
+    }
+
+    .comp-no {
+      grid-area: no;
+      padding-top: 0.1em;
+    }
+
+    .comp-title {
+      grid-area: title;
+    }
+
+    .comp-first {
+      grid-area: first;
+    }
+
+    .comp-note {
+      grid-area: note;
+    }
+  }
+</style>

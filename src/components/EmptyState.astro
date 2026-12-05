@@ -1,19 +1,25 @@
 ---
+import { DEFAULT_LANG, t, type MessageKey } from '../i18n/ui';
+
 interface Props {
+  /** 现成文案，按构建期语言渲染，不随简繁切换 */
   text?: string;
+  /** 文案的 i18n key：给了就随简繁切换 */
+  textKey?: MessageKey;
   hint?: string;
+  hintKey?: MessageKey;
 }
 
-const { text, hint } = Astro.props;
+const { text, textKey, hint, hintKey } = Astro.props;
 ---
 
 <div class="rounded-lg border border-dashed border-line px-5 py-10 text-center">
-  <p class="m-0 text-sm text-muted" {...(text ? {} : { 'data-i18n': 'empty.default' })}>
-    {text ?? '尚未录入。'}
+  <p class="m-0 text-sm text-muted" data-i18n={textKey ?? (text ? undefined : 'empty.default')}>
+    {text ?? t(DEFAULT_LANG, textKey ?? 'empty.default')}
   </p>
   {
     hint && (
-      <p class="mt-1.5 text-xs text-muted/80" data-i18n="empty.dataHint">
+      <p class="mt-1.5 text-xs text-muted/80" data-i18n={hintKey}>
         {hint}
       </p>
     )

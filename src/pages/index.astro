@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import EmptyState from '../components/EmptyState.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import { recentVersions, stats } from '../lib/data';
+import { compositions, recentVersions, stats } from '../lib/data';
 
 const lang = DEFAULT_LANG;
 
@@ -10,7 +10,7 @@ const entries = [
   { href: '/lyrics', key: 'nav.lyrics' as const, count: stats.songs },
   { href: '/albums', key: 'nav.albums' as const, count: stats.albums },
   { href: '/setlists', key: 'nav.setlists' as const, count: stats.setlists },
-  { href: '/spectrum', key: 'nav.spectrum' as const, count: 0 },
+  { href: '/spectrum', key: 'nav.spectrum' as const, count: compositions.length },
   { href: '/stats', key: 'nav.stats' as const, count: 0 },
   { href: '/about', key: 'nav.about' as const, count: 0 },
 ];

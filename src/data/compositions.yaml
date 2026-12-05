@@ -1,0 +1,820 @@
+# 吴青峰创作记录（创作光谱）
+#
+# 一条创作 = 一行，按 created（创作年）升序排，同一年内按编号排。
+# 编号是他自己做的创作序号，先后有过两版：v1 记旧版，v2 记现行版；
+# 一首歌在两版之间合号、拆号时写数组，例：v1: [qf.41, qf.42]。
+#
+# counts 是他本人给出的每年创作数量。当年只公开了一部分曲目时，
+# 表格只显示这个数字，不硬凑曲目。
+#
+# 字段说明：
+#   title    歌名
+#   created  创作年份，定不下来就留空（表格归入「年份未详」）
+#   lyric    是否参与作词；music 是否参与作曲，至少一个为 true
+#   number   v1 旧版编号 / v2 现行编号 / note 说明
+#   first    首次发行：year 年份、by 演唱者、album 发行物（专辑/单曲/EP 都记在这里）、
+#            albumId 站内发行物（可跳转）
+#            整块不写时，从 songId 指向的作品最早那一版回退
+#   songId   站内作品 id，有则曲名链接到歌词页
+#   note     备注列
+counts:
+  - year: 2000
+    count: 9
+  - year: 2001
+    count: 21
+  - year: 2002
+    count: 20
+    approx: true
+  - year: 2003
+    count: 21
+    approx: true
+  - year: 2004
+    count: 32
+  - year: 2006
+    count: 3
+  - year: 2008-2009
+    count: 30
+
+compositions:
+  - id: kui
+    title: 窥
+    created: 2000
+    lyric: true
+    music: true
+    number: { v2: qf.1 }
+    first: { year: 2001, by: 苏打绿, album: 少年ㄞ国 }
+    songId: kui
+    includes:
+      - { year: 2005, albumId: sodagreen-2005 }
+      - { year: 2019, albumId: kui-ji-mo-de-shi-hou }
+  - id: ji-mo-de-shi-hou
+    title: 寂寞的时候
+    created: 2000
+    lyric: true
+    music: true
+    number: { v2: qf.2 }
+    songId: ji-mo-de-shi-hou
+    note: 也收录于大学毕业设计手工EP
+  - id: chi-dao-qian-nian
+    title: 迟到千年
+    created: 2000
+    lyric: true
+    music: true
+    number: { v2: qf.9 }
+    songId: chi-dao-qian-nian
+    note: 也收录于大学毕业设计手工EP
+  - id: hou-hui-mo-ji
+    title: 后悔莫及
+    created: 2000
+    lyric: true
+    music: true
+    songId: hou-hui-mo-ji
+  - id: zhui-luo
+    title: 坠落
+    created: 2000
+    lyric: true
+    music: true
+    songId: zhui-luo
+    includes:
+      - { year: 2006, albumId: xiao-yu-zhou }
+  - id: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+    title: 降落练习存在孪生基因
+    created: 2000
+    lyric: true
+    music: true
+    songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+  - id: duo-xi-wang-ni-zai
+    title: 多希望你在
+    created: 2000
+    lyric: true
+    music: true
+    first: { year: 2008, by: 萧敬腾, album: 萧敬腾 }
+  - id: you-le
+    title: 游乐
+    created: 2001
+    lyric: true
+    music: true
+    number: { v2: qf.17 }
+    songId: you-le
+  - id: qiang-wai-de-feng-jing
+    title: 墙外的风景
+    created: 2001
+    lyric: true
+    music: true
+    songId: qiang-wai-de-feng-jing
+    note: 原名〈无关〉
+  - id: tou-xian-de-chi-bang
+    title: 偷闲的翅膀
+    created: 2001
+    lyric: true
+    music: false
+    songId: tou-xian-de-chi-bang
+    note: 与谢馨仪共同作词
+  - id: chao
+    title: 吵
+    created: 2001
+    lyric: true
+    music: false
+    songId: chao
+  - id: xiang-dui-lun-i
+    title: 相对论I
+    created: 2001
+    lyric: true
+    music: true
+  - id: xiang-dui-lun-ii
+    title: 相对论II
+    created: 2001
+    lyric: true
+    music: true
+  - id: xiang-dui-lun-iii
+    title: 相对论III
+    created: 2001
+    lyric: true
+    music: true
+  - id: xiang-dui-lun-iv
+    title: 相对论IV
+    created: 2001
+    lyric: true
+    music: true
+    songId: xiang-dui-lun-iv
+  - id: bu-ji-yu
+    title: 不及雨
+    created: 2002
+    lyric: true
+    music: true
+    number: { v2: qf.33 }
+    first: { year: 2018, by: 张碧晨, album: 不及雨 }
+  - id: hua-cha
+    title: 花茶
+    created: 2002
+    lyric: true
+    music: true
+    number: { v1: qf.34, v2: qf.35 }
+    songId: hua-cha
+  - id: xiang-xin
+    title: 相信
+    created: 2002
+    lyric: true
+    music: true
+    number: { v1: qf.37, v2: qf.38 }
+    songId: xiang-xin
+  - id: tai-kong-chuan
+    title: 太空船
+    created: 2002
+    lyric: true
+    music: true
+    number: { v2: qf.49 }
+    songId: tai-kong-chuan
+  - id: bai-ri-chu-mo-de-yue-qiu
+    title: 白日出没的月球
+    created: 2002
+    lyric: true
+    music: true
+    number: { v1: qf.48, v2: qf.54 }
+    songId: bai-ri-chu-mo-de-yue-qiu
+  - id: kong-qi-zhong-de-shi-ting-yu-huan-jue
+    title: 空气中的视听与幻觉
+    created: 2002
+    lyric: true
+    music: true
+    songId: kong-qi-zhong-de-shi-ting-yu-huan-jue
+  - id: diao-le
+    title: 掉了
+    created: 2002
+    lyric: true
+    music: true
+    first: { year: 2009, by: 张惠妹, album: 阿密特 }
+  - id: xiang
+    title: 翔
+    created: 2002
+    lyric: true
+    music: true
+    first: { year: 2013, by: 陶晶莹, album: 真的假的 }
+  - id: tong-kuai-de-ai-yan
+    title: 痛快的哀艳
+    created: 2002
+    lyric: true
+    music: true
+    songId: tong-kuai-de-ai-yan
+  - id: fei-yu
+    title: 飞鱼
+    created: 2002
+    lyric: true
+    music: true
+    songId: fei-yu
+    includes:
+      - { year: 2005, albumId: sodagreen-2005 }
+  - id: cai-se-xiang-pian
+    title: 彩色相片
+    created: 2002
+    lyric: true
+    music: true
+    first: { year: 2012, by: 蔡依林, album: MUSE }
+  - id: zai-shi-jian-mian-qian
+    title: 在时间面前
+    created: 2003
+    lyric: true
+    music: true
+    first: { year: 2012, by: 容祖儿, album: Moment }
+  - id: tian-tian-qing-lang
+    title: 天天晴朗
+    created: 2003
+    lyric: true
+    music: true
+    songId: tian-tian-qing-lang
+    note: 原名〈蔚宇〉
+  - id: zhi-zhu-tian-kong
+    title: 蜘蛛天空
+    created: 2003
+    lyric: true
+    music: true
+    songId: zhi-zhu-tian-kong
+  - id: xiao-yu-zhou
+    title: 小宇宙
+    created: 2003
+    lyric: true
+    music: true
+    songId: xiao-yu-zhou
+  - id: lan-yan-jing
+    title: 蓝眼睛
+    created: 2003
+    lyric: true
+    music: true
+    number: { v2: qf.60 }
+    songId: lan-yan-jing
+  - id: shi-wo-de-hai
+    title: 是我的海
+    created: 2003
+    lyric: true
+    music: true
+    songId: shi-wo-de-hai
+  - id: zuo-bian
+    title: 左边
+    created: 2003
+    lyric: true
+    music: true
+    number: { v1: qf.61, v2: qf.62 }
+    songId: zuo-bian
+  - id: luo-sheng-men
+    title: 罗生门
+    created: 2003
+    lyric: true
+    music: true
+    number: { v1: qf.62, v2: qf.64 }
+    first: { year: 2008, by: 吴青峰, album: 向左走·向右走 音乐剧配乐专辑 }
+    songId: luo-sheng-men
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - id: tai-kong
+    title: 太空
+    created: 2003
+    lyric: true
+    music: true
+    number: { v2: qf.63 }
+    songId: tai-kong
+    includes:
+      - { year: 2019, albumId: tai-kong-ren }
+  - id: zhe-yang-de-yi-ge-ma-fan
+    title: 这样的一个麻烦
+    created: 2003
+    lyric: true
+    music: true
+    first: { year: 2009, by: 陈奕迅, album: 上五楼的快活 }
+  - id: wu-yan-ge
+    title: 无言歌
+    created: 2003
+    lyric: true
+    music: true
+    songId: wu-yan-ge
+  - id: bei-yu-kun-zhu-de-cheng-shi
+    title: 被雨困住的城市
+    created: 2003
+    lyric: true
+    music: true
+    songId: bei-yu-kun-zhu-de-cheng-shi
+  - id: i-don-t-care
+    title: I Don't Care
+    created: 2003
+    lyric: true
+    music: true
+    songId: i-don-t-care
+  - id: deng-ni-xiang
+    title: 等你像
+    created: 2003
+    lyric: true
+    music: true
+    first: { year: 2019, by: 张碧晨, album: 等你像 }
+  - id: i-will-be-with-you
+    title: I will be with you
+    created: 2003
+    lyric: true
+    music: true
+    first: { year: 2014, by: 许茹芸, album: 奇迹 }
+    note: 原名〈黑色围巾〉
+  - id: oh-oh-oh-oh
+    title: oh oh oh oh……
+    created: 2003
+    lyric: true
+    music: true
+    songId: oh-oh-oh-oh
+  - id: that-moment-is-over
+    title: That Moment Is Over
+    created: 2003
+    lyric: true
+    music: true
+    songId: that-moment-is-over
+  - id: fu-hao
+    title: 符号
+    created: 2003
+    lyric: true
+    music: true
+    songId: fu-hao
+  - id: yu-wang-fan-guang
+    title: 欲望反光
+    created: 2003
+    lyric: true
+    music: true
+    first: { year: 2018, by: 萧敬腾, album: 欲望反光 }
+  - id: cheng-shi
+    title: 城市
+    created: 2003
+    lyric: true
+    music: true
+    number: { v1: qf.79, v2: qf.80 }
+    songId: cheng-shi
+  - id: ni-o
+    title: 你喔！
+    created: 2003
+    lyric: true
+    music: true
+    songId: ni-o
+  - id: fei-luo-meng-xiao-jie
+    title: 费洛蒙小姐
+    created: 2004
+    lyric: false
+    music: true
+    number: { v2: qf.91 }
+    songId: fei-luo-meng-xiao-jie
+    note: 2004 年为舞台剧《踏青去》谱曲
+  - id: wo-hui-wo-hui
+    title: 我会我会
+    created: 2004
+    lyric: false
+    music: true
+    number: { v2: qf.92 }
+    songId: wo-hui-wo-hui
+    note: 2004 年写前半，2020 年完成
+  - id: chuang
+    title: 窗
+    created: 2004
+    lyric: true
+    music: true
+    number: { v2: qf.98 }
+    songId: chuang
+    note: 原名〈伤心节目与寂寞码头〉
+  - id: wu-yu-lun-bi-de-mei-li
+    title: 无与伦比的美丽
+    created: 2004
+    lyric: true
+    music: true
+    number: { v1: qf.98, v2: qf.101 }
+    songId: wu-yu-lun-bi-de-mei-li
+  - id: mi-lu
+    title: 迷鹿
+    created: 2004
+    lyric: true
+    music: true
+    number: { v2: qf.106 }
+    songId: mi-lu
+    first: { year: 2014, by: 苏打绿, album: 微光 }
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+    note: 被重新填词为〈微光|wei-guang〉，2014 发行
+  - id: sha-tan-shang-de-fo-luo-yi-de
+    title: 沙滩上的佛洛一德
+    created: 2005
+    lyric: false
+    music: true
+    number: { v2: qf.117 }
+    songId: sha-tan-shang-de-fo-luo-yi-de
+    first: { year: 2007, by: 几米, album: 幸运儿 音乐剧原声 }
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - id: believe-in-music
+    title: Believe In Music
+    created: 2004
+    lyric: true
+    music: true
+    songId: believe-in-music
+  - id: yi-jing
+    title: 已经
+    created: 2004
+    lyric: true
+    music: true
+    songId: yi-jing
+  - id: zai-wo-men-zhi-jian
+    title: 在我们之间
+    created: 2004
+    lyric: true
+    music: true
+    songId: zai-wo-men-zhi-jian
+    note: 原名〈We〉
+  - id: yi-zhi
+    title: 一直
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2018, by: 吴映洁, album: GEMMA }
+  - id: bei-zhe-ni
+    title: 背着你
+    created: 2004
+    lyric: true
+    music: true
+    songId: bei-zhe-ni
+  - id: hai-you-shi-me-bu-gan
+    title: 还有什么不敢
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2018, by: 王凯, album: 画外音 }
+  - id: nv-jue
+    title: 女爵
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2006, by: 杨乃文, album: 女爵 }
+  - id: zhi-you-ke-yi
+    title: 只有可以
+    created: 2004
+    lyric: true
+    music: true
+    songId: zhi-you-ke-yi
+    first: { year: 2012, by: 苏打绿 }
+    includes:
+      - { year: 2025, albumId: er-shi-zhan-yi-ke }
+  - id: fei-xing-shi-guang
+    title: 飞行时光
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2007, by: 许茹芸, album: 北纬66度 }
+    note: 原名〈隐形翅膀〉
+  - id: ai-ren-dong-wu
+    title: 爱人动物
+    created: 2004
+    lyric: true
+    music: true
+    songId: ai-ren-dong-wu
+    first: { year: 2007, by: 许茹芸, album: 北纬66度 }
+    includes:
+      - { year: 2008, albumId: pei-wo-ge-chang }
+  - id: ji-mo-yong-ji
+    title: 寂寞拥挤
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2012, by: 林忆莲, album: 盖亚 }
+    note: 原为英文词，后填中文
+  - id: shen-me-shen-me
+    title: 什么什么
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2009, by: 尚雯婕, album: 时代女性 }
+  - id: huai-le-liang-xin
+    title: 坏了良心
+    created: 2004
+    lyric: true
+    music: true
+    first: { year: 2011, by: 范玮琪, album: Love & FanFan }
+  - id: must-keep-singing
+    title: Must Keep Singing
+    created: 2004
+    lyric: true
+    music: true
+    songId: must-keep-singing
+  - id: you-are-you-will
+    title: You are, you will
+    created: 2004
+    lyric: true
+    music: true
+    songId: you-are-you-will
+  - id: xiao-qing-ge
+    title: 小情歌
+    created: 2004
+    lyric: true
+    music: true
+    songId: xiao-qing-ge
+  - id: liang-zhe
+    title: 两者
+    created: 2004
+    lyric: true
+    music: false
+    first: { year: 2012, by: 张悬, album: 神的游戏 }
+  - id: du-chu-de-shi-hou
+    title: 独处的时候
+    created: 2004
+    lyric: true
+    music: true
+    songId: du-chu-de-shi-hou
+    includes:
+      - { year: 2013, albumId: qiu-gu-shu }
+  - id: feng-jing
+    title: 风景
+    created: 2005
+    lyric: true
+    music: false
+    first: { year: 2005, by: Jennifer Chu }
+  - id: yu-zhong-de-cao-chang
+    title: 雨中的操场
+    created: 2005
+    lyric: false
+    music: true
+    songId: yu-zhong-de-cao-chang
+    first: { year: 2007, by: 几米, album: 幸运儿 音乐剧原声 }
+    includes:
+      - { year: 2010, albumId: shi-nian-yi-ke }
+  - id: xi-xi-zhi-hou
+    title: 嬉戏之后
+    created: 2006
+    lyric: true
+    music: true
+    songId: xi-xi-zhi-hou
+    note: 原曲是写给潘玮仪的〈不同〉，后改编为嬉戏之后
+  - id: meng-he
+    title: 梦河
+    created: 2006
+    lyric: false
+    music: true
+    first: { year: 2006, by: 舞台剧《三姐妹》 }
+  - id: the-wall-theme
+    title: 青峰之爱之爬墙片头曲
+    created: 2006
+    lyric: true
+    music: true
+    first: { year: 2006, by: The Wall 青峰专场 }
+    note: 六人行 The Wall 爬墙系列・青峰场片头曲
+  - id: zhe-tian
+    title: 这天
+    created: 2007
+    lyric: true
+    music: true
+    number: { v1: qf.112, v2: qf.137 }
+    songId: zhe-tian
+  - id: pei-wo-ge-chang
+    title: 陪我歌唱
+    created: 2007
+    lyric: true
+    music: true
+    number: { v2: qf.139 }
+    songId: pei-wo-ge-chang
+  - id: chuan-qiang-ren
+    title: 穿墙人
+    created: 2007
+    lyric: false
+    music: true
+    number: { v2: qf.127 }
+    songId: chuan-qiang-ren
+    first: { year: 2007, by: 路嘉欣, album: 穿墙人 电影原声带 }
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - id: xin-li-you-gui
+    title: 心里有鬼
+    created: 2007
+    lyric: false
+    music: true
+    first: { year: 2007, by: 左光平, album: I start to… }
+  - id: xiao-xing-xing
+    title: 小星星
+    created: 2007
+    lyric: true
+    music: true
+    songId: xiao-xing-xing
+  - id: shi-ai
+    title: 是爱
+    created: 2007
+    lyric: true
+    music: false
+    first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+  - id: ai-yu-qi-yi-guo
+    title: 爱与奇异果
+    created: 2007
+    lyric: true
+    music: false
+    first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+  - id: xue-hui
+    title: 学会
+    created: 2007
+    lyric: true
+    music: false
+    first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+  - id: dong-meng
+    title: 冬梦
+    created: 2007
+    lyric: true
+    music: false
+    first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+  - id: mi-hu
+    title: 迷湖
+    created: 2007
+    lyric: true
+    music: false
+    first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+  - id: kuai-le-song
+    title: 快乐颂
+    created: 2008-2009
+    lyric: true
+    music: true
+    number: { v2: qf.142 }
+    note: 与李格弟共同作词
+    songId: kuai-le-song
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - id: zai-ni-sheng-ming-zhong-da-yi-ge-cha
+    title: 在你生命中打一个岔
+    created: 2008-2009
+    lyric: false
+    music: true
+    number: { v2: qf.143 }
+    songId: zai-ni-sheng-ming-zhong-da-yi-ge-cha
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - id: bei-yu-shang-tou
+    title: 被雨伤透
+    created: 2008-2009
+    lyric: false
+    music: true
+    number: { v2: qf.144 }
+    songId: bei-yu-shang-tou
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - id: you-dang-zuo-bian
+    title: 游荡~不能遗忘的全部都在左边
+    created: 2008-2009
+    lyric: false
+    music: true
+    number: { v2: qf.145 }
+    songId: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - id: shi-qi-hao
+    title: 17号-但是梦只会更远
+    created: 2008-2009
+    lyric: false
+    music: true
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    note: 与陈建骐共同作曲
+  - id: qi-yi-de-cheng-shi
+    title: 奇异的城市
+    created: 2008-2009
+    lyric: true
+    music: false
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+  - id: di-di-xing-chui
+    title: 低低星垂
+    created: 2008-2009
+    lyric: false
+    music: true
+    number: { v2: qf.148 }
+    songId: di-di-xing-chui
+    first: { year: 2008, by: 几米, album: 向左走·向右走 音乐剧配乐专辑 }
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - id: deng
+    title: 等
+    created: 2008-2009
+    lyric: true
+    music: false
+    number: { v2: qf.140 }
+    first: { year: 2008, by: 袁泉, album: Short Stay No.1 台北 }
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - id: dai-wo-zou
+    title: 带我走
+    created: 2008-2009
+    lyric: true
+    music: true
+    first: { year: 2008, by: 杨丞琳, album: 半熟宣言 }
+    note: 两版歌词
+  - id: rong-xue-zhi-qian
+    title: 融雪之前
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: rong-xue-zhi-qian
+  - id: mu-shen-da-shang-chun-se-de-huo-che-er
+    title: 牧神搭上春色的火车，而
+    created: 2008-2009
+    lyric: false
+    music: true
+    songId: mu-shen-da-shang-chun-se-de-huo-che-er
+  - id: ri-guang
+    title: 日光
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: ri-guang
+  - id: ge-zhan-ting-kao
+    title: 各站停靠：
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: ge-zhan-ting-kao
+  - id: yi-qian-zuo-pen-quan
+    title: 一千座喷泉
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: yi-qian-zuo-pen-quan
+  - id: jiao-xiang-meng
+    title: 交响梦
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: jiao-xiang-meng
+  - id: yi-ci-yuan-de-mei-gui
+    title: 异次元的玫瑰
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: yi-ci-yuan-de-mei-gui
+  - id: zao-dian-hui-jia
+    title: 早点回家
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: zao-dian-hui-jia
+  - id: zhang-sheng-luo-xia
+    title: 掌声落下
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: zhang-sheng-luo-xia
+  - id: ta-xia-le-xia-tian
+    title: 他夏了夏天
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: ta-xia-le-xia-tian
+  - id: chan-xiang
+    title: 蝉想
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: chan-xiang
+  - id: bao-wei
+    title: 包围
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: bao-wei
+    note: 苏打绿共同作曲
+  - id: yu-hua-yuan
+    title: 御花园
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: yu-hua-yuan
+  - id: bi-de-yu-lang
+    title: 彼得与狼
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: bi-de-yu-lang
+  - id: gong-wu
+    title: 共舞
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: gong-wu
+  - id: wu-mian
+    title: 无眠
+    created: 2008-2009
+    lyric: true
+    music: false
+    songId: wu-mian
+    note: 台语版，与林暐哲共同作词，国语版
+    includes:
+      - { year: 2010, albumId: shi-nian-yi-ke }
+  - id: kuang-re
+    title: 狂热
+    created: 2008-2009
+    lyric: true
+    music: false
+    songId: kuang-re
+  - id: shan-dong
+    title: 煽动
+    created: 2008-2009
+    lyric: true
+    music: false
+    songId: shan-dong
+  - id: jin-wei-lai
+    title: 近未来
+    created: 2008-2009
+    lyric: true
+    music: true
+    songId: jin-wei-lai

@@ -27,7 +27,7 @@ SODA·FOLIO 是面向苏打绿（Sodagreen）粉丝的作品档案：歌词、�
 ## Project Structure
 
 ```
-src/data/      songs.yaml / albums.yaml / setlists.yaml / schema.ts
+src/data/      songs.yaml / albums.yaml / compositions.yaml / setlists.yaml / schema.ts
 src/lib/       data.ts（读取校验推导）、search.ts、tokenize.ts、pinyin.ts、zh.ts
 src/i18n/      ui.ts（简繁界面文案）
 src/layouts/   BaseLayout.astro（导航、主题、繁简、字体）
@@ -54,6 +54,11 @@ design/        风格样张，纯静态、不参与构建
 8. 合作署名：`album.artist` 只写分组主体（苏打绿），合作者写 `album.credit` 或版本级 `version.artist`。
 9. **id 是拼音 slug**，多音字按歌里实际读法定音，不按字典常用读音；读音存疑时先核对
    歌名原文再定。改动读音须同步 `src/lib/pinyin.ts` 的词表（搜索全拼与组内排序都走它）。
+10. **创作光谱**的记录在 `compositions.yaml`，一条创作一行，与作品是两套粒度（给别人的歌可以没有站内作品）。
+   `qf.1` 是吴青峰本人排的创作序号，属于**外部事实**：按原写法手写，不由站内数据推导，也不与 S/Y/W 号混用。
+   他做过两版编号，`v1` 记旧版、`v2` 记现行版，合并/拆号写数组；`counts` 记他本人给出的每年创作数量
+   （只公开部分曲目的年份，表格显示「已录入 / 总数」，不要为了凑数编曲目）。挂 `songId` 的条目会与作品署名交叉校验，
+   标了作词/作曲就必须在该作品署名里找到吴青峰，否则构建失败。
 
 ## UI / 风格约定
 

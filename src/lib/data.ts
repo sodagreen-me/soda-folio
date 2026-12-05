@@ -3,9 +3,12 @@ import type { ZodType } from 'zod';
 import {
   LYRIC_SOURCES,
   albumsFileSchema,
+  compositionsFileSchema,
   setlistsFileSchema,
   songsFileSchema,
   type Album,
+  type Composition,
+  type CompositionNumber,
   type LyricSheet,
   type LyricSource,
   type Script,
@@ -18,6 +21,8 @@ import {
 
 export type {
   Album,
+  Composition,
+  CompositionNumber,
   Credits,
   LyricSheet,
   LyricSource,
@@ -101,6 +106,7 @@ export type SongView = Omit<Song, 'versions'> & {
 const songsData = readFile('songs', songsFileSchema);
 const albumsData = readFile('albums', albumsFileSchema);
 const setlistsData = readFile('setlists', setlistsFileSchema);
+const compositionsData = readFile('compositions', compositionsFileSchema);
 
 /* --------------------------------------------------------------------------
    交叉校验
@@ -274,6 +280,73 @@ export const setlists: Setlist[] = [...setlistsData.setlists].sort((a, b) =>
 );
 
 assertIntegrity(songs, albums, setlists);
+
+/* --------------------------------------------------------------------------
+   创作记录：与作品交叉校验
+   -------------------------------------------------------------------------- */
+
+/** 一条创作挂了站内作品时，词曲参与情况不能和作品署名打架 */
+function assertCompositionIntegrity(items: Composition[], songList: SongView[]): void {
+  const problems: string[] = [];
+  const byId = new Map(songList.map((song) => [song.id, song]));
+  const albumIds = new Set(albums.map((album) => album.id));
+  const seen = new Set<string>();
+
+  for (const item of items) {
+    if (seen.has(item.id)) problems.push(`创作记录 id 重复：${item.id}`);
+    seen.add(item.id);
+
+    if (item.first?.albumId && !albumIds.has(item.first.albumId)) {
+      problems.push(`创作记录 ${item.id} 的首次发行专辑不存在：${item.first.albumId}`);
+    }
+    for (const include of item.includes ?? []) {
+      if (include.albumId && !albumIds.has(include.albumId)) {
+        problems.push(`创作记录 ${item.id} 的收录专辑不存在：${include.albumId}`);
+      }
+    }
+
+    if (!item.songId) continue;
+    const song = byId.get(item.songId);
+    if (!song) {
+      problems.push(`创作记录 ${item.id} 指向不存在的作品：${item.songId}`);
+      continue;
+    }
+
+    const credits = song.versions.flatMap((version) => (version.credits ? [version.credits] : []));
+    const lyricists = new Set(credits.flatMap((credit) => credit.lyricist));
+    const composers = new Set(credits.flatMap((credit) => credit.composer));
+
+    if (item.lyric && lyricists.size > 0 && !lyricists.has('吴青峰')) {
+      problems.push(`创作记录 ${item.id} 标了作词，但作品 ${song.id} 的署名里没有吴青峰`);
+    }
+    if (item.music && composers.size > 0 && !composers.has('吴青峰')) {
+      problems.push(`创作记录 ${item.id} 标了作曲，但作品 ${song.id} 的署名里没有吴青峰`);
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(`[data] src/data/compositions.yaml 校验未通过：\n${problems.map((p) => `  · ${p}`).join('\n')}`);
+  }
+}
+
+assertCompositionIntegrity(compositionsData.compositions, songs);
+
+/** 每年他本人给出的创作数量；同一年的曲目数不能超过它 */
+const compositionYearCounts = new Map<number | string, { count: number; approx: boolean }>();
+for (const entry of compositionsData.counts) {
+  if (compositionYearCounts.has(entry.year)) {
+    throw new Error(`[data] compositions.yaml 的 counts 里年份重复：${entry.year}`);
+  }
+  compositionYearCounts.set(entry.year, { count: entry.count, approx: entry.approx });
+}
+for (const [year, { count: total }] of compositionYearCounts) {
+  const recorded = compositionsData.compositions.filter((item) => item.created === year).length;
+  if (recorded > total) {
+    throw new Error(
+      `[data] compositions.yaml 里 ${year} 年录了 ${recorded} 首，超过当年创作数量 ${total}`,
+    );
+  }
+}
 
 /** 专辑类型标签：复刻 = ALBUM + 复刻 两个标签 */
 export type AlbumTagId = 'album' | 'ep' | 'single' | 'live' | 'compilation' | 'rerecorded';
@@ -512,4 +585,130 @@ export function recentVersions(limit = 5): VersionView[] {
     .filter((version) => Boolean(version.releasedAt))
     .sort((a, b) => (b.releasedAt ?? '').localeCompare(a.releasedAt ?? ''))
     .slice(0, limit);
+}
+
+/* --------------------------------------------------------------------------
+   创作记录：创作光谱
+   -------------------------------------------------------------------------- */
+
+export type CompositionInclude = {
+  year?: number;
+  album?: string;
+  albumId?: string;
+};
+
+export type CompositionView = Composition & {
+  song?: SongView;
+  /** 现行编号（v2），缺则退回旧版 */
+  current?: string;
+  /** 旧版编号（v1） */
+  previous?: string;
+  /** 两版编号不一样，表格里需要画出沿革 */
+  changed: boolean;
+  /** 首次发行：年份、演唱者、专辑（有 albumId 则可跳转） */
+  firstBy?: string;
+  firstYear?: number;
+  firstAlbum?: string;
+  firstAlbumId?: string;
+  /** 后续收录（备注列前半段） */
+  includes: CompositionInclude[];
+  /** 备注列的自由文字：原名、合写等 */
+  note?: string;
+};
+
+/** 创作年可能是 2008，也可能是 2008-2009：排序只看起始年 */
+function startYear(value: number | string | undefined): number {
+  if (value === undefined) return Number.POSITIVE_INFINITY;
+  return typeof value === 'number' ? value : Number(value.slice(0, 4));
+}
+
+/** 编号可能写成单个字符串，也可能写成数组（合号 / 拆号） */
+function numberList(value: CompositionNumber | undefined): string[] {
+  if (value === undefined) return [];
+  return Array.isArray(value) ? value : [value];
+}
+
+/** 排序序号：取编号尾部的数字，没有编号的排在同一年末尾 */
+function numberOf(value: CompositionNumber | undefined): number {
+  const last = numberList(value).at(-1);
+  if (!last) return Number.POSITIVE_INFINITY;
+  return Number(last.slice(last.lastIndexOf('.') + 1));
+}
+
+export const compositions: Composition[] = compositionsData.compositions;
+
+type CompositionEntry = { view: CompositionView; index: number; order: number };
+
+const albumTitles = new Map(albums.map((album) => [album.id, album.title]));
+
+const compositionEntries: CompositionEntry[] = compositions.map((item, index) => {
+  const song = item.songId ? songs.find((entry) => entry.id === item.songId) : undefined;
+  const previous = numberList(item.number?.v1).join('、');
+  const current = numberList(item.number?.v2).join('、') || previous;
+  const explicit = item.first;
+  // 没写 first 时，回退到站内作品最早那一版：年份、演唱者、专辑都从版本推
+  const fallbackYear = song?.primary.releasedAt
+    ? Number(song.primary.releasedAt.slice(0, 4))
+    : undefined;
+  const albumId = explicit?.albumId ?? (explicit ? undefined : song?.primary.albumId);
+
+  return {
+    view: {
+      ...item,
+      song,
+      previous: previous || undefined,
+      current: current || undefined,
+      changed: Boolean(previous && current && previous !== current),
+      firstBy: explicit?.by ?? song?.primary.artist ?? song?.artist,
+      firstYear: explicit?.year ?? fallbackYear,
+      firstAlbumId: albumId,
+      firstAlbum: explicit?.album ?? (albumId ? albumTitles.get(albumId) : undefined),
+      includes: (item.includes ?? []).map((include) => ({
+        year: include.year,
+        albumId: include.albumId,
+        album: include.album ?? (include.albumId ? albumTitles.get(include.albumId) : undefined),
+      })),
+    },
+    index,
+    order: numberOf(item.number?.v2 ?? item.number?.v1),
+  };
+});
+
+const compositionViews: CompositionView[] = compositionEntries
+  .sort(
+    (a, b) => startYear(a.view.created) - startYear(b.view.created) || a.order - b.order || a.index - b.index,
+  )
+  .map(({ view }) => view);
+
+export type CompositionYear = {
+  year: number | string | null;
+  /** 他本人给出的当年创作数量；未登记则为 undefined */
+  total?: number;
+  /** 数量是约数（「20+」） */
+  approx?: boolean;
+  rows: CompositionView[];
+};
+
+/** 已录入条数与他给出的创作总数（没登记数量的年份按已录入算） */
+export function compositionTotals(): { recorded: number; total: number } {
+  const groups = compositionYears();
+  return {
+    recorded: compositionViews.length,
+    total: groups.reduce((sum, group) => sum + (group.total ?? group.rows.length), 0),
+  };
+}
+
+/** 按创作年份分组；创作年未详的归入最后一组（year 为 null） */
+export function compositionYears(): CompositionYear[] {
+  const groups: CompositionYear[] = [];
+  for (const view of compositionViews) {
+    const year = view.created ?? null;
+    const last = groups.at(-1);
+    if (last && last.year === year) last.rows.push(view);
+    else {
+      const entry = year === null ? undefined : compositionYearCounts.get(year);
+      groups.push({ year, total: entry?.count, approx: entry?.approx, rows: [view] });
+    }
+  }
+  return groups;
 }

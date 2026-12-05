@@ -1,39 +1,66 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Spectrum from '../components/Spectrum.astro';
+import CompositionTable from '../components/CompositionTable.astro';
+import EmptyState from '../components/EmptyState.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import { dominantLyricist, spectrumRows } from '../lib/data';
+import { compositionYears, compositions } from '../lib/data';
 
 const lang = DEFAULT_LANG;
-const rows = spectrumRows();
-const major = dominantLyricist();
-// 没有署名数据时不编造图例，只画密度
-const majorLabel = major ? `${major} 作词` : undefined;
-const otherLabel = major ? t(lang, 'spectrum.legendOther') : undefined;
+const groups = compositionYears();
+const total = groups.reduce((sum, group) => sum + (group.total ?? group.rows.length), 0);
+const approx = groups.some((group) => group.approx);
+const years = groups.flatMap((group) => (group.year === null ? [] : [group.year]));
 ---
 
 <BaseLayout title={t(lang, 'spectrum.title')}>
   <p class="mt-5 mb-3.5 text-xs text-muted">SODA·FOLIO</p>
-  <h1 class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]" data-i18n="spectrum.title">
+  <h1
+    class="m-0 font-serif text-[26px] leading-[1.35] font-medium tracking-[0.01em]"
+    data-i18n="spectrum.title"
+  >
     {t(lang, 'spectrum.title')}
   </h1>
-  <p class="mt-2 max-w-[34em] text-[12.5px] leading-[1.8] text-muted" data-i18n="spectrum.intro">
+  <p
+    class="mt-2 max-w-[34em] text-[12.5px] leading-[1.8] text-muted"
+    data-i18n="spectrum.intro"
+  >
     {t(lang, 'spectrum.intro')}
   </p>
 
-  <section class="mt-8">
-    <Spectrum
-      rows={rows}
-      majorLabel={majorLabel}
-      otherLabel={otherLabel}
-      emptyText={t(lang, 'spectrum.empty')}
-    />
-    {
-      !major && rows.length > 0 && (
-        <p class="mt-3 text-xs leading-relaxed text-muted" data-i18n="spectrum.noCredits">
-          {t(lang, 'spectrum.noCredits')}
+  {
+    compositions.length === 0 ? (
+      <div class="mt-8">
+        <EmptyState
+          text={t(lang, 'spectrum.empty')}
+          textKey="spectrum.empty"
+          hint={t(lang, 'spectrum.emptyHint')}
+          hintKey="spectrum.emptyHint"
+        />
+      </div>
+    ) : (
+      <>
+        {groups.length > 1 && (
+          <nav
+            class="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[12.5px] tabular-nums"
+            aria-label={t(lang, 'spectrum.byYear')}
+          >
+            {years.map((year) => (
+              <a href={`#y-${year}`} class="text-muted hover:text-brand hover:no-underline">
+                {year}
+              </a>
+            ))}
+            <span class="ml-auto text-muted">
+              {t(lang, 'spectrum.count', { n: `${total}${approx ? '+' : ''}` })}
+            </span>
+          </nav>
+        )}
+
+        <CompositionTable groups={groups} />
+
+        <p class="mt-9 text-[11.5px] leading-relaxed text-muted" data-i18n="spectrum.note">
+          {t(lang, 'spectrum.note')}
         </p>
-      )
-    }
-  </section>
+      </>
+    )
+  }
 </BaseLayout>

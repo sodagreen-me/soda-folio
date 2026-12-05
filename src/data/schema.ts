@@ -173,7 +173,83 @@ export const setlistSchema = z.object({
 });
 export type Setlist = z.infer<typeof setlistSchema>;
 
+/* — 创作记录（吴青峰创作光谱） — */
+
+/** 编号原写法：qf.1、NO.293；合并/拆分时一首歌可以对应多个号 */
+/** 跨两年只做一个表时写成 2008-2009 */
+const YEAR_SPAN = z.string().regex(/^\d{4}-\d{4}$/, '跨年写成 2008-2009');
+const YEAR_VALUE = z.union([z.number().int().min(1980).max(2100), YEAR_SPAN]);
+
+const COMPOSITION_NO = /^(?:[A-Za-z]+\.)?\d+$/;
+const compositionNumber = z.union([
+  nonEmpty.regex(COMPOSITION_NO, '编号形如 qf.1'),
+  z.array(nonEmpty.regex(COMPOSITION_NO, '编号形如 qf.1')).min(1),
+]);
+export type CompositionNumber = z.infer<typeof compositionNumber>;
+
+export const compositionSchema = z
+  .object({
+    id: nonEmpty.regex(SLUG, 'id 只能用小写字母、数字和连字符'),
+    title: nonEmpty,
+    /** 创作年份；定不下来就留空，表格归入「年份未详」 */
+    created: YEAR_VALUE.optional(),
+    /** 参与部分：只作词或只作曲也算一条创作 */
+    lyric: z.boolean().default(false),
+    music: z.boolean().default(false),
+    /** 两版编号：v1 旧版、v2 现行版；不存在就留空 */
+    number: z
+      .object({
+        v1: compositionNumber.optional(),
+        v2: compositionNumber.optional(),
+        note: z.string().optional(),
+      })
+      .optional(),
+    /** 首次发行；未发表留空。album 是发行物标题（单曲、EP 也写这里），albumId 指向站内发行物时可跳转 */
+    first: z
+      .object({
+        year: z.number().int().min(1980).max(2100).optional(),
+        by: z.string().optional(),
+        album: z.string().optional(),
+        albumId: z.string().optional(),
+      })
+      .optional(),
+    /** 后续收录：先行单曲后来进专辑、原声带后来进合集之类 */
+    includes: z
+      .array(
+        z
+          .object({
+            year: z.number().int().min(1980).max(2100).optional(),
+            album: z.string().optional(),
+            albumId: z.string().optional(),
+          })
+          .refine((item) => Boolean(item.album || item.albumId), {
+            message: '收录需要 album 或 albumId',
+          }),
+      )
+      .default([]),
+    /** 站内作品：有则链接到歌词页，词曲署名可与作品数据交叉校验 */
+    songId: z.string().optional(),
+    note: z.string().optional(),
+  })
+  .refine((item) => item.lyric || item.music, {
+    message: '创作记录至少要参与作词或作曲',
+  });
+export type Composition = z.infer<typeof compositionSchema>;
+
+/** 每年的创作数量：他本人整理时给出的年度数字，可能多于目前公开的曲目 */
+export const compositionYearCountSchema = z.object({
+  year: YEAR_VALUE,
+  /** 他本人只给了约数时（如「20+ 首」），count 记下限并标 approx */
+  count: z.number().int().min(0),
+  approx: z.boolean().default(false),
+});
+export type CompositionYearCount = z.infer<typeof compositionYearCountSchema>;
+
 /* — 文件根 — */
+export const compositionsFileSchema = z.object({
+  compositions: z.array(compositionSchema),
+  counts: z.array(compositionYearCountSchema).default([]),
+});
 export const songsFileSchema = z.object({ songs: z.array(songSchema) });
 export const albumsFileSchema = z.object({ albums: z.array(albumSchema) });
 export const setlistsFileSchema = z.object({ setlists: z.array(setlistSchema) });
