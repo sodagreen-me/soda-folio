@@ -1800,6 +1800,12 @@ songs:
         kind: studio
         albumId: wo-de-wei-lai-bu-shi-meng
         releasedAt: 2006-12-15
+        artist: 苏打绿/阿霈乐团
+      - id: wo-de-wei-lai-bu-shi-meng-2
+        kind: studio
+        albumId: wo-de-wei-lai-bu-shi-meng
+        releasedAt: 2006-12-15
+        artist: 苏打绿
       - id: xiao-yu-zhou-rerecorded-x12
         kind: live
         title: 我的未来不是梦（Live in Summer）

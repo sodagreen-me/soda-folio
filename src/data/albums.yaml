@@ -1050,11 +1050,15 @@ albums:
         versionId: fei-yu-single-4
   - id: wo-de-wei-lai-bu-shi-meng
     title: 我的未来不是梦
-    kind: single
+    kind: ep
     releasedAt: 2006-12-15
     tracks:
       - songId: wo-de-wei-lai-bu-shi-meng
         versionId: wo-de-wei-lai-bu-shi-meng-1
+      - songId: wo-de-wei-lai-bu-shi-meng
+        versionId: wo-de-wei-lai-bu-shi-meng-2
+    artist: 苏打绿
+    credit: 苏打绿/阿霈乐团
   - id: lan-yan-jing
     title: 蓝眼睛
     kind: single

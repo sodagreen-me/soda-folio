@@ -28,6 +28,14 @@ const discs = [...new Set(tracks.map((track) => track.disc))]
   .sort((a, b) => a - b)
   .map((disc) => ({ disc, items: tracks.filter((track) => track.disc === disc) }));
 
+// 演唱者标签：专辑发行方只挂苏打绿时，只标演唱者不同的曲目；
+// 发行方本身不止苏打绿时，整张都标
+const albumSingers = album.credit ?? album.artist;
+const tagEveryTrack = albumSingers !== '苏打绿';
+const singerOf = (song: { artist: string }, version: { artist?: string }) => version.artist ?? song.artist;
+const showArtistTag = (song: { artist: string }, version: { artist?: string }) =>
+  tagEveryTrack || singerOf(song, version) !== '苏打绿';
+
 const rows = [
   { labelKey: 'album.date' as const, value: album.releasedAt },
   ...(album.streamingAt ? [{ labelKey: 'album.streaming' as const, value: album.streamingAt }] : []),
@@ -100,6 +108,11 @@ const rows = [
                         {track.song.kind !== 'song' && (
                           <span class="ml-2 text-[11.5px] text-muted/80" data-i18n={`track.${track.song.kind}`}>
                             {t(lang, `track.${track.song.kind}`)}
+                          </span>
+                        )}
+                        {showArtistTag(track.song, track.version) && (
+                          <span class="ml-2 inline-block align-[0.15em]">
+                            <Tag id="artist" label={singerOf(track.song, track.version)} />
                           </span>
                         )}
                       </span>
