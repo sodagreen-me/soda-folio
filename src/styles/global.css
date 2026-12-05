@@ -129,7 +129,13 @@
     vertical-align: middle;
   }
 
+  /* 艺人标签默认色：不含苏打绿/鱼丁糸/吴青峰时使用 */
   .tag-artist {
+    background: rgba(103, 113, 108, 0.12);
+    color: #5f6964;
+  }
+
+  .tag-artist-sodagreen {
     background: rgba(24, 121, 78, 0.1);
     color: #18794e;
   }
@@ -176,7 +182,8 @@
     color: #4e6a72;
   }
 
-  [data-theme="dark"] .tag-artist { background: rgba(61, 190, 132, 0.16); color: #7fd9ac; }
+  [data-theme="dark"] .tag-artist { background: rgba(152, 162, 156, 0.16); color: #b9c1bd; }
+  [data-theme="dark"] .tag-artist-sodagreen { background: rgba(61, 190, 132, 0.16); color: #7fd9ac; }
   [data-theme="dark"] .tag-album { background: rgba(133, 170, 190, 0.16); color: #a9c6d4; }
   [data-theme="dark"] .tag-rerecorded { background: rgba(217, 164, 65, 0.18); color: #e0b463; }
   [data-theme="dark"] .tag-live { background: rgba(224, 122, 106, 0.16); color: #e89a8c; }

@@ -1063,6 +1063,7 @@ songs:
         releasedAt: 2024-08-30
   - id: pian-ke-yong-heng
     title: 片刻永恒
+    kind: instrumental
     aliases:
       - 片刻永恆
     versions:
@@ -1301,6 +1302,7 @@ songs:
         releasedAt: 2025-02-18
   - id: cong-yi-pian-luo-ye-kai-shi
     title: 从一片落叶开始
+    artist: 苏打绿/Priscilla Ahn
     aliases:
       - 從一片落葉開始
     versions:
@@ -3564,7 +3566,7 @@ songs:
             - 吴青峰
   - id: kong-wu
     title: 空舞
-    artist: 吴青峰
+    artist: 陈粒/吴青峰
     versions:
       - id: kong-wu-single-1
         kind: studio
@@ -3655,7 +3657,7 @@ songs:
             - 吴青峰
   - id: zuo-wei-guai-wu
     title: 作为怪物
-    artist: 吴青峰
+    artist: 李宇春/吴青峰
     aliases:
       - 作為怪物
     versions:
@@ -3935,7 +3937,7 @@ songs:
             - 吴青峰
   - id: zai-ye-bu-jian
     title: 再也不见
-    artist: 吴青峰
+    artist: 黄玠玮/吴青峰
     aliases:
       - 再也不見
     versions:
@@ -3951,7 +3953,7 @@ songs:
             - 黄玠玮
   - id: hong-se-de-he
     title: 红色的河
-    artist: 吴青峰
+    artist: 旅行团乐队/吴青峰
     aliases:
       - 紅色的河
     versions:
@@ -4287,7 +4289,7 @@ songs:
             - inDy
   - id: ya-shang-de-bo-niu
     title: 崖上的波妞
-    artist: 吴青峰
+    artist: 吴青峰/李乐祺
     versions:
       - id: ya-shang-de-bo-niu-single-1
         kind: cover
@@ -4410,7 +4412,7 @@ songs:
             - 陈君豪
   - id: storm-english
     title: Storm (English Version)
-    artist: 吴青峰
+    artist: AURORA/吴青峰
     versions:
       - id: storm-single-en
         title: Storm (English Version) (feat. AURORA)
@@ -5098,7 +5100,7 @@ songs:
             - 邓泽西
   - id: bian-se-long
     title: 变色龙
-    artist: 吴青峰
+    artist: 裘德/吴青峰
     aliases:
       - 變色龍
     versions:
@@ -5114,7 +5116,7 @@ songs:
             - 裘德
   - id: yi-nian-zhi-jian-zai-kong-zhong
     title: 一念之间－在空中
-    artist: 吴青峰
+    artist: 齐豫/吴青峰
     aliases:
       - 一念之間－在空中
     versions:
@@ -5131,7 +5133,7 @@ songs:
             - 吴青峰
   - id: yi-nian-zhi-jian-zai-shui-zhong
     title: 一念之间－在水中
-    artist: 吴青峰
+    artist: 齐豫/吴青峰
     aliases:
       - 一念之間－在水中
     versions:
@@ -5148,7 +5150,7 @@ songs:
             - 吴青峰
   - id: chun-yu-li
     title: 春雨里
-    artist: 吴青峰
+    artist: 吴青峰/李宇春
     aliases:
       - 春雨裡
     versions:

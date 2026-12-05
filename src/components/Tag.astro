@@ -8,13 +8,21 @@ interface Props {
 
 const { id, label } = Astro.props;
 
-/** 鱼丁糸用亮黄、吴青峰用淡靛蓝，和「苏打绿」的绿区分 */
-const isOean = id === 'artist' && (label.includes('鱼丁糸') || label.includes('魚丁糸'));
-const isWu = id === 'artist' && (label.includes('吴青峰') || label.includes('吳青峰'));
+/** 艺人标签：标签里含苏打绿/鱼丁糸/吴青峰时用各自颜色，否则用默认中性色 */
+const ARTIST_TONES = [
+  { names: ['苏打绿', '蘇打綠'], tone: 'sodagreen' },
+  { names: ['鱼丁糸', '魚丁糸'], tone: 'oean' },
+  { names: ['吴青峰', '吳青峰'], tone: 'wqf' },
+] as const;
+
+const artistTone =
+  id === 'artist'
+    ? ARTIST_TONES.find(({ names }) => names.some((name) => label.includes(name)))?.tone
+    : undefined;
 ---
 
 <span
-  class:list={['tag', `tag-${id}`, isOean && 'tag-artist-oean', isWu && 'tag-artist-wqf']}
+  class:list={['tag', `tag-${id}`, artistTone && `tag-artist-${artistTone}`]}
   data-zh
   data-hans={label}
   data-hant={toHant(label)}>{label}</span
