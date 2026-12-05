@@ -260,726 +260,726 @@ albums:
       - songId: four-seasons
         versionId: dong-wei-liao-cd2-fourseasons
         disc: 2
-  - id: sodagreen-2005-recut
+  - id: sodagreen-2005-rerecorded
     title: 同名专辑（苏打绿版）
     kind: studio
     releasedAt: 2022-01-13
     tracks:
       - songId: hou-hui-mo-ji
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: fei-yu
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: oh-oh-oh-oh
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: that-moment-is-over
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: shi-wo-de-hai
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: piao-fu
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: pin-l
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ni-o
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xiang-dui-lun-iv
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kui
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kong-qi-zhong-de-shi-ting-yu-huan-jue
-        versionId: sodagreen-2005-recut-x12
+        versionId: sodagreen-2005-rerecorded-x12
         disc: 2
       - songId: zun-yu
-        versionId: sodagreen-2005-recut-f13
+        versionId: sodagreen-2005-rerecorded-f13
         disc: 2
       - songId: believe-in-music
-        versionId: sodagreen-2005-recut-f14
+        versionId: sodagreen-2005-rerecorded-f14
         disc: 2
       - songId: zhi-zhu-tian-kong
-        versionId: sodagreen-2005-recut-f15
+        versionId: sodagreen-2005-rerecorded-f15
         disc: 2
       - songId: i-don-t-care
-        versionId: sodagreen-2005-recut-f16
+        versionId: sodagreen-2005-rerecorded-f16
         disc: 2
       - songId: air
-        versionId: sodagreen-2005-recut-f17
+        versionId: sodagreen-2005-rerecorded-f17
         disc: 2
       - songId: shi
-        versionId: sodagreen-2005-recut-f18
+        versionId: sodagreen-2005-rerecorded-f18
         disc: 2
       - songId: you-chou
-        versionId: sodagreen-2005-recut-f19
+        versionId: sodagreen-2005-rerecorded-f19
         disc: 2
       - songId: pretty-thing
-        versionId: sodagreen-2005-recut-f20
+        versionId: sodagreen-2005-rerecorded-f20
         disc: 2
       - songId: that-i-would-be-good
-        versionId: sodagreen-2005-recut-f21
+        versionId: sodagreen-2005-rerecorded-f21
         disc: 2
-    recut: true
-  - id: xiao-yu-zhou-recut
+    rerecorded: true
+  - id: xiao-yu-zhou-rerecorded
     title: 小宇宙（苏打绿版）
     kind: studio
     releasedAt: 2022-02-18
     tracks:
       - songId: you-are-you-will
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xiao-yu-zhou
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xiao-qing-ge
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: fu-hao
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zan-shi-shi-kong
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bei-yu-kun-zhu-de-cheng-shi
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yi-jing
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: chao
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bei-zhe-ni
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zhui-luo
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wu-yan-ge
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wo-de-wei-lai-bu-shi-meng
-        versionId: xiao-yu-zhou-recut-x12
+        versionId: xiao-yu-zhou-rerecorded-x12
         disc: 2
       - songId: yu-er-li-bu-kai-shui
-        versionId: xiao-yu-zhou-recut-f13
+        versionId: xiao-yu-zhou-rerecorded-f13
         disc: 2
       - songId: bi-jing
-        versionId: xiao-yu-zhou-recut-f14
+        versionId: xiao-yu-zhou-rerecorded-f14
         disc: 2
       - songId: rootless-tree
-        versionId: xiao-yu-zhou-recut-f15
+        versionId: xiao-yu-zhou-rerecorded-f15
         disc: 2
       - songId: cash-machine
-        versionId: xiao-yu-zhou-recut-f16
+        versionId: xiao-yu-zhou-rerecorded-f16
         disc: 2
       - songId: xing-fu
-        versionId: xiao-yu-zhou-recut-f17
+        versionId: xiao-yu-zhou-rerecorded-f17
         disc: 2
       - songId: xiao-tian-shi
-        versionId: xiao-yu-zhou-recut-f18
+        versionId: xiao-yu-zhou-rerecorded-f18
         disc: 2
       - songId: xin-qing-dian-ti
-        versionId: xiao-yu-zhou-recut-f19
+        versionId: xiao-yu-zhou-rerecorded-f19
         disc: 2
       - songId: leave-me-alone
-        versionId: xiao-yu-zhou-recut-f20
+        versionId: xiao-yu-zhou-rerecorded-f20
         disc: 2
       - songId: qi-lai
-        versionId: xiao-yu-zhou-recut-f21
+        versionId: xiao-yu-zhou-rerecorded-f21
         disc: 2
-    recut: true
-  - id: wu-yu-lun-bi-de-mei-li-recut
+    rerecorded: true
+  - id: wu-yu-lun-bi-de-mei-li-rerecorded
     title: 无与伦比的美丽（苏打绿版）
     kind: studio
     releasedAt: 2023-02-03
     tracks:
       - songId: you-le
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: hua-cha
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: si-ji-kuang-xiang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zuo-bian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wu-yu-lun-bi-de-mei-li
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bai-ri-chu-mo-de-yue-qiu
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zhe-tian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: jian-dan-sheng-huo
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: cheng-shi
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xiang-xin
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wo-shi-yi-ke-qiu-tian-de-shu
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f11
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f11
         disc: 2
       - songId: ling-guang
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f12
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f12
         disc: 2
       - songId: ru-guo-ni-leng
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f13
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f13
         disc: 2
       - songId: wu-zhuang-tai
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f14
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f14
         disc: 2
       - songId: dan-xin
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f15
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f15
         disc: 2
       - songId: luan-le
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f16
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f16
         disc: 2
       - songId: yang
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f17
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f17
         disc: 2
       - songId: hei-mao-bai-mao
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f18
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f18
         disc: 2
       - songId: leng-jing-qing-shen
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f19
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f19
         disc: 2
       - songId: wo-hen-chou-dan-shi-wo-hen-wen-rou
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f20
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f20
         disc: 2
       - songId: zui-hou-yi-ye
-        versionId: wu-yu-lun-bi-de-mei-li-recut-f21
+        versionId: wu-yu-lun-bi-de-mei-li-rerecorded-f21
         disc: 2
-    recut: true
-  - id: pei-wo-ge-chang-recut
+    rerecorded: true
+  - id: pei-wo-ge-chang-rerecorded
     title: 陪我歌唱（苏打绿版）
-    kind: live
+    kind: studio
     releasedAt: 2023-02-17
     tracks:
       - songId: ni-nan
-        versionId: pei-wo-ge-chang-recut-f1
+        versionId: pei-wo-ge-chang-rerecorded-f1
         disc: 1
       - songId: pei-wo-ge-chang
-        versionId: pei-wo-ge-chang-recut-f2
+        versionId: pei-wo-ge-chang-rerecorded-f2
         disc: 1
       - songId: ai-ren-dong-wu
-        versionId: pei-wo-ge-chang-recut-f3
+        versionId: pei-wo-ge-chang-rerecorded-f3
         disc: 1
       - songId: chi-dao-qian-nian
-        versionId: pei-wo-ge-chang-recut-x4
+        versionId: pei-wo-ge-chang-rerecorded-x4
         disc: 1
       - songId: ji-nian
-        versionId: pei-wo-ge-chang-recut-f5
+        versionId: pei-wo-ge-chang-rerecorded-f5
         disc: 1
       - songId: piao-fu
-        versionId: pei-wo-ge-chang-recut-1
+        versionId: pei-wo-ge-chang-rerecorded-1
         disc: 1
       - songId: zhi-zhu-tian-kong
-        versionId: pei-wo-ge-chang-recut-f7
+        versionId: pei-wo-ge-chang-rerecorded-f7
         disc: 1
       - songId: lan-yan-jing
-        versionId: pei-wo-ge-chang-recut-x8
+        versionId: pei-wo-ge-chang-rerecorded-x8
         disc: 1
       - songId: wo-zhi-zai-hu-ni
-        versionId: pei-wo-ge-chang-recut-f9
+        versionId: pei-wo-ge-chang-rerecorded-f9
         disc: 1
       - songId: luo-sheng-men
-        versionId: pei-wo-ge-chang-recut-f11
+        versionId: pei-wo-ge-chang-rerecorded-f11
         disc: 2
       - songId: kuai-le-song
-        versionId: pei-wo-ge-chang-recut-f12
+        versionId: pei-wo-ge-chang-rerecorded-f12
         disc: 2
       - songId: bei-yu-shang-tou
-        versionId: pei-wo-ge-chang-recut-f13
+        versionId: pei-wo-ge-chang-rerecorded-f13
         disc: 2
       - songId: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
-        versionId: pei-wo-ge-chang-recut-f14
+        versionId: pei-wo-ge-chang-rerecorded-f14
         disc: 2
       - songId: zai-ni-sheng-ming-zhong-da-yi-ge-cha
-        versionId: pei-wo-ge-chang-recut-f15
+        versionId: pei-wo-ge-chang-rerecorded-f15
         disc: 2
       - songId: you-lun-yu-bing-shan
-        versionId: pei-wo-ge-chang-recut-f16
+        versionId: pei-wo-ge-chang-rerecorded-f16
         disc: 2
       - songId: luo-mo
-        versionId: pei-wo-ge-chang-recut-x17
+        versionId: pei-wo-ge-chang-rerecorded-x17
         disc: 2
       - songId: yu-zhong-de-cao-chang
-        versionId: pei-wo-ge-chang-recut-f18
+        versionId: pei-wo-ge-chang-rerecorded-f18
         disc: 2
       - songId: mi-lu
-        versionId: pei-wo-ge-chang-recut-f19
+        versionId: pei-wo-ge-chang-rerecorded-f19
         disc: 2
       - songId: bai-ri-gao-bie
-        versionId: pei-wo-ge-chang-recut-x20
+        versionId: pei-wo-ge-chang-rerecorded-x20
         disc: 2
-    recut: true
-  - id: shi-nian-yi-ke-recut
+    rerecorded: true
+  - id: shi-nian-yi-ke-rerecorded
     title: 十年一刻（苏打绿版）
-    kind: live
+    kind: studio
     releasedAt: 2024-01-26
     tracks:
       - songId: fei-yu
-        versionId: shi-nian-yi-ke-recut-1
+        versionId: shi-nian-yi-ke-rerecorded-1
         disc: 1
       - songId: ri-guang
-        versionId: shi-nian-yi-ke-recut-1
+        versionId: shi-nian-yi-ke-rerecorded-1
         disc: 1
       - songId: hong-xie-nv-hai
-        versionId: shi-nian-yi-ke-recut-f3
+        versionId: shi-nian-yi-ke-rerecorded-f3
         disc: 1
       - songId: ke-ai-de-mei-gui-hua
-        versionId: shi-nian-yi-ke-recut-f4
+        versionId: shi-nian-yi-ke-rerecorded-f4
         disc: 1
       - songId: close-to-you
-        versionId: shi-nian-yi-ke-recut-f5
+        versionId: shi-nian-yi-ke-rerecorded-f5
         disc: 1
       - songId: qian-ruan-de-shou
-        versionId: shi-nian-yi-ke-recut-f6
+        versionId: shi-nian-yi-ke-rerecorded-f6
         disc: 1
       - songId: zhui-zhui-zhui
-        versionId: shi-nian-yi-ke-recut-f7
+        versionId: shi-nian-yi-ke-rerecorded-f7
         disc: 1
       - songId: xiao-nao-ren-jian
-        versionId: shi-nian-yi-ke-recut-f8
+        versionId: shi-nian-yi-ke-rerecorded-f8
         disc: 1
       - songId: shi-nian-yi-ke
-        versionId: shi-nian-yi-ke-recut-x9
+        versionId: shi-nian-yi-ke-rerecorded-x9
         disc: 1
       - songId: bei-yi-wang-de-shi-guang
-        versionId: shi-nian-yi-ke-recut-f10
+        versionId: shi-nian-yi-ke-rerecorded-f10
         disc: 2
       - songId: teardrop
-        versionId: shi-nian-yi-ke-recut-f11
+        versionId: shi-nian-yi-ke-rerecorded-f11
         disc: 2
       - songId: xin-suan
-        versionId: shi-nian-yi-ke-recut-f12
+        versionId: shi-nian-yi-ke-rerecorded-f12
         disc: 2
       - songId: dong-jing-can-guan-de-china-girl
-        versionId: shi-nian-yi-ke-recut-f13
+        versionId: shi-nian-yi-ke-rerecorded-f13
         disc: 2
       - songId: huo-guang
-        versionId: shi-nian-yi-ke-recut-f14
+        versionId: shi-nian-yi-ke-rerecorded-f14
         disc: 2
       - songId: qing-ren-de-yan-lei
-        versionId: shi-nian-yi-ke-recut-f15
+        versionId: shi-nian-yi-ke-rerecorded-f15
         disc: 2
       - songId: yi-xiang-dao-ni-ya
-        versionId: shi-nian-yi-ke-recut-f16
+        versionId: shi-nian-yi-ke-rerecorded-f16
         disc: 2
       - songId: wo-yuan-yi-cheng-li-de-yue-guang-zhi-shao-hai-you-ni
-        versionId: shi-nian-yi-ke-recut-f17
+        versionId: shi-nian-yi-ke-rerecorded-f17
         disc: 2
       - songId: xi-huan-ni-xian-zai-de-yang-zi
-        versionId: shi-nian-yi-ke-recut-f18
+        versionId: shi-nian-yi-ke-rerecorded-f18
         disc: 2
-    recut: true
+    rerecorded: true
     releaseNote: 实体 2024-02-02
-  - id: ni-zai-fan-nao-shen-me-recut
+  - id: ni-zai-fan-nao-shen-me-rerecorded
     title: 你在烦恼什么（苏打绿版）
     kind: studio
     releasedAt: 2024-01-26
     tracks:
       - songId: pian-ke-yong-heng
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xing-fu-e-du
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ni-bei-xie-zai-wo-de-ge-li
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ru-guo-ning-jie-jiu-shi-ai
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xi-huan-ji-mo
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yan-wo
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: jian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: dang-wo-men-yi-qi-zou-guo
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: lang-man-pai
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kong-zhi-kuang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ni-zai-fan-nao-shen-me
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yi-qi-o-o
-        versionId: ni-zai-fan-nao-shen-me-recut-x12
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-x12
         disc: 2
       - songId: bu-hao
-        versionId: ni-zai-fan-nao-shen-me-recut-f13
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f13
         disc: 2
       - songId: huang-hun-de-gu-xiang
-        versionId: ni-zai-fan-nao-shen-me-recut-f14
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f14
         disc: 2
       - songId: han-a-mo
-        versionId: ni-zai-fan-nao-shen-me-recut-f15
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f15
         disc: 2
       - songId: xiao-shi-hou
-        versionId: ni-zai-fan-nao-shen-me-recut-x16
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-x16
         disc: 2
       - songId: yellow-wo-zui-qin-ai-de
-        versionId: ni-zai-fan-nao-shen-me-recut-f17
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f17
         disc: 2
       - songId: mei-you-yan-chou-de-ri-zi
-        versionId: ni-zai-fan-nao-shen-me-recut-f18
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f18
         disc: 2
       - songId: dao-bai
-        versionId: ni-zai-fan-nao-shen-me-recut-f19
+        versionId: ni-zai-fan-nao-shen-me-rerecorded-f19
         disc: 2
-    recut: true
+    rerecorded: true
     releaseNote: 实体 2024-02-02
-  - id: chun-ri-guang-recut
+  - id: chun-ri-guang-rerecorded
     title: 春・日光（苏打绿版）
     kind: studio
     releasedAt: 2024-05-30
     tracks:
       - songId: rong-xue-zhi-qian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: mu-shen-da-shang-chun-se-de-huo-che-er
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ri-guang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zai-wo-men-zhi-jian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: pei-yue-1
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ge-zhan-ting-kao
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yi-qian-zuo-pen-quan
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: jiao-xiang-meng
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yi-ci-yuan-de-mei-gui
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: pei-yue-2
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xi-xi-zhi-hou
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zao-dian-hui-jia
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: hai-yang
-        versionId: chun-ri-guang-recut-f13
+        versionId: chun-ri-guang-rerecorded-f13
         disc: 2
       - songId: yue-liang-shi-zhe
-        versionId: chun-ri-guang-recut-f14
+        versionId: chun-ri-guang-rerecorded-f14
         disc: 2
       - songId: yuan-liang
-        versionId: chun-ri-guang-recut-f15
+        versionId: chun-ri-guang-rerecorded-f15
         disc: 2
       - songId: track-78
-        versionId: chun-ri-guang-recut-f16
+        versionId: chun-ri-guang-rerecorded-f16
         disc: 2
       - songId: jiu-yue
-        versionId: chun-ri-guang-recut-f17
+        versionId: chun-ri-guang-rerecorded-f17
         disc: 2
       - songId: mei-cuo
-        versionId: chun-ri-guang-recut-f18
+        versionId: chun-ri-guang-rerecorded-f18
         disc: 2
       - songId: tian-di-ji
-        versionId: chun-ri-guang-recut-f19
+        versionId: chun-ri-guang-rerecorded-f19
         disc: 2
       - songId: the-rose
-        versionId: chun-ri-guang-recut-f20
+        versionId: chun-ri-guang-rerecorded-f20
         disc: 2
       - songId: love-is-everything
-        versionId: chun-ri-guang-recut-f21
+        versionId: chun-ri-guang-rerecorded-f21
         disc: 2
-    recut: true
-    releaseNote: CD1 流媒体 2024-05-03，实体与 CD2 流媒体 2024-05-30
-  - id: xia-kuang-re-recut
+    rerecorded: true
+    releaseNote: Disc 1 流媒体 2024-05-03，实体与 Disc 2 流媒体 2024-05-30
+  - id: xia-kuang-re-rerecorded
     title: 夏／狂热（苏打绿版）
     kind: studio
     releasedAt: 2024-08-30
     tracks:
       - songId: zhang-sheng-luo-xia
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ta-xia-le-xia-tian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kou-bai-ying-wen-shi-1
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: chan-xiang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bao-wei
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: yu-hua-yuan
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kou-bai-ying-wen-shi-2
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bi-de-yu-lang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: gong-wu
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wu-mian-guo-yu-ban
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kou-bai-ying-wen-shi-3
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kuang-re
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: shan-dong
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: jin-wei-lai
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: kai-dao-tu-mi
-        versionId: xia-kuang-re-recut-f15
+        versionId: xia-kuang-re-rerecorded-f15
         disc: 2
       - songId: zhan
-        versionId: xia-kuang-re-recut-f16
+        versionId: xia-kuang-re-rerecorded-f16
         disc: 2
       - songId: wo-zai-ou-zhou-da-dian-hua-gei-ni
-        versionId: xia-kuang-re-recut-f17
+        versionId: xia-kuang-re-rerecorded-f17
         disc: 2
       - songId: the-blower-s-daughter
-        versionId: xia-kuang-re-recut-f18
+        versionId: xia-kuang-re-rerecorded-f18
         disc: 2
       - songId: you-oughta-know
-        versionId: xia-kuang-re-recut-f19
+        versionId: xia-kuang-re-rerecorded-f19
         disc: 2
       - songId: smells-like-teen-spirit
-        versionId: xia-kuang-re-recut-f20
+        versionId: xia-kuang-re-rerecorded-f20
         disc: 2
       - songId: don-t-break-my-heart
-        versionId: xia-kuang-re-recut-f21
+        versionId: xia-kuang-re-rerecorded-f21
         disc: 2
       - songId: hua-fang-gu-niang
-        versionId: xia-kuang-re-recut-f22
+        versionId: xia-kuang-re-rerecorded-f22
         disc: 2
       - songId: big-dream
-        versionId: xia-kuang-re-recut-f23
+        versionId: xia-kuang-re-rerecorded-f23
         disc: 2
-    recut: true
-  - id: qiu-gu-shu-recut
+    rerecorded: true
+  - id: qiu-gu-shu-rerecorded
     title: 秋：故事（苏打绿版）
     kind: studio
     releasedAt: 2024-11-08
     tracks:
       - songId: gu-shi
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: cong-yi-pian-luo-ye-kai-shi
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: interlude-1
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: du-chu-de-shi-hou
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wo-hao-xiang-ni
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: soliloquy-1
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: tou-xian-de-chi-bang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: tian-tian-qing-lang
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: soliloquy-2
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: shuo-le-zai-jian-yi-hou
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wo-men-zou-le-yi-guang-nian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: zai-yu-jian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: interlude-2
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: shi-sui
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ni-xin-li-zui-hou-yi-ge
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xiao-xing-xing
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: an-jing-zai-fei-teng
-        versionId: qiu-gu-shu-recut-x17
+        versionId: qiu-gu-shu-rerecorded-x17
         disc: 2
       - songId: where-have-all-the-cowboys-gone
-        versionId: qiu-gu-shu-recut-f18
+        versionId: qiu-gu-shu-rerecorded-f18
         disc: 2
       - songId: be-be-your-love
-        versionId: qiu-gu-shu-recut-f19
+        versionId: qiu-gu-shu-rerecorded-f19
         disc: 2
       - songId: xue-hua
-        versionId: qiu-gu-shu-recut-f20
+        versionId: qiu-gu-shu-rerecorded-f20
         disc: 2
       - songId: bai-nian-gu-ji
-        versionId: qiu-gu-shu-recut-f21
+        versionId: qiu-gu-shu-rerecorded-f21
         disc: 2
       - songId: ying-zi
-        versionId: qiu-gu-shu-recut-f22
+        versionId: qiu-gu-shu-rerecorded-f22
         disc: 2
       - songId: ye-tai-hei
-        versionId: qiu-gu-shu-recut-f23
+        versionId: qiu-gu-shu-rerecorded-f23
         disc: 2
       - songId: lian-qu-1990
-        versionId: qiu-gu-shu-recut-f24
+        versionId: qiu-gu-shu-rerecorded-f24
         disc: 2
-    recut: true
-  - id: dong-wei-liao-recut
+    rerecorded: true
+  - id: dong-wei-liao-rerecorded
     title: 冬　未了（苏打绿版）
     kind: studio
     releasedAt: 2025-02-18
     tracks:
       - songId: tong-kuai-de-ai-yan
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: dui-sha-ren-kuang-zhi-kong
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: di-ping-xian
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: silent-track-i
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wo-men-bu-dong
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: bo-wu-guan
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: hui-che-nuo-bi-de-meng
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: silent-track-ii
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: xia-yu-de-ye-wan
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: ta-ju-qi-you-shou-dian-ming
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: everyone
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: silent-track-iii
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: qiang-wai-de-feng-jing
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: wei-liao
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: must-keep-singing
-        versionId: recut
+        versionId: rerecorded
         disc: 1
       - songId: dong-zhi-song-di-yi-yue-zhang-shi-du-de-kuai-ban
-        versionId: dong-wei-liao-recut-f16
+        versionId: dong-wei-liao-rerecorded-f16
         disc: 2
       - songId: dong-zhi-song-di-er-yue-zhang-man-ban
-        versionId: dong-wei-liao-recut-f17
+        versionId: dong-wei-liao-rerecorded-f17
         disc: 2
       - songId: dong-zhi-song-di-san-yue-zhang-huo-po-de-kuai-ban
-        versionId: dong-wei-liao-recut-f18
+        versionId: dong-wei-liao-rerecorded-f18
         disc: 2
       - songId: dong-zhi-song-di-si-yue-zhang-you-jing-shen-de-kuai-ban-zhuang-yan-de-kuai-ban
-        versionId: dong-wei-liao-recut-f19
+        versionId: dong-wei-liao-rerecorded-f19
         disc: 2
       - songId: heng-chang-guang-nian-di-yi-yue-zhang-chuan-suo
-        versionId: dong-wei-liao-recut-f20
+        versionId: dong-wei-liao-rerecorded-f20
         disc: 2
       - songId: heng-chang-guang-nian-di-er-yue-zhang-guang-nian
-        versionId: dong-wei-liao-recut-f21
+        versionId: dong-wei-liao-rerecorded-f21
         disc: 2
       - songId: heng-chang-guang-nian-di-san-yue-zhang-meng-jing
-        versionId: dong-wei-liao-recut-f22
+        versionId: dong-wei-liao-rerecorded-f22
         disc: 2
       - songId: heng-chang-guang-nian-di-si-yue-zhang-zai-wo-men-zhi-jian
-        versionId: dong-wei-liao-recut-f23
+        versionId: dong-wei-liao-rerecorded-f23
         disc: 2
       - songId: gu-shi
-        versionId: dong-wei-liao-recut-cd3-story
+        versionId: dong-wei-liao-rerecorded-cd3-story
         disc: 3
       - songId: chan-xiang
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: rong-xue-zhi-qian
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: ni-xin-li-zui-hou-yi-ge
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: hou-hui-mo-ji
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: chao
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: xiao-qing-ge
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: ni-zai-fan-nao-shen-me
-        versionId: dong-wei-liao-recut-3
+        versionId: dong-wei-liao-rerecorded-3
         disc: 3
       - songId: xiao-xing-qun
-        versionId: dong-wei-liao-recut-f31
+        versionId: dong-wei-liao-rerecorded-f31
         disc: 3
-    recut: true
+    rerecorded: true
     discTitles:
       - 冬　未了
       - 冬之颂
@@ -1401,7 +1401,7 @@ albums:
       - songId: zhi-you-ke-yi
         versionId: er-shi-zhan-yi-ke-20
         disc: 2
-    releaseNote: CD1 流媒体 2025-07-25，实体与 CD2 流媒体 2025-08-12
+    releaseNote: Disc 1 流媒体 2025-07-25，实体与 Disc 2 流媒体 2025-08-12
   - id: believe-in-music
     title: Believe in Music
     kind: live
@@ -1435,51 +1435,51 @@ albums:
     tags:
       - live
       - ep
-  - id: wei-liao-recut-single
+  - id: wei-liao-rerecorded-single
     title: 未了（苏打绿版）
     kind: single
     releasedAt: 2025-01-10
     tracks:
       - songId: wei-liao
-        versionId: wei-liao-recut-single-1
-    recut: true
-  - id: gu-shi-recut-single
+        versionId: wei-liao-rerecorded-single-1
+    rerecorded: true
+  - id: gu-shi-rerecorded-single
     title: 故事（苏打绿版）
     kind: single
     releasedAt: 2024-09-27
     tracks:
       - songId: gu-shi
-        versionId: gu-shi-recut-single-1
-    recut: true
-  - id: kong-zhi-kuang-recut-single
+        versionId: gu-shi-rerecorded-single-1
+    rerecorded: true
+  - id: kong-zhi-kuang-rerecorded-single
     title: 控制狂（苏打绿版）
     kind: single
     releasedAt: 2023-12-22
     tracks:
       - songId: kong-zhi-kuang
-        versionId: kong-zhi-kuang-recut-single-1
-    recut: true
-  - id: shi-nian-yi-ke-recut-single
+        versionId: kong-zhi-kuang-rerecorded-single-1
+    rerecorded: true
+  - id: shi-nian-yi-ke-rerecorded-single
     title: 十年一刻（苏打绿版）
     kind: single
     releasedAt: 2023-12-15
     tracks:
       - songId: shi-nian-yi-ke
-        versionId: shi-nian-yi-ke-recut-single-1
-    recut: true
-  - id: luo-mo-recut-single
+        versionId: shi-nian-yi-ke-rerecorded-single-1
+    rerecorded: true
+  - id: luo-mo-rerecorded-single
     title: 落寞（苏打绿版）
     kind: single
     releasedAt: 2023-02-10
     tracks:
       - songId: luo-mo
-        versionId: luo-mo-recut-single-1
-    recut: true
-  - id: zhe-tian-recut-single
+        versionId: luo-mo-rerecorded-single-1
+    rerecorded: true
+  - id: zhe-tian-rerecorded-single
     title: 这天（苏打绿版）
     kind: single
     releasedAt: 2023-01-13
     tracks:
       - songId: zhe-tian
-        versionId: zhe-tian-recut-single-1
-    recut: true
+        versionId: zhe-tian-rerecorded-single-1
+    rerecorded: true

@@ -91,7 +91,9 @@ const hasChoice = panels.length > 1;
 <div class="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
   <span class="tracking-[0.06em] tabular-nums">{song.folio}</span>
   {version.releasedAt && <span>{version.releasedAt}</span>}
-  {version.kind !== 'studio' && <span>{version.kind}</span>}
+  {version.kind !== 'studio' && (
+    <span class="text-[10.5px] uppercase tracking-[0.14em] text-muted/70">{version.kind}</span>
+  )}
   {song.kind !== 'song' && (
     <span data-i18n={`track.${song.kind}`}>{t(lang, `track.${song.kind}`)}</span>
   )}

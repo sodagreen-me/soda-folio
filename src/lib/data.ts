@@ -198,12 +198,12 @@ export const setlists: Setlist[] = [...setlistsData.setlists].sort((a, b) =>
 assertIntegrity(songs, albums, setlists);
 
 /** 专辑类型标签：复刻 = ALBUM + 复刻 两个标签 */
-export type AlbumTagId = 'album' | 'ep' | 'single' | 'live' | 'compilation' | 'recut';
+export type AlbumTagId = 'album' | 'ep' | 'single' | 'live' | 'compilation' | 'rerecorded';
 
-export function albumTags(album: Pick<Album, 'kind' | 'recut' | 'tags'>): AlbumTagId[] {
+export function albumTags(album: Pick<Album, 'kind' | 'rerecorded' | 'tags'>): AlbumTagId[] {
   if (album.tags && album.tags.length > 0) {
     const base = album.tags as AlbumTagId[];
-    return album.recut ? [...base, 'recut'] : base;
+    return album.rerecorded ? [...base, 'rerecorded'] : base;
   }
   const base: AlbumTagId =
     album.kind === 'live'
@@ -215,7 +215,7 @@ export function albumTags(album: Pick<Album, 'kind' | 'recut' | 'tags'>): AlbumT
           : album.kind === 'compilation'
             ? 'compilation'
             : 'album';
-  return album.recut ? [base, 'recut'] : [base];
+  return album.rerecorded ? [base, 'rerecorded'] : [base];
 }
 
 /* --------------------------------------------------------------------------

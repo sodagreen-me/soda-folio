@@ -9,16 +9,16 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 3:40
-      - id: recut
+      - id: rerecorded
         title: 后悔莫及（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 3:45
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 后悔莫及（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: fei-yu
     title: 飞鱼
@@ -30,16 +30,16 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:37
-      - id: recut
+      - id: rerecorded
         title: 飞鱼（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:41
-      - id: shi-nian-yi-ke-recut-1
+      - id: shi-nian-yi-ke-rerecorded-1
         title: 飞鱼（电音版）（苏打绿版）
-        kind: studio
-        albumId: shi-nian-yi-ke-recut
+        kind: rerecorded
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
         duration: 5:04
       - id: fei-yu-single-2
@@ -48,7 +48,7 @@ songs:
         releasedAt: 2004-07-17
         title: 飞鱼（Rock Version）
       - id: fei-yu-single-3
-        kind: studio
+        kind: remix
         albumId: fei-yu-single
         releasedAt: 2004-07-17
         title: 飞鱼（The Voice Remix）
@@ -70,10 +70,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:13
-      - id: recut
+      - id: rerecorded
         title: Oh Oh Oh Oh......（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:16
       - id: pei-wo-ge-chang-9
@@ -89,10 +89,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:43
-      - id: recut
+      - id: rerecorded
         title: That Moment Is Over（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:41
   - id: shi-wo-de-hai
@@ -103,10 +103,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 5:51
-      - id: recut
+      - id: rerecorded
         title: 是我的海（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 5:59
   - id: piao-fu
@@ -117,16 +117,16 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 6:01
-      - id: recut
+      - id: rerecorded
         title: 漂浮（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 6:05
-      - id: pei-wo-ge-chang-recut-1
+      - id: pei-wo-ge-chang-rerecorded-1
         title: 漂浮（Soda Version）（苏打绿版）
-        kind: studio
-        albumId: pei-wo-ge-chang-recut
+        kind: rerecorded
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
       - id: pei-wo-ge-chang-6
         kind: live
@@ -142,10 +142,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 5:47
-      - id: recut
+      - id: rerecorded
         title: 频率（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 5:49
       - id: er-shi-nian-yi-ke-12
@@ -167,10 +167,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:14
-      - id: recut
+      - id: rerecorded
         title: 你喔！（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:17
   - id: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
@@ -183,10 +183,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:43
-      - id: recut
+      - id: rerecorded
         title: 降落练习存在孪生基因（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:45
   - id: xiang-dui-lun-iv
@@ -199,10 +199,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 4:44
-      - id: recut
+      - id: rerecorded
         title: 相对论IV（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:59
       - id: pei-wo-ge-chang-3
@@ -220,10 +220,10 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 5:04
-      - id: recut
+      - id: rerecorded
         title: 窥（苏打绿版）
-        kind: studio
-        albumId: sodagreen-2005-recut
+        kind: rerecorded
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:55
   - id: you-are-you-will
@@ -235,10 +235,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:38
         isrc: TWF670600301
-      - id: recut
+      - id: rerecorded
         title: You Are, You Will（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: xiao-yu-zhou
     title: 小宇宙
@@ -249,10 +249,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:24
         isrc: TWF670600302
-      - id: recut
+      - id: rerecorded
         title: 小宇宙（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
       - id: pei-wo-ge-chang-1
         kind: live
@@ -267,15 +267,15 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:33
         isrc: TWF670600303
-      - id: recut
+      - id: rerecorded
         title: 小情歌（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 小情歌（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: er-shi-nian-yi-ke-6
         kind: live
@@ -298,10 +298,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:36
         isrc: TWF670600304
-      - id: recut
+      - id: rerecorded
         title: 符号（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: zan-shi-shi-kong
     title: 暂时失控
@@ -314,10 +314,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 3:24
         isrc: TWF670600305
-      - id: recut
+      - id: rerecorded
         title: 暂时失控（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
       - id: pei-wo-ge-chang-2
         kind: live
@@ -332,10 +332,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:18
         isrc: TWF670600306
-      - id: recut
+      - id: rerecorded
         title: 被雨困住的城市（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
       - id: pei-wo-ge-chang-4
         kind: live
@@ -352,10 +352,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 1:52
         isrc: TWF670600307
-      - id: recut
+      - id: rerecorded
         title: 已经（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: chao
     title: 吵
@@ -366,15 +366,15 @@ songs:
         releasedAt: 2006-10-20
         duration: 5:02
         isrc: TWF670600308
-      - id: recut
+      - id: rerecorded
         title: 吵（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 吵（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: bei-zhe-ni
     title: 背着你
@@ -387,10 +387,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:26
         isrc: TWF670600309
-      - id: recut
+      - id: rerecorded
         title: 背着你（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: zhui-luo
     title: 坠落
@@ -403,13 +403,13 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:31
         isrc: TWF670600310
-      - id: recut
+      - id: rerecorded
         title: 坠落（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
       - id: chi-dao-qian-nian-2
-        kind: studio
+        kind: demo
         albumId: chi-dao-qian-nian
         releasedAt: 2006-09-18
         title: 坠落（Demo）
@@ -424,10 +424,10 @@ songs:
         releasedAt: 2006-10-20
         duration: 4:44
         isrc: TWF670600311
-      - id: recut
+      - id: rerecorded
         title: 无言歌（苏打绿版）
-        kind: studio
-        albumId: xiao-yu-zhou-recut
+        kind: rerecorded
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: you-le
     title: 游乐
@@ -439,10 +439,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 3:13
-      - id: recut
+      - id: rerecorded
         title: 游乐（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 3:15
   - id: hua-cha
@@ -453,10 +453,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 5:30
-      - id: recut
+      - id: rerecorded
         title: 花茶（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:30
   - id: si-ji-kuang-xiang
@@ -467,10 +467,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 4:10
-      - id: recut
+      - id: rerecorded
         title: 四季狂想（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 4:10
   - id: zuo-bian
@@ -483,10 +483,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 4:18
-      - id: recut
+      - id: rerecorded
         title: 左边（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 4:21
   - id: wu-yu-lun-bi-de-mei-li
@@ -499,10 +499,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 5:06
-      - id: recut
+      - id: rerecorded
         title: 无与伦比的美丽（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:07
       - id: er-shi-nian-yi-ke-18
@@ -520,10 +520,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 5:55
-      - id: recut
+      - id: rerecorded
         title: 白日出没的月球（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:51
   - id: zhe-tian
@@ -536,15 +536,15 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 5:04
-      - id: recut
+      - id: rerecorded
         title: 这天（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:08
-      - id: zhe-tian-recut-single-1
-        kind: studio
-        albumId: zhe-tian-recut-single
+      - id: zhe-tian-rerecorded-single-1
+        kind: rerecorded
+        albumId: zhe-tian-rerecorded-single
         releasedAt: 2023-01-13
         title: 这天（苏打绿版）
   - id: jian-dan-sheng-huo
@@ -557,10 +557,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 4:56
-      - id: recut
+      - id: rerecorded
         title: 简单生活（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:56
   - id: cheng-shi
@@ -571,10 +571,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 5:10
-      - id: recut
+      - id: rerecorded
         title: 城市（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:15
   - id: xiang-xin
@@ -585,10 +585,10 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 7:07
-      - id: recut
+      - id: rerecorded
         title: 相信（苏打绿版）
-        kind: studio
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        kind: rerecorded
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 7:45
   - id: rong-xue-zhi-qian
@@ -599,16 +599,16 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 4:15
-      - id: recut
+      - id: rerecorded
         title: 融雪之前（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 4:13
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 融雪之前（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: mu-shen-da-shang-chun-se-de-huo-che-er
     title: 牧神搭上春色的火车，而
@@ -620,10 +620,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 1:19
-      - id: recut
+      - id: rerecorded
         title: 牧神搭上春色的火车，而（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 1:19
   - id: ri-guang
@@ -634,16 +634,16 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 3:02
-      - id: shi-nian-yi-ke-recut-1
+      - id: shi-nian-yi-ke-rerecorded-1
         title: 日光（电音版）（苏打绿版）
-        kind: studio
-        albumId: shi-nian-yi-ke-recut
+        kind: rerecorded
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
         duration: 4:08
-      - id: recut
+      - id: rerecorded
         title: 日光（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 3:03
       - id: er-shi-nian-yi-ke-2
@@ -666,10 +666,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 3:19
-      - id: recut
+      - id: rerecorded
         title: 在我们之间（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 3:18
   - id: pei-yue-1
@@ -677,14 +677,14 @@ songs:
     kind: interlude
     versions:
       - id: "2009"
-        kind: instrumental
+        kind: studio
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 1:03
-      - id: recut
+      - id: rerecorded
         title: ・
         kind: studio
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 1:04
   - id: ge-zhan-ting-kao
@@ -695,10 +695,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 4:04
-      - id: recut
+      - id: rerecorded
         title: 各站停靠：（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 4:05
   - id: yi-qian-zuo-pen-quan
@@ -711,10 +711,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 2:34
-      - id: recut
+      - id: rerecorded
         title: 一千座喷泉（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 2:37
   - id: jiao-xiang-meng
@@ -727,10 +727,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 4:43
-      - id: recut
+      - id: rerecorded
         title: 交响梦（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 4:47
   - id: yi-ci-yuan-de-mei-gui
@@ -743,10 +743,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 3:11
-      - id: recut
+      - id: rerecorded
         title: 异次元的玫瑰（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 3:11
   - id: pei-yue-2
@@ -754,14 +754,14 @@ songs:
     kind: interlude
     versions:
       - id: "2009"
-        kind: instrumental
+        kind: studio
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 0:19
-      - id: recut
+      - id: rerecorded
         title: ・・
         kind: studio
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 0:19
   - id: xi-xi-zhi-hou
@@ -774,10 +774,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 3:15
-      - id: recut
+      - id: rerecorded
         title: 嬉戏之后（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 3:15
   - id: zao-dian-hui-jia
@@ -790,10 +790,10 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 3:52
-      - id: recut
+      - id: rerecorded
         title: 早点回家（苏打绿版）
-        kind: studio
-        albumId: chun-ri-guang-recut
+        kind: rerecorded
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 4:00
       - id: er-shi-nian-yi-ke-3
@@ -811,10 +811,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 2:49
-      - id: recut
+      - id: rerecorded
         title: 掌声落下（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: ta-xia-le-xia-tian
     title: 他夏了夏天
@@ -824,10 +824,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 5:04
-      - id: recut
+      - id: rerecorded
         title: 他夏了夏天（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
       - id: shi-nian-yi-ke-8
         kind: live
@@ -843,10 +843,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:18
-      - id: recut
+      - id: rerecorded
         title: ／
         kind: studio
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: chan-xiang
     title: 蝉想
@@ -858,15 +858,15 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 4:43
-      - id: recut
+      - id: rerecorded
         title: 蝉想（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 蝉想（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: shi-nian-yi-ke-1
         kind: live
@@ -883,10 +883,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 4:26
-      - id: recut
+      - id: rerecorded
         title: 包围（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
       - id: live-in-the-pool-2
         kind: live
@@ -903,10 +903,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 2:53
-      - id: recut
+      - id: rerecorded
         title: 御花园（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: kou-bai-ying-wen-shi-2
     title: 口白 - 英文诗 2
@@ -917,10 +917,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:14
-      - id: recut
+      - id: rerecorded
         title: ／／
         kind: studio
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: bi-de-yu-lang
     title: 彼得与狼
@@ -932,10 +932,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 3:41
-      - id: recut
+      - id: rerecorded
         title: 彼得与狼（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: gong-wu
     title: 共舞
@@ -945,10 +945,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 3:30
-      - id: recut
+      - id: rerecorded
         title: 共舞（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: wu-mian
     title: 无眠
@@ -969,10 +969,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:14
-      - id: recut
+      - id: rerecorded
         title: ／／／
         kind: studio
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: kuang-re
     title: 狂热
@@ -984,10 +984,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 3:26
-      - id: recut
+      - id: rerecorded
         title: 狂热（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
       - id: er-shi-nian-yi-ke-8
         kind: live
@@ -1014,10 +1014,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 4:28
-      - id: recut
+      - id: rerecorded
         title: 煽动（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: jin-wei-lai
     title: 近未来
@@ -1029,10 +1029,10 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 6:29
-      - id: recut
+      - id: rerecorded
         title: 近未来（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: pian-ke-yong-heng
     title: 片刻永恒
@@ -1044,10 +1044,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 1:33
-      - id: recut
+      - id: rerecorded
         title: 片刻永恒（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 1:32
   - id: xing-fu-e-du
@@ -1060,10 +1060,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:59
-      - id: recut
+      - id: rerecorded
         title: 幸福额度（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 5:00
   - id: ni-bei-xie-zai-wo-de-ge-li
@@ -1077,10 +1077,10 @@ songs:
         releasedAt: 2011-11-11
         duration: 4:35
         artist: 苏打绿/Ella陈嘉桦
-      - id: recut
+      - id: rerecorded
         title: 你被写在我的歌里 (feat. 陈嘉桦)（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:37
         artist: 苏打绿/Ella陈嘉桦
@@ -1099,10 +1099,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 5:11
-      - id: recut
+      - id: rerecorded
         title: 如果凝结就是爱（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 5:12
   - id: xi-huan-ji-mo
@@ -1115,10 +1115,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:25
-      - id: recut
+      - id: rerecorded
         title: 喜欢寂寞（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:26
       - id: er-shi-nian-yi-ke-21
@@ -1136,10 +1136,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 5:02
-      - id: recut
+      - id: rerecorded
         title: 燕窝（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 5:03
   - id: jian
@@ -1152,10 +1152,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:01
-      - id: recut
+      - id: rerecorded
         title: 茧（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:01
   - id: dang-wo-men-yi-qi-zou-guo
@@ -1168,10 +1168,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:45
-      - id: recut
+      - id: rerecorded
         title: 当我们一起走过（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:48
       - id: er-shi-nian-yi-ke-11
@@ -1187,10 +1187,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 3:26
-      - id: recut
+      - id: rerecorded
         title: 浪漫派（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 3:31
   - id: kong-zhi-kuang
@@ -1201,10 +1201,10 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:13
-      - id: recut
+      - id: rerecorded
         title: 控制狂（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:11
       - id: er-shi-nian-yi-ke-9
@@ -1212,9 +1212,9 @@ songs:
         title: 控制狂（二十年一刻Live）
         albumId: er-shi-nian-yi-ke
         releasedAt: 2025-10-31
-      - id: kong-zhi-kuang-recut-single-1
-        kind: studio
-        albumId: kong-zhi-kuang-recut-single
+      - id: kong-zhi-kuang-rerecorded-single-1
+        kind: rerecorded
+        albumId: kong-zhi-kuang-rerecorded-single
         releasedAt: 2023-12-22
         title: 控制狂（苏打绿版）
   - id: ni-zai-fan-nao-shen-me
@@ -1227,17 +1227,17 @@ songs:
         albumId: ni-zai-fan-nao-shen-me
         releasedAt: 2011-11-11
         duration: 4:35
-      - id: recut
+      - id: rerecorded
         title: 你在烦恼什么 (feat. 舒米恩)（苏打绿版）
-        kind: studio
-        albumId: ni-zai-fan-nao-shen-me-recut
+        kind: rerecorded
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         duration: 4:45
         artist: 苏打绿/舒米恩
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 你在烦恼什么（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: er-shi-nian-yi-ke-16
         kind: live
@@ -1252,25 +1252,25 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:39
-      - id: recut
+      - id: rerecorded
         title: 故事（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
       - id: er-shi-nian-yi-ke-14
         kind: live
         title: 故事（二十年一刻Live）
         albumId: er-shi-nian-yi-ke
         releasedAt: 2025-10-31
-      - id: gu-shi-recut-single-1
-        kind: studio
-        albumId: gu-shi-recut-single
+      - id: gu-shi-rerecorded-single-1
+        kind: rerecorded
+        albumId: gu-shi-rerecorded-single
         releasedAt: 2024-09-27
         title: 故事（苏打绿版）
-      - id: dong-wei-liao-recut-cd3-story
+      - id: dong-wei-liao-rerecorded-cd3-story
         kind: live
         title: 故事（故事未了版）
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: cong-yi-pian-luo-ye-kai-shi
     title: 从一片落叶开始
@@ -1283,10 +1283,10 @@ songs:
         releasedAt: 2013-09-18
         duration: 3:34
         artist: 苏打绿/Priscilla Ahn
-      - id: recut
+      - id: rerecorded
         title: 从一片落叶开始 (feat. Priscilla Ahn)（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
         artist: 苏打绿/Priscilla Ahn
   - id: interlude-1
@@ -1294,14 +1294,14 @@ songs:
     kind: interlude
     versions:
       - id: "2013"
-        kind: instrumental
+        kind: studio
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 0:23
-      - id: recut
+      - id: rerecorded
         title: ：
         kind: studio
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: du-chu-de-shi-hou
     title: 独处的时候
@@ -1313,10 +1313,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:34
-      - id: recut
+      - id: rerecorded
         title: 独处的时候（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
       - id: xiao-shi-hou-ep-2
         kind: studio
@@ -1330,10 +1330,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 5:26
-      - id: recut
+      - id: rerecorded
         title: 我好想你（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: soliloquy-1
     title: Soliloquy 1
@@ -1344,10 +1344,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 0:18
-      - id: recut
+      - id: rerecorded
         title: ：：
         kind: studio
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: tou-xian-de-chi-bang
     title: 偷闲的翅膀
@@ -1359,10 +1359,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:29
-      - id: recut
+      - id: rerecorded
         title: 偷闲的翅膀（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: tian-tian-qing-lang
     title: 天天晴朗
@@ -1372,10 +1372,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:17
-      - id: recut
+      - id: rerecorded
         title: 天天晴朗（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: soliloquy-2
     title: Soliloquy 2
@@ -1386,10 +1386,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 0:24
-      - id: recut
+      - id: rerecorded
         title: ：：：
         kind: studio
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: shuo-le-zai-jian-yi-hou
     title: 说了再见以后
@@ -1401,10 +1401,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:30
-      - id: recut
+      - id: rerecorded
         title: 说了再见以后（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
       - id: er-shi-nian-yi-ke-15
         kind: live
@@ -1421,10 +1421,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 3:34
-      - id: recut
+      - id: rerecorded
         title: 我们走了一光年（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: zai-yu-jian
     title: 再遇见
@@ -1436,24 +1436,24 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:35
-      - id: recut
+      - id: rerecorded
         title: 再遇见（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: interlude-2
     title: Interlude 2
     kind: interlude
     versions:
       - id: "2013"
-        kind: instrumental
+        kind: studio
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 0:20
-      - id: recut
+      - id: rerecorded
         title: ：：：：
         kind: studio
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: shi-sui
     title: 拾穗
@@ -1463,10 +1463,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 3:44
-      - id: recut
+      - id: rerecorded
         title: 拾穗（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: ni-xin-li-zui-hou-yi-ge
     title: 你心里最后一个
@@ -1478,15 +1478,15 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 4:20
-      - id: recut
+      - id: rerecorded
         title: 你心里最后一个（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
-      - id: dong-wei-liao-recut-3
+      - id: dong-wei-liao-rerecorded-3
         title: 你心里最后一个（故事未了版）
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: xiao-xing-xing
     title: 小星星
@@ -1496,10 +1496,10 @@ songs:
         albumId: qiu-gu-shu
         releasedAt: 2013-09-18
         duration: 6:06
-      - id: recut
+      - id: rerecorded
         title: 小星星（苏打绿版）
-        kind: studio
-        albumId: qiu-gu-shu-recut
+        kind: rerecorded
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: tong-kuai-de-ai-yan
     title: 痛快的哀艳
@@ -1511,10 +1511,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 6:00
-      - id: recut
+      - id: rerecorded
         title: 痛快的哀艳（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: er-shi-nian-yi-ke-23
         kind: live
@@ -1531,10 +1531,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 3:54
-      - id: recut
+      - id: rerecorded
         title: 对杀人狂指控（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: di-ping-xian
     title: 地平线
@@ -1546,10 +1546,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 4:16
-      - id: recut
+      - id: rerecorded
         title: 地平线（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: silent-track-i
     title: Silent Track I
@@ -1560,10 +1560,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 0:05
-      - id: recut
+      - id: rerecorded
         title: ：
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: wo-men-bu-dong
     title: 我们不懂
@@ -1575,10 +1575,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 5:26
-      - id: recut
+      - id: rerecorded
         title: 我们不懂（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: bo-wu-guan
     title: 博物馆
@@ -1590,10 +1590,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 4:33
-      - id: recut
+      - id: rerecorded
         title: 博物馆（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: hui-che-nuo-bi-de-meng
     title: 回车诺比的梦
@@ -1605,10 +1605,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 3:35
-      - id: recut
+      - id: rerecorded
         title: 回车诺比的梦（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: silent-track-ii
     title: Silent Track II
@@ -1619,10 +1619,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 0:06
-      - id: recut
+      - id: rerecorded
         title: ／
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: xia-yu-de-ye-wan
     title: 下雨的夜晚
@@ -1632,10 +1632,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 4:30
-      - id: recut
+      - id: rerecorded
         title: 下雨的夜晚（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: ta-ju-qi-you-shou-dian-ming
     title: 他举起右手点名
@@ -1647,10 +1647,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 3:42
-      - id: recut
+      - id: rerecorded
         title: 他举起右手点名（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: everyone
     title: Everyone
@@ -1660,10 +1660,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 4:20
-      - id: recut
+      - id: rerecorded
         title: Everyone（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: er-shi-nian-yi-ke-20
         kind: live
@@ -1679,10 +1679,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 0:04
-      - id: recut
+      - id: rerecorded
         title: ・
         kind: studio
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: qiang-wai-de-feng-jing
     title: 墙外的风景
@@ -1694,10 +1694,10 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 4:46
-      - id: recut
+      - id: rerecorded
         title: 墙外的风景（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: wei-liao
     title: 未了
@@ -1707,14 +1707,14 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 5:06
-      - id: recut
+      - id: rerecorded
         title: 未了（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
-      - id: wei-liao-recut-single-1
-        kind: studio
-        albumId: wei-liao-recut-single
+      - id: wei-liao-rerecorded-single-1
+        kind: rerecorded
+        albumId: wei-liao-rerecorded-single
         releasedAt: 2025-01-10
         title: 未了（苏打绿版）
   - id: must-keep-singing
@@ -1725,18 +1725,18 @@ songs:
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
         duration: 6:44
-      - id: recut
+      - id: rerecorded
         title: Must Keep Singing（苏打绿版）
-        kind: studio
-        albumId: dong-wei-liao-recut
+        kind: rerecorded
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: kong-qi-zhong-de-shi-ting-yu-huan-jue
     title: 空气中的视听与幻觉
     versions:
-      - id: sodagreen-2005-recut-x12
-        kind: studio
+      - id: sodagreen-2005-rerecorded-x12
+        kind: rerecorded
         title: 空气中的视听与幻觉（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
       - id: kong-qi-zhong-de-shi-ting-ep-1
         kind: studio
@@ -1750,27 +1750,27 @@ songs:
         title: 迟到千年（二十年一刻Live）
         albumId: er-shi-nian-yi-ke
         releasedAt: 2025-10-31
-      - id: pei-wo-ge-chang-recut-x4
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-x4
+        kind: rerecorded
         title: 迟到千年（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
       - id: chi-dao-qian-nian-1
         kind: studio
         albumId: chi-dao-qian-nian
         releasedAt: 2006-09-18
       - id: chi-dao-qian-nian-3
-        kind: studio
+        kind: demo
         albumId: chi-dao-qian-nian
         releasedAt: 2006-09-18
         title: 迟到千年（Demo）
   - id: xiao-shi-hou
     title: 小时候
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-x16
-        kind: studio
+      - id: ni-zai-fan-nao-shen-me-rerecorded-x16
+        kind: rerecorded
         title: 小时候（苏打绿版）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
       - id: xiao-shi-hou-ep-1
         kind: studio
@@ -1800,18 +1800,18 @@ songs:
         kind: studio
         albumId: wo-de-wei-lai-bu-shi-meng
         releasedAt: 2006-12-15
-      - id: xiao-yu-zhou-recut-x12
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-x12
+        kind: live
         title: 我的未来不是梦（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: lan-yan-jing
     title: 蓝眼睛
     versions:
-      - id: pei-wo-ge-chang-recut-x8
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-x8
+        kind: rerecorded
         title: 蓝眼睛（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
       - id: lan-yan-jing-1
         kind: studio
@@ -1829,10 +1829,10 @@ songs:
         kind: studio
         albumId: an-jing-zai-fei-teng
         releasedAt: 2012-03-30
-      - id: qiu-gu-shu-recut-x17
-        kind: studio
+      - id: qiu-gu-shu-rerecorded-x17
+        kind: live
         title: 安静在沸腾（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: bu-gan-ji-mo
     title: 不甘寂寞
@@ -1851,10 +1851,10 @@ songs:
   - id: yi-qi-o-o
     title: 一起喔喔
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-x12
-        kind: studio
+      - id: ni-zai-fan-nao-shen-me-rerecorded-x12
+        kind: rerecorded
         title: 一起喔喔（苏打绿版）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
       - id: yi-qi-o-o-1
         kind: studio
@@ -1877,10 +1877,10 @@ songs:
         kind: studio
         albumId: bai-ri-gao-bie
         releasedAt: 2015-09-22
-      - id: pei-wo-ge-chang-recut-x20
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-x20
+        kind: rerecorded
         title: 百日告别（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: wo-lai-ni
     title: 我赖你
@@ -1890,12 +1890,12 @@ songs:
         albumId: wo-lai-ni
         releasedAt: 2016-12-30
       - id: wo-lai-ni-2
-        kind: studio
+        kind: remix
         albumId: wo-lai-ni
         releasedAt: 2016-12-30
         title: 我赖你（老林FakeJazzRemix）
       - id: wo-lai-ni-3
-        kind: studio
+        kind: remix
         albumId: wo-lai-ni
         releasedAt: 2016-12-30
         title: 我赖你（徐千秀紧急很硬Remix）
@@ -1968,7 +1968,7 @@ songs:
         albumId: yi-zheng-tian
         releasedAt: 2024-08-23
       - id: yi-zheng-tian-2
-        kind: studio
+        kind: demo
         albumId: yi-zheng-tian
         releasedAt: 2024-08-23
         title: 一整天（demo@青Home）
@@ -1985,7 +1985,7 @@ songs:
         albumId: mian-mian-xiang-qu
         releasedAt: 2024-09-06
       - id: mian-mian-xiang-qu-2
-        kind: studio
+        kind: demo
         albumId: mian-mian-xiang-qu
         releasedAt: 2024-09-06
         title: 面面相觑（demo2018@青Home）
@@ -2194,7 +2194,7 @@ songs:
     title: 不顾一切
     versions:
       - id: yuan-zhi-yuan-wei-ep-3
-        kind: studio
+        kind: demo
         albumId: yuan-zhi-yuan-wei-ep
         releasedAt: 2024-04-19
         title: 不顾一切（2014 十年前那一刻Demo）
@@ -2202,22 +2202,22 @@ songs:
     title: 元气满载
     versions:
       - id: yuan-zhi-yuan-wei-ep-4
-        kind: studio
+        kind: demo
         albumId: yuan-zhi-yuan-wei-ep
         releasedAt: 2024-04-19
         title: 元气满载（2004 二十年前那一刻Demo）
   - id: shi-nian-yi-ke
     title: 十年一刻
     versions:
-      - id: shi-nian-yi-ke-recut-single-1
-        kind: studio
-        albumId: shi-nian-yi-ke-recut-single
+      - id: shi-nian-yi-ke-rerecorded-single-1
+        kind: rerecorded
+        albumId: shi-nian-yi-ke-rerecorded-single
         releasedAt: 2023-12-15
         title: 十年一刻（苏打绿版）
-      - id: shi-nian-yi-ke-recut-x9
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-x9
+        kind: rerecorded
         title: 十年一刻（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
       - id: shi-nian-yi-ke-12
         kind: live
@@ -2231,28 +2231,28 @@ songs:
   - id: luo-mo
     title: 落寞
     versions:
-      - id: luo-mo-recut-single-1
-        kind: studio
-        albumId: luo-mo-recut-single
+      - id: luo-mo-rerecorded-single-1
+        kind: rerecorded
+        albumId: luo-mo-rerecorded-single
         releasedAt: 2023-02-10
         title: 落寞（苏打绿版）
-      - id: pei-wo-ge-chang-recut-x17
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-x17
+        kind: rerecorded
         title: 落寞（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: air
     title: Air
     versions:
       - id: kong-qi-zhong-de-shi-ting-ep-2
-        kind: studio
+        kind: remix
         albumId: kong-qi-zhong-de-shi-ting-ep
         releasedAt: 2004-05-30
         title: Air（Remix）
-      - id: sodagreen-2005-recut-f17
-        kind: studio
+      - id: sodagreen-2005-rerecorded-f17
+        kind: rerecorded
         title: Air（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: zun-yu
     title: 鳟鱼
@@ -2262,10 +2262,10 @@ songs:
         albumId: fei-yu-single
         releasedAt: 2004-07-17
         title: 飞鱼（Intro）
-      - id: sodagreen-2005-recut-f13
-        kind: studio
+      - id: sodagreen-2005-rerecorded-f13
+        kind: rerecorded
         title: 鳟鱼（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: believe-in-music
     title: Believe In Music
@@ -2275,10 +2275,10 @@ songs:
         albumId: believe-in-music
         releasedAt: 2004-11-17
         title: Believe In Music（Live）
-      - id: sodagreen-2005-recut-f14
-        kind: studio
+      - id: sodagreen-2005-rerecorded-f14
+        kind: rerecorded
         title: Believe In Music（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: zhi-zhu-tian-kong
     title: 蜘蛛天空
@@ -2292,15 +2292,15 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: sodagreen-2005-recut-f15
-        kind: studio
+      - id: sodagreen-2005-rerecorded-f15
+        kind: rerecorded
         title: 蜘蛛天空（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
-      - id: pei-wo-ge-chang-recut-f7
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f7
+        kind: rerecorded
         title: 蜘蛛天空（Classical Version）（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: i-don-t-care
     title: I Don't Care
@@ -2310,10 +2310,10 @@ songs:
         albumId: believe-in-music
         releasedAt: 2004-11-17
         title: I Don't Care（Live）
-      - id: sodagreen-2005-recut-f16
-        kind: studio
+      - id: sodagreen-2005-rerecorded-f16
+        kind: rerecorded
         title: I Don't Care（苏打绿版）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: ji-nian
     title: 记念
@@ -2322,10 +2322,10 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: pei-wo-ge-chang-recut-f5
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f5
+        kind: rerecorded
         title: 记念（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: creep
     title: Creep
@@ -2341,10 +2341,10 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: pei-wo-ge-chang-recut-f9
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f9
+        kind: rerecorded
         title: 我只在乎你（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: ni-nan
     title: 呢喃
@@ -2353,10 +2353,10 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: pei-wo-ge-chang-recut-f1
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f1
+        kind: rerecorded
         title: 呢喃（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: pei-wo-ge-chang
     title: 陪我歌唱
@@ -2365,10 +2365,10 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
-      - id: pei-wo-ge-chang-recut-f2
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f2
+        kind: rerecorded
         title: 陪我歌唱（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
       - id: er-shi-nian-yi-ke-f17
         kind: live
@@ -2383,14 +2383,14 @@ songs:
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
       - id: pei-wo-ge-chang-16
-        kind: live
+        kind: demo
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
         title: 爱人动物（Demo）
-      - id: pei-wo-ge-chang-recut-f3
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f3
+        kind: rerecorded
         title: 爱人动物（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: hong-xie-nv-hai
     title: 红鞋女孩
@@ -2400,10 +2400,10 @@ songs:
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
         title: 红鞋女孩（Live）
-      - id: shi-nian-yi-ke-recut-f3
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-f3
+        kind: rerecorded
         title: 红鞋女孩（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: ke-ai-de-mei-gui-hua
     title: 可爱的玫瑰花
@@ -2413,10 +2413,10 @@ songs:
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
         title: 可爱的玫瑰花（Live）
-      - id: shi-nian-yi-ke-recut-f4
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-f4
+        kind: rerecorded
         title: 可爱的玫瑰花（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: qian-ruan-de-shou
     title: 牵阮的手
@@ -2426,10 +2426,10 @@ songs:
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
         title: 牵阮的手（Live）
-      - id: shi-nian-yi-ke-recut-f6
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-f6
+        kind: rerecorded
         title: 牵阮的手（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: zhui-zhui-zhui
     title: 追追追
@@ -2439,10 +2439,10 @@ songs:
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
         title: 追追追（Live）
-      - id: shi-nian-yi-ke-recut-f7
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-f7
+        kind: rerecorded
         title: 追追追（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
       - id: er-shi-nian-yi-ke-f22
         kind: live
@@ -2457,10 +2457,10 @@ songs:
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
         title: 雨中的操场（Live）
-      - id: pei-wo-ge-chang-recut-f18
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f18
+        kind: rerecorded
         title: 雨中的操场（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: xiao-nao-ren-jian
     title: 笑闹人间
@@ -2469,10 +2469,10 @@ songs:
         kind: live
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
-      - id: shi-nian-yi-ke-recut-f8
-        kind: live
+      - id: shi-nian-yi-ke-rerecorded-f8
+        kind: rerecorded
         title: 笑闹人间（苏打绿版）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: wu-mian-guo-yu-ban
     title: 无眠（国语版）
@@ -2481,10 +2481,10 @@ songs:
         kind: live
         albumId: shi-nian-yi-ke
         releasedAt: 2010-08-27
-      - id: recut
+      - id: rerecorded
         title: 无眠（苏打绿版）
-        kind: studio
-        albumId: xia-kuang-re-recut
+        kind: rerecorded
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
       - id: er-shi-nian-yi-ke-10
         kind: live
@@ -2499,694 +2499,705 @@ songs:
         albumId: shadow
         releasedAt: 2011-03-14
         artist: Pada/苏打绿
-      - id: ni-zai-fan-nao-shen-me-recut-f13
-        kind: studio
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f13
+        kind: rerecorded
         title: 不好 (feat. Pada)（苏打绿版）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
         artist: 苏打绿/Pada
     artist: Pada/苏打绿
   - id: shi
     title: ㄐㄧㄢ视
     versions:
-      - id: sodagreen-2005-recut-f18
+      - id: sodagreen-2005-rerecorded-f18
         kind: live
         title: ㄐㄧㄢ视（Live in Summer）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: you-chou
     title: 忧愁
     versions:
-      - id: sodagreen-2005-recut-f19
+      - id: sodagreen-2005-rerecorded-f19
         kind: live
         title: 忧愁（Live in Summer）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: pretty-thing
     title: Pretty Thing
     versions:
-      - id: sodagreen-2005-recut-f20
+      - id: sodagreen-2005-rerecorded-f20
         kind: live
         title: Pretty Thing（Live in Summer）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: that-i-would-be-good
     title: That I Would Be Good
     versions:
-      - id: sodagreen-2005-recut-f21
+      - id: sodagreen-2005-rerecorded-f21
         kind: live
         title: That I Would Be Good（Live in Summer）
-        albumId: sodagreen-2005-recut
+        albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
   - id: yu-er-li-bu-kai-shui
     title: 鱼儿离不开水
     versions:
-      - id: xiao-yu-zhou-recut-f13
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f13
+        kind: live
         title: 鱼儿离不开水（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: bi-jing
     title: 毕竟
     versions:
-      - id: xiao-yu-zhou-recut-f14
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f14
+        kind: live
         title: 毕竟（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: rootless-tree
     title: Rootless Tree
     versions:
-      - id: xiao-yu-zhou-recut-f15
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f15
+        kind: live
         title: Rootless Tree（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: cash-machine
     title: Cash Machine
     versions:
-      - id: xiao-yu-zhou-recut-f16
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f16
+        kind: live
         title: Cash Machine（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: xing-fu
     title: 幸福
     versions:
-      - id: xiao-yu-zhou-recut-f17
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f17
+        kind: live
         title: 幸福（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: xiao-tian-shi
     title: 小天使
     versions:
-      - id: xiao-yu-zhou-recut-f18
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f18
+        kind: live
         title: 小天使（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: xin-qing-dian-ti
     title: 心情电梯
     versions:
-      - id: xiao-yu-zhou-recut-f19
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f19
+        kind: live
         title: 心情电梯（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: leave-me-alone
     title: Leave Me Alone
     versions:
-      - id: xiao-yu-zhou-recut-f20
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f20
+        kind: live
         title: Leave Me Alone（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: qi-lai
     title: 起来
     versions:
-      - id: xiao-yu-zhou-recut-f21
-        kind: studio
+      - id: xiao-yu-zhou-rerecorded-f21
+        kind: live
         title: 起来（Live in Summer）
-        albumId: xiao-yu-zhou-recut
+        albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
   - id: wo-shi-yi-ke-qiu-tian-de-shu
     title: 我是一颗秋天的树
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f11
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f11
         kind: live
         title: 我是一颗秋天的树（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: ling-guang
     title: 灵光
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f12
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f12
         kind: live
         title: 灵光（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: ru-guo-ni-leng
     title: 如果你冷
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f13
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f13
         kind: live
         title: 如果你冷（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: wu-zhuang-tai
     title: 无状态
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f14
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f14
         kind: live
         title: 无状态（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: dan-xin
     title: 担心
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f15
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f15
         kind: live
         title: 担心（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: luan-le
     title: 乱了
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f16
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f16
         kind: live
         title: 乱了（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: yang
     title: 痒
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f17
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f17
         kind: live
         title: 痒（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: hei-mao-bai-mao
     title: 黑猫白猫
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f18
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f18
         kind: live
         title: 黑猫白猫（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: leng-jing-qing-shen
     title: 冷井情深
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f19
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f19
         kind: live
         title: 冷井情深（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: wo-hen-chou-dan-shi-wo-hen-wen-rou
     title: 我很丑但是我很温柔
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f20
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f20
         kind: live
         title: 我很丑但是我很温柔（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: zui-hou-yi-ye
     title: 最后一夜
     versions:
-      - id: wu-yu-lun-bi-de-mei-li-recut-f21
+      - id: wu-yu-lun-bi-de-mei-li-rerecorded-f21
         kind: live
         title: 最后一夜（Live in Summer）
-        albumId: wu-yu-lun-bi-de-mei-li-recut
+        albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
   - id: luo-sheng-men
     title: 罗生门
     versions:
-      - id: pei-wo-ge-chang-recut-f11
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f11
+        kind: rerecorded
         title: 罗生门（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: kuai-le-song
     title: 快乐颂
     versions:
-      - id: pei-wo-ge-chang-recut-f12
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f12
+        kind: rerecorded
         title: 快乐颂（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: bei-yu-shang-tou
     title: 被雨伤透
     versions:
-      - id: pei-wo-ge-chang-recut-f13
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f13
+        kind: rerecorded
         title: 被雨伤透（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
     title: 游荡~不能遗忘的全部都在左边
     versions:
-      - id: pei-wo-ge-chang-recut-f14
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f14
+        kind: rerecorded
         title: 游荡~不能遗忘的全部都在左边（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: zai-ni-sheng-ming-zhong-da-yi-ge-cha
     title: 在你生命中打一个岔
     versions:
-      - id: pei-wo-ge-chang-recut-f15
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f15
+        kind: rerecorded
         title: 在你生命中打一个岔（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: you-lun-yu-bing-shan
     title: 邮轮与冰山
     versions:
-      - id: pei-wo-ge-chang-recut-f16
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f16
+        kind: rerecorded
         title: 邮轮与冰山（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: mi-lu
     title: 迷鹿
     versions:
-      - id: pei-wo-ge-chang-recut-f19
-        kind: live
+      - id: pei-wo-ge-chang-rerecorded-f19
+        kind: rerecorded
         title: 迷鹿（苏打绿版）
-        albumId: pei-wo-ge-chang-recut
+        albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
   - id: close-to-you
     title: Close To You
     versions:
-      - id: shi-nian-yi-ke-recut-f5
+      - id: shi-nian-yi-ke-rerecorded-f5
         kind: live
         title: Close To You（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: bei-yi-wang-de-shi-guang
     title: 被遗忘的时光
     versions:
-      - id: shi-nian-yi-ke-recut-f10
+      - id: shi-nian-yi-ke-rerecorded-f10
         kind: live
         title: 被遗忘的时光（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: teardrop
     title: Teardrop
     versions:
-      - id: shi-nian-yi-ke-recut-f11
+      - id: shi-nian-yi-ke-rerecorded-f11
         kind: live
         title: Teardrop（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: xin-suan
     title: 心酸
     versions:
-      - id: shi-nian-yi-ke-recut-f12
+      - id: shi-nian-yi-ke-rerecorded-f12
         kind: live
         title: 心酸（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: dong-jing-can-guan-de-china-girl
     title: 东京餐馆的China Girl
     versions:
-      - id: shi-nian-yi-ke-recut-f13
+      - id: shi-nian-yi-ke-rerecorded-f13
         kind: live
         title: 东京餐馆的China Girl（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: huo-guang
     title: 火光
     versions:
-      - id: shi-nian-yi-ke-recut-f14
+      - id: shi-nian-yi-ke-rerecorded-f14
         kind: live
         title: 火光（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: qing-ren-de-yan-lei
     title: 情人的眼泪
     versions:
-      - id: shi-nian-yi-ke-recut-f15
+      - id: shi-nian-yi-ke-rerecorded-f15
         kind: live
         title: 情人的眼泪（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: yi-xiang-dao-ni-ya
     title: 一想到你呀
     versions:
-      - id: shi-nian-yi-ke-recut-f16
+      - id: shi-nian-yi-ke-rerecorded-f16
         kind: live
         title: 一想到你呀（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: wo-yuan-yi-cheng-li-de-yue-guang-zhi-shao-hai-you-ni
     title: 我愿意 + 城里的月光 + 至少还有你
     versions:
-      - id: shi-nian-yi-ke-recut-f17
+      - id: shi-nian-yi-ke-rerecorded-f17
         kind: live
         title: 我愿意 + 城里的月光 + 至少还有你（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: xi-huan-ni-xian-zai-de-yang-zi
     title: 喜欢你现在的样子
     versions:
-      - id: shi-nian-yi-ke-recut-f18
+      - id: shi-nian-yi-ke-rerecorded-f18
         kind: live
         title: 喜欢你现在的样子（Live in Summer）
-        albumId: shi-nian-yi-ke-recut
+        albumId: shi-nian-yi-ke-rerecorded
         releasedAt: 2024-01-26
   - id: huang-hun-de-gu-xiang
     title: 黄昏的故乡
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-f14
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f14
         kind: live
         title: 黄昏的故乡（Live in Summer）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
   - id: han-a-mo
     title: 憨阿嬷
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-f15
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f15
         kind: live
         title: 憨阿嬷（Live in Summer）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
   - id: yellow-wo-zui-qin-ai-de
     title: Yellow + 我最亲爱的
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-f17
-        kind: studio
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f17
+        kind: rerecorded
         title: Yellow + 我最亲爱的（苏打绿版）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
   - id: mei-you-yan-chou-de-ri-zi
     title: 没有烟抽的日子
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-f18
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f18
         kind: live
         title: 没有烟抽的日子（Live in Summer）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
   - id: dao-bai
     title: 岛呗
     versions:
-      - id: ni-zai-fan-nao-shen-me-recut-f19
+      - id: ni-zai-fan-nao-shen-me-rerecorded-f19
         kind: live
         title: 岛呗（Live in Summer）
-        albumId: ni-zai-fan-nao-shen-me-recut
+        albumId: ni-zai-fan-nao-shen-me-rerecorded
         releasedAt: 2024-01-26
   - id: hai-yang
     title: 海洋
     versions:
-      - id: chun-ri-guang-recut-f13
+      - id: chun-ri-guang-rerecorded-f13
         kind: live
         title: 海洋（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: yue-liang-shi-zhe
     title: 月亮使者
     versions:
-      - id: chun-ri-guang-recut-f14
+      - id: chun-ri-guang-rerecorded-f14
         kind: live
         title: 月亮使者（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: yuan-liang
     title: 原谅
     versions:
-      - id: chun-ri-guang-recut-f15
+      - id: chun-ri-guang-rerecorded-f15
         kind: live
         title: 原谅（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: track-78
     title: わすれない
     versions:
-      - id: chun-ri-guang-recut-f16
+      - id: chun-ri-guang-rerecorded-f16
         kind: live
         title: わすれない（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: jiu-yue
     title: 九月
     versions:
-      - id: chun-ri-guang-recut-f17
+      - id: chun-ri-guang-rerecorded-f17
         kind: live
         title: 九月（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: mei-cuo
     title: 美错
     versions:
-      - id: chun-ri-guang-recut-f18
+      - id: chun-ri-guang-rerecorded-f18
         kind: live
         title: 美错（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: tian-di-ji
     title: 天地记
     versions:
-      - id: chun-ri-guang-recut-f19
+      - id: chun-ri-guang-rerecorded-f19
         kind: live
         title: 天地记（Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: the-rose
     title: The Rose
     versions:
-      - id: chun-ri-guang-recut-f20
+      - id: chun-ri-guang-rerecorded-f20
         kind: live
         title: The Rose （Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: love-is-everything
     title: Love Is Everything
     versions:
-      - id: chun-ri-guang-recut-f21
+      - id: chun-ri-guang-rerecorded-f21
         kind: live
         title: Love Is Everything （Live in Summer）
-        albumId: chun-ri-guang-recut
+        albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-30
   - id: kai-dao-tu-mi
     title: 开到荼蘼
     versions:
-      - id: xia-kuang-re-recut-f15
+      - id: xia-kuang-re-rerecorded-f15
         kind: live
         title: 开到荼蘼（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: zhan
     title: 战
     versions:
-      - id: xia-kuang-re-recut-f16
+      - id: xia-kuang-re-rerecorded-f16
         kind: live
         title: 战（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: wo-zai-ou-zhou-da-dian-hua-gei-ni
     title: 我在欧洲打电话给你
     versions:
-      - id: xia-kuang-re-recut-f17
+      - id: xia-kuang-re-rerecorded-f17
         kind: live
         title: 我在欧洲打电话给你（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: the-blower-s-daughter
     title: The Blower's Daughter
     versions:
-      - id: xia-kuang-re-recut-f18
+      - id: xia-kuang-re-rerecorded-f18
         kind: live
         title: The Blower's Daughter（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: you-oughta-know
     title: You Oughta Know
     versions:
-      - id: xia-kuang-re-recut-f19
+      - id: xia-kuang-re-rerecorded-f19
         kind: live
         title: You Oughta Know（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: smells-like-teen-spirit
     title: Smells Like Teen Spirit
     versions:
-      - id: xia-kuang-re-recut-f20
+      - id: xia-kuang-re-rerecorded-f20
         kind: live
         title: Smells Like Teen Spirit（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: don-t-break-my-heart
     title: Don't Break My Heart
     versions:
-      - id: xia-kuang-re-recut-f21
+      - id: xia-kuang-re-rerecorded-f21
         kind: live
         title: Don't Break My Heart（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: hua-fang-gu-niang
     title: 花房姑娘
     versions:
-      - id: xia-kuang-re-recut-f22
+      - id: xia-kuang-re-rerecorded-f22
         kind: live
         title: 花房姑娘（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: big-dream
     title: Big Dream
     versions:
-      - id: xia-kuang-re-recut-f23
+      - id: xia-kuang-re-rerecorded-f23
         kind: live
         title: Big Dream（Live in Summer）
-        albumId: xia-kuang-re-recut
+        albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
   - id: where-have-all-the-cowboys-gone
     title: Where Have All The Cowboys Gone?
     versions:
-      - id: qiu-gu-shu-recut-f18
+      - id: qiu-gu-shu-rerecorded-f18
         kind: live
         title: Where Have All The Cowboys Gone?（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: be-be-your-love
     title: Be Be Your Love
     versions:
-      - id: qiu-gu-shu-recut-f19
+      - id: qiu-gu-shu-rerecorded-f19
         kind: live
         title: Be Be Your Love（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: xue-hua
     title: 雪の华
     versions:
-      - id: qiu-gu-shu-recut-f20
+      - id: qiu-gu-shu-rerecorded-f20
         kind: live
         title: 雪の华（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: bai-nian-gu-ji
     title: 百年孤寂
     versions:
-      - id: qiu-gu-shu-recut-f21
+      - id: qiu-gu-shu-rerecorded-f21
         kind: live
         title: 百年孤寂（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: ying-zi
     title: 影子
     versions:
-      - id: qiu-gu-shu-recut-f22
+      - id: qiu-gu-shu-rerecorded-f22
         kind: live
         title: 影子（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: ye-tai-hei
     title: 夜太黑
     versions:
-      - id: qiu-gu-shu-recut-f23
+      - id: qiu-gu-shu-rerecorded-f23
         kind: live
         title: 夜太黑（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: lian-qu-1990
     title: 恋曲1990
     versions:
-      - id: qiu-gu-shu-recut-f24
+      - id: qiu-gu-shu-rerecorded-f24
         kind: live
         title: 恋曲1990（Live in Summer）
-        albumId: qiu-gu-shu-recut
+        albumId: qiu-gu-shu-rerecorded
         releasedAt: 2024-11-08
   - id: dong-zhi-song-di-yi-yue-zhang-shi-du-de-kuai-ban
     title: 冬之颂：第一乐章 适度的快板
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f16
+      - id: dong-wei-liao-rerecorded-f16
         kind: studio
         title: 冬之颂：第一乐章 适度的快板
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: dong-wei-liao-cd2-1
-        kind: instrumental
+        kind: studio
         title: 第一乐章 适度的快板
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: dong-zhi-song-di-er-yue-zhang-man-ban
     title: 冬之颂：第二乐章 慢板
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f17
+      - id: dong-wei-liao-rerecorded-f17
         kind: studio
         title: 冬之颂：第二乐章 慢板
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: dong-wei-liao-cd2-2
-        kind: instrumental
+        kind: studio
         title: 第二乐章 慢板
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: dong-zhi-song-di-san-yue-zhang-huo-po-de-kuai-ban
     title: 冬之颂：第三乐章 活泼的快板
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f18
+      - id: dong-wei-liao-rerecorded-f18
         kind: studio
         title: 冬之颂：第三乐章 活泼的快板
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: dong-wei-liao-cd2-3
-        kind: instrumental
+        kind: studio
         title: 第三乐章 活泼的快板
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: dong-zhi-song-di-si-yue-zhang-you-jing-shen-de-kuai-ban-zhuang-yan-de-kuai-ban
     title: 冬之颂：第四乐章 有精神的快板—庄严的快板
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f19
+      - id: dong-wei-liao-rerecorded-f19
         kind: studio
         title: 冬之颂：第四乐章 有精神的快板—庄严的快板
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
       - id: dong-wei-liao-cd2-4
-        kind: instrumental
+        kind: studio
         title: 第四乐章 有精神的快板 - 庄严的快板
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: heng-chang-guang-nian-di-yi-yue-zhang-chuan-suo
     title: 哼唱光年：第一乐章 穿梭
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f20
+      - id: dong-wei-liao-rerecorded-f20
         kind: studio
         title: 哼唱光年：第一乐章 穿梭
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: heng-chang-guang-nian-di-er-yue-zhang-guang-nian
     title: 哼唱光年：第二乐章 光年
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f21
+      - id: dong-wei-liao-rerecorded-f21
         kind: studio
         title: 哼唱光年：第二乐章 光年
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: heng-chang-guang-nian-di-san-yue-zhang-meng-jing
     title: 哼唱光年：第三乐章 梦境
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f22
+      - id: dong-wei-liao-rerecorded-f22
         kind: studio
         title: 哼唱光年：第三乐章 梦境
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: heng-chang-guang-nian-di-si-yue-zhang-zai-wo-men-zhi-jian
     title: 哼唱光年：第四乐章 在我们之间
+    kind: instrumental
     versions:
-      - id: dong-wei-liao-recut-f23
+      - id: dong-wei-liao-rerecorded-f23
         kind: studio
         title: 哼唱光年：第四乐章 在我们之间
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: xiao-xing-qun
     title: 小星群
     versions:
-      - id: dong-wei-liao-recut-f31
+      - id: dong-wei-liao-rerecorded-f31
         kind: studio
         title: 小星群（故事未了版）
-        albumId: dong-wei-liao-recut
+        albumId: dong-wei-liao-rerecorded
         releasedAt: 2025-02-18
   - id: cold-star
     title: Cold Star
+    kind: instrumental
     versions:
       - id: dong-wei-liao-cd2-coldstar
-        kind: instrumental
+        kind: studio
         title: Cold Star
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: weird-cat
     title: Weird Cat
+    kind: instrumental
     versions:
       - id: dong-wei-liao-cd2-weirdcat
-        kind: instrumental
+        kind: studio
         title: Weird Cat
         albumId: dong-wei-liao
         releasedAt: 2015-11-04
   - id: four-seasons
     title: Four Seasons
+    kind: instrumental
     versions:
       - id: dong-wei-liao-cd2-fourseasons
-        kind: instrumental
+        kind: studio
         title: Four Seasons
         albumId: dong-wei-liao
         releasedAt: 2015-11-04

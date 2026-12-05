@@ -48,11 +48,11 @@ export type Credits = z.infer<typeof creditsSchema>;
 /* — 录音版本 — */
 export const VERSION_KINDS = [
   'studio',
+  'rerecorded',
   'live',
   'demo',
   'remix',
   'cover',
-  'instrumental',
 ] as const;
 
 export const versionSchema = z.object({
@@ -75,13 +75,13 @@ export const versionSchema = z.object({
 export type Version = z.infer<typeof versionSchema>;
 
 /* — 作品 — */
-export const SONG_KINDS = ['song', 'interlude', 'narration', 'silence'] as const;
+export const SONG_KINDS = ['song', 'interlude', 'instrumental', 'narration', 'silence'] as const;
 export type SongKind = (typeof SONG_KINDS)[number];
 
 export const songSchema = z.object({
   id: nonEmpty.regex(SLUG, 'id 只能用小写字母、数字和连字符'),
   title: nonEmpty,
-  /** 作品类别：歌曲 / 间奏 / 口白 / 静音（后三种也编号，但不是歌词正文） */
+  /** 作品类别：歌曲 / 间奏 / 器乐 / 口白 / 静音（后四种也编号，但不是歌词正文） */
   kind: z.enum(SONG_KINDS).default('song'),
   /** 演唱者；本站以苏打绿为主，之后可区分其他演唱者 */
   artist: z.string().default('苏打绿'),
@@ -108,10 +108,10 @@ export const albumSchema = z.object({
   titleEn: z.string().optional(),
   kind: z.enum(ALBUM_KINDS),
   /** 复刻：可与 studio / live 叠加，界面上是 [ALBUM|LIVE] + [复刻] 两个标签 */
-  recut: z.boolean().default(false),
+  rerecorded: z.boolean().default(false),
   /** 手动指定类型标签（如迷你实况同时挂 LIVE + EP）；不写则按 kind 推导 */
   tags: z.array(z.string()).optional(),
-  /** 分碟名称，索引 0 对应 CD1 */
+  /** 分碟名称，索引 0 对应 Disc 1 */
   discTitles: z.array(z.string()).optional(),
   releasedAt: nonEmpty.regex(DATE, '日期格式 YYYY / YYYY-MM / YYYY-MM-DD'),
   /** 流媒体上线日；与实体发行日不同时用 */

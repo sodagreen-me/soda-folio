@@ -50,7 +50,7 @@ design/              风格样张（纯静态，不参与构建，可删除）
 | `/lyrics/[slug]` | 作品页（默认显示最早的录音版本） |
 | `/lyrics/[slug]/[version]` | 该作品的其它录音版本 |
 | `/albums` | 发行物索引（按艺人分组、发行时间倒序） |
-| `/albums/[slug]` | 发行物详情（多碟分 CD 展示） |
+| `/albums/[slug]` | 发行物详情（多碟分 Disc 展示） |
 | `/setlists`、`/setlists/[slug]` | 演出歌单 |
 | `/spectrum` | 创作光谱 |
 | `/stats` | 统计 |
@@ -64,7 +64,7 @@ design/              风格样张（纯静态，不参与构建，可删除）
 ```yaml
 - id: xiao-yu-zhou            # 小写字母/数字/连字符，即 URL
   title: 小宇宙
-  kind: song                  # song | interlude | narration | silence
+  kind: song                  # song | interlude | instrumental | narration | silence
   artist: 苏打绿               # 缺省值；合作可写「苏打绿/张韶涵」
   aliases: [小宇宙]            # 可选，别名/繁体原名，进搜索
   versions: [...]
@@ -74,7 +74,7 @@ design/              风格样张（纯静态，不参与构建，可删除）
 
 ```yaml
 - id: "2006"                  # 只需在作品内唯一
-  kind: studio                # studio | live | demo | remix | cover | instrumental
+  kind: studio                # studio | rerecorded | live | demo | remix | cover
   title: 小宇宙（苏打绿版）      # 可选，缺省用作品名；复刻/现场差异写这里
   artist: 苏打绿/张韶涵          # 可选，覆盖作品级艺人（仅这一版是合唱时用）
   albumId: xiao-yu-zhou       # 所属发行物
@@ -107,7 +107,7 @@ lyrics:
 - id: xiao-yu-zhou
   title: 小宇宙
   kind: studio                # studio | live | single | ep | compilation
-  recut: false                # true = 复刻，标签叠加（[ALBUM][复刻] / [LIVE][复刻]）
+  rerecorded: false           # true = 复刻，标签叠加（[ALBUM][复刻] / [LIVE][复刻]）
   artist: 苏打绿               # 分组用
   credit: 苏打绿/张韶涵          # 可选，发行者署名（显示成标签）
   tags: [live, ep]            # 可选，手动指定标签（如迷你实况）
