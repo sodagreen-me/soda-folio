@@ -256,6 +256,14 @@ export function folioLabel(song: Pick<SongView, 'folio' | 'soloFolio'>): string 
   return song.soloFolio ? `${song.folio} / ${song.soloFolio}` : song.folio;
 }
 
+/** 作品级艺人标签：双编号作品同时带苏打绿与吴青峰两个标签 */
+export function artistLabels(song: Pick<SongView, 'artist' | 'soloFolio'>): string[] {
+  if (song.soloFolio && !song.artist.includes('吴青峰')) {
+    return [song.artist, '吴青峰'];
+  }
+  return [song.artist];
+}
+
 /** 专辑按发行时间倒序（精确到日） */
 export const albums: Album[] = [...albumsData.albums].sort((a, b) =>
   b.releasedAt.localeCompare(a.releasedAt),

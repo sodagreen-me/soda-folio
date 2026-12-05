@@ -2,7 +2,7 @@
 import Tag from './Tag.astro';
 import Title from './Title.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import { folioLabel, type SongView } from '../lib/data';
+import { artistLabels, folioLabel, type SongView } from '../lib/data';
 
 interface Props {
   song: SongView;
@@ -26,7 +26,11 @@ const year = song.primary.releasedAt?.slice(0, 4) ?? '';
           {t(lang, `track.${song.kind}`)}
         </span>
       )}
-      <span class="ml-2 inline-block align-[0.15em]"><Tag id="artist" label={song.artist} /></span>
+      <span class="ml-2 inline-flex flex-wrap items-baseline gap-x-1 gap-y-1 align-[0.15em]">
+        {artistLabels(song).map((label) => (
+          <Tag id="artist" label={label} />
+        ))}
+      </span>
     </span>
     <span class="shrink-0 text-[11.5px] tabular-nums text-muted">{year}</span>
   </a>
