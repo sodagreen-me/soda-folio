@@ -13,6 +13,7 @@ import {
   songHref,
   lyricSheet,
   lyricSources,
+  folioLabel,
   type Script,
   type SongView,
   type VersionView,
@@ -89,7 +90,7 @@ const hasChoice = panels.length > 1;
 </h1>
 
 <div class="mt-2 flex flex-wrap items-center gap-x-3.5 gap-y-1 text-[12.5px] text-muted">
-  <span class="tracking-[0.06em] tabular-nums">{song.folio}</span>
+  <span class="tracking-[0.06em] tabular-nums">{folioLabel(song)}</span>
   {version.releasedAt && <span>{version.releasedAt}</span>}
   {version.kind !== 'studio' && (
     <span class="text-[10.5px] uppercase tracking-[0.14em] text-muted/70">{version.kind}</span>
@@ -110,7 +111,7 @@ const hasChoice = panels.length > 1;
   data-lyrics-section
   data-lyrics-size="m"
   data-title={song.title}
-  data-folio={song.folio}
+  data-folio={folioLabel(song)}
   aria-label={t(lang, 'lyrics.source.label')}
 >
   {

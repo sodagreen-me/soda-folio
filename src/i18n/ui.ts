@@ -52,6 +52,7 @@ const messages = {
 
     'albums.title': '专辑',
     'albums.intro': '录音室专辑、现场与复刻。',
+    'albums.artists': '演唱者',
     'albums.count': '共 {n} 张',
     'albums.tracks': '曲目',
     'album.kind': '类型',
@@ -178,6 +179,7 @@ const messages = {
 
     'albums.title': '專輯',
     'albums.intro': '錄音室專輯、現場與復刻。',
+    'albums.artists': '演唱者',
     'albums.count': '共 {n} 張',
     'albums.tracks': '曲目',
     'album.kind': '類型',

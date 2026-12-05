@@ -5,7 +5,7 @@ import Meta from '../../components/Meta.astro';
 import { DEFAULT_LANG, t } from '../../i18n/ui';
 import Tag from '../../components/Tag.astro';
 import Title from '../../components/Title.astro';
-import { albumTags, albumTracks, albums, displayTitle, songHref, type Album } from '../../lib/data';
+import { albumTags, albumTracks, albums, displayTitle, folioLabel, songHref, type Album } from '../../lib/data';
 
 export function getStaticPaths() {
   return albums.map((album) => ({
@@ -28,13 +28,22 @@ const discs = [...new Set(tracks.map((track) => track.disc))]
   .sort((a, b) => a - b)
   .map((disc) => ({ disc, items: tracks.filter((track) => track.disc === disc) }));
 
-// 演唱者标签：专辑发行方只挂苏打绿时，只标演唱者不同的曲目；
-// 发行方本身不止苏打绿时，整张都标
-const albumSingers = album.credit ?? album.artist;
-const tagEveryTrack = albumSingers !== '苏打绿';
+// 演唱者标签规则：
+// 1. 专辑发行与演唱者都只挂「苏打绿 / 鱼丁糸 / 吴青峰」时，不标；
+// 2. 专辑发行只挂这三个、演唱者含其他人时，标该曲；
+// 3. 专辑发行本身含其他人时，整张都标。
+const CORE_ARTISTS = new Set(['苏打绿', '鱼丁糸', '吴青峰']);
+const isCoreCredit = (credit: string) =>
+  credit
+    .split('/')
+    .map((name) => name.trim())
+    .every((name) => CORE_ARTISTS.has(name));
+
+const albumIssuer = album.credit ?? album.artist;
+const tagEveryTrack = !isCoreCredit(albumIssuer);
 const singerOf = (song: { artist: string }, version: { artist?: string }) => version.artist ?? song.artist;
 const showArtistTag = (song: { artist: string }, version: { artist?: string }) =>
-  tagEveryTrack || singerOf(song, version) !== '苏打绿';
+  tagEveryTrack || !isCoreCredit(singerOf(song, version));
 
 const rows = [
   { labelKey: 'album.date' as const, value: album.releasedAt },
@@ -117,8 +126,8 @@ const rows = [
                         )}
                       </span>
                       <span class="shrink-0 text-[11.5px] tabular-nums text-muted">
-                        {track.song.folio}
-                        {track.song.versions.length > 1 && (
+                        {folioLabel(track.song)}
+                        {track.song.versions.length > 1 && !track.song.soloFolio && (
                           <span class="opacity-70">{track.version.letter}</span>
                         )}
                       </span>

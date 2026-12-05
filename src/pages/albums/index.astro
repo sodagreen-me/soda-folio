@@ -34,14 +34,46 @@ const lang = DEFAULT_LANG;
     {t(lang, 'albums.intro')}
   </p>
 
-  <section class="mt-8">
-    {
-      albums.length === 0 ? (
+  {
+    albums.length === 0 ? (
+      <div class="mt-8">
         <EmptyState />
-      ) : (
-        artists.map((artist, artistIndex) => (
-          <section class:list={[artistIndex > 0 && 'mt-9']}>
-            <h2 class="mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">{artist}</h2>
+      </div>
+    ) : (
+      <>
+        <nav
+          class="mt-6 flex flex-wrap gap-x-6 gap-y-1"
+          role="tablist"
+          aria-label={t(lang, 'albums.artists')}
+        >
+          {artists.map((artist, index) => (
+            <button
+              type="button"
+              role="tab"
+              id={`album-tab-${index}`}
+              aria-controls={`album-panel-${index}`}
+              aria-selected={index === 0 ? 'true' : 'false'}
+              tabindex={index === 0 ? 0 : -1}
+              data-artist-tab={artist}
+              class="flex cursor-pointer items-baseline gap-1.5 border-b-2 border-transparent bg-transparent px-0.5 pt-1 pb-2 text-[13px] text-muted transition-colors hover:text-brand aria-selected:border-brand aria-selected:text-ink"
+            >
+              <Title text={artist} />
+              <span class="text-[11px] tabular-nums text-muted">{groups.get(artist)?.length ?? 0}</span>
+            </button>
+          ))}
+        </nav>
+
+        {artists.map((artist, index) => (
+          <section
+            id={`album-panel-${index}`}
+            role="tabpanel"
+            aria-labelledby={`album-tab-${index}`}
+            data-artist-panel={artist}
+            class="mt-4"
+          >
+            <h2 class="album-artist-heading mb-1 text-[12px] font-semibold tracking-[0.18em] text-muted">
+              {artist}
+            </h2>
             <ul class="m-0 list-none border-t border-line p-0">
               {(groups.get(artist) ?? []).map((album) => (
                 <li class="border-b border-line">
@@ -66,8 +98,66 @@ const lang = DEFAULT_LANG;
               ))}
             </ul>
           </section>
-        ))
-      )
-    }
-  </section>
+        ))}
+      </>
+    )
+  }
+
+  <script is:inline>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[data-artist-tab]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('[data-artist-panel]'));
+      if (tabs.length === 0 || panels.length === 0) return;
+
+      function activate(name, push) {
+        var matched = false;
+        tabs.forEach(function (tab) {
+          var on = tab.dataset.artistTab === name;
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.tabIndex = on ? 0 : -1;
+          if (on) matched = true;
+        });
+        panels.forEach(function (panel) {
+          if (panel.dataset.artistPanel === name) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        });
+        if (!matched) return false;
+        if (push && name) history.replaceState(null, '', '#' + encodeURIComponent(name));
+        return true;
+      }
+
+      var fromHash = '';
+      try {
+        fromHash = decodeURIComponent((location.hash || '').replace(/^#/, ''));
+      } catch (error) {
+        fromHash = '';
+      }
+      if (!activate(fromHash, false)) {
+        activate(tabs[0].dataset.artistTab, false);
+      }
+
+      // tab 已经指明了艺人，去掉每组上方重复的标题；无 JS 时标题仍可作为分组说明
+      Array.prototype.forEach.call(document.querySelectorAll('.album-artist-heading'), function (node) {
+        node.remove();
+      });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activate(tab.dataset.artistTab, true);
+        });
+        tab.addEventListener('keydown', function (event) {
+          var index = tabs.indexOf(tab);
+          var next = null;
+          if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+          else if (event.key === 'ArrowLeft') next = tabs[(index - 1 + tabs.length) % tabs.length];
+          else if (event.key === 'Home') next = tabs[0];
+          else if (event.key === 'End') next = tabs[tabs.length - 1];
+          if (!next) return;
+          event.preventDefault();
+          activate(next.dataset.artistTab, true);
+          next.focus();
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

@@ -20,6 +20,7 @@ const hrefFor = (id: string) =>
       <li class="list-none">
         <a
           href={hrefFor(version.id)}
+          data-version-link
           class:list={[
             'inline-flex items-baseline gap-[7px] rounded-md border px-2.5 py-[3px] whitespace-nowrap hover:no-underline',
             version.id === currentId
@@ -35,3 +36,25 @@ const hrefFor = (id: string) =>
     ))
   }
 </ul>
+
+<script>
+  // 版本切换替换当前历史记录：返回时回到进入作品页之前的页面，而不是逐个版本后退
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const link = target.closest<HTMLAnchorElement>('a[data-version-link]');
+    if (!link) return;
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+    event.preventDefault();
+    window.location.replace(link.href);
+  });
+</script>

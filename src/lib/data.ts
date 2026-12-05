@@ -66,10 +66,11 @@ function readFile<T>(name: string, schema: ZodType<T>): T {
 
 const LETTERS = 'abcdefghijklmnopqrstuvwxyz';
 
-/** 编号前缀：按演唱者分组编号，S = 苏打绿，Y = 鱼丁糸 */
+/** 编号前缀：按演唱者分组编号，S = 苏打绿，Y = 鱼丁糸，W = 吴青峰 */
 const FOLIO_PREFIXES = [
   { artist: '苏打绿', prefix: 'S' },
   { artist: '鱼丁糸', prefix: 'Y' },
+  { artist: '吴青峰', prefix: 'W' },
 ] as const;
 
 /** 合作署名（如 Pada/苏打绿）按其中包含的发行主体归组 */
@@ -91,6 +92,8 @@ export type VersionView = Version & {
 export type SongView = Omit<Song, 'versions'> & {
   number: number;
   folio: string;
+  /** 跨体系作品（《窥》《是我的海》）同时拥有的 W 编号 */
+  soloFolio?: string;
   versions: VersionView[];
   primary: VersionView;
 };
@@ -175,7 +178,31 @@ const orderedSongs = songsData.songs
       firstSeen(a.song).localeCompare(firstSeen(b.song)) || a.index - b.index,
   );
 
-// 编号在各自演唱者内计数：苏打绿 S.001…、鱼丁糸 Y.001…
+// 作品进入吴青峰 W 编号的日期：吴青峰作品看首次发行；标 solo 的跨体系作品看吴青峰版本的首次发行
+const soloDate = (song: Song): string | undefined => {
+  if (song.artist.includes('吴青峰')) return firstSeen(song);
+  if (!song.solo) return undefined;
+  const dates = song.versions
+    .filter((version) => (version.artist ?? '').includes('吴青峰'))
+    .map((version) => version.releasedAt)
+    .filter((date): date is string => Boolean(date))
+    .sort();
+  return dates[0];
+};
+
+const soloSongs = songsData.songs
+  .map((song, index) => ({ song, index, date: soloDate(song) }))
+  .filter((entry): entry is { song: Song; index: number; date: string } =>
+    Boolean(entry.date),
+  )
+  .sort((a, b) => a.date.localeCompare(b.date) || a.index - b.index);
+
+// W 编号：吴青峰作品 + 标 solo 的跨体系作品（《窥》《是我的海》）
+const soloFolios = new Map(
+  soloSongs.map(({ song }, index) => [song.id, folioOf('W', index)]),
+);
+
+// S / Y 编号在各自演唱者内计数：苏打绿 S.001…、鱼丁糸 Y.001…
 const folioCounters = new Map<string, number>();
 
 export const songs: SongView[] = orderedSongs.map(({ song }) => {
@@ -185,9 +212,25 @@ export const songs: SongView[] = orderedSongs.map(({ song }) => {
       `[data] 作品 ${song.id} 的演唱者「${song.artist}」还没有编号前缀，请在 data.ts 的 FOLIO_PREFIXES 里补上`,
     );
   }
-  const count = folioCounters.get(prefix) ?? 0;
-  folioCounters.set(prefix, count + 1);
-  const folio = folioOf(prefix, count);
+
+  let folio: string;
+  let number: number;
+  if (prefix === 'W') {
+    const solo = soloFolios.get(song.id);
+    if (!solo) throw new Error(`[data] 作品 ${song.id} 缺少 W 编号`);
+    folio = solo;
+    number = Number(solo.slice(2));
+  } else {
+    const count = folioCounters.get(prefix) ?? 0;
+    folioCounters.set(prefix, count + 1);
+    folio = folioOf(prefix, count);
+    number = count + 1;
+  }
+
+  const soloFolio = prefix !== 'W' && song.solo ? soloFolios.get(song.id) : undefined;
+  if (song.solo && !soloFolio && prefix !== 'W') {
+    throw new Error(`[data] 作品 ${song.id} 标了 solo，但没有吴青峰版本，无法计算 W 编号`);
+  }
 
   // 版本按发行时间排序（早的在前），版本字母 a/b/c 随之分配
   const ordered = [...song.versions].sort((a, b) => {
@@ -205,8 +248,13 @@ export const songs: SongView[] = orderedSongs.map(({ song }) => {
   }));
   const primary = versions[0];
   if (!primary) throw new Error(`[data] 作品 ${song.id} 至少需要一个版本`);
-  return { ...song, number: count + 1, folio, versions, primary };
+  return { ...song, number, folio, soloFolio, versions, primary };
 });
+
+/** 列表与页面上的编号：跨体系作品同时显示 S 与 W（如 S.012 / W.063） */
+export function folioLabel(song: Pick<SongView, 'folio' | 'soloFolio'>): string {
+  return song.soloFolio ? `${song.folio} / ${song.soloFolio}` : song.folio;
+}
 
 /** 专辑按发行时间倒序（精确到日） */
 export const albums: Album[] = [...albumsData.albums].sort((a, b) =>

@@ -2,7 +2,7 @@
 import Tag from './Tag.astro';
 import Title from './Title.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import type { SongView } from '../lib/data';
+import { folioLabel, type SongView } from '../lib/data';
 
 interface Props {
   song: SongView;
@@ -18,7 +18,7 @@ const year = song.primary.releasedAt?.slice(0, 4) ?? '';
     href={`/lyrics/${song.id}`}
     class="flex items-baseline gap-3.5 px-1 py-3 text-ink hover:text-brand hover:no-underline"
   >
-    <span class="w-12 shrink-0 text-xs tabular-nums text-muted">{song.folio}</span>
+    <span class="w-20 shrink-0 text-xs tabular-nums text-muted">{folioLabel(song)}</span>
     <span class="min-w-0 flex-1">
       <Title text={song.title} />
       {song.kind !== 'song' && (

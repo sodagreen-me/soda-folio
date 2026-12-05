@@ -1560,3 +1560,633 @@ albums:
         versionId: "2021"
       - songId: zhong-dian-qi-dian
         versionId: "2021"
+  - id: everybody-woohoo-single
+    title: Everybody Woohoo
+    artist: 吴青峰
+    credit: 吴青峰/9m88
+    kind: single
+    releasedAt: 2018-05-24
+    note: 首支个人单曲，feat. 9m88
+    tracks:
+      - songId: everybody-woohoo
+        versionId: everybody-woohoo-single-1
+  - id: everybody-woohoo-ep
+    title: Everybody Woohoo
+    artist: 吴青峰
+    kind: ep
+    releasedAt: 2018-06-19
+    note: 收录 4 个版本；实体为 10 吋黑胶精装限量版
+    tracks:
+      - songId: everybody-woohoo
+        versionId: everybody-woohoo-ep-1
+      - songId: everybody-woohoo
+        versionId: everybody-woohoo-ep-2
+      - songId: everybody-woohoo
+        versionId: everybody-woohoo-ep-3
+      - songId: everybody-woohoo
+        versionId: everybody-woohoo-ep-4
+  - id: chuang-single
+    title: 窗
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2018-06-19
+    note: 电视剧《扶摇》片尾曲、人物主题曲
+    tracks:
+      - songId: chuang
+        versionId: chuang-single-1
+  - id: kong-wu-single
+    title: 空舞
+    artist: 吴青峰
+    credit: 陈粒/吴青峰
+    kind: single
+    releasedAt: 2018-07-23
+    note: 与陈粒合唱；收录于陈粒《玩》
+    tracks:
+      - songId: kong-wu
+        versionId: kong-wu-single-1
+  - id: qing-ting-single
+    title: 请听
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2018-08-03
+    note: 2018 台中世界花卉博览会主题曲
+    tracks:
+      - songId: qing-ting
+        versionId: qing-ting-single-1
+  - id: bao-bei-er-single
+    title: 宝贝儿
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2018-10-11
+    note: 电影《宝贝儿》同名主题曲
+    tracks:
+      - songId: bao-bei-er
+        versionId: bao-bei-er-single-1
+  - id: qi-feng-le-single
+    title: 起风了
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-01-11
+    note: 电视剧《加油，你是最棒的》主题曲；翻唱自高桥优
+    tracks:
+      - songId: qi-feng-le
+        versionId: qi-feng-le-single-1
+  - id: feng-niao-single
+    title: 蜂鸟
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-02-27
+    note: 电视剧《我在北京等你》主题曲
+    tracks:
+      - songId: feng-niao
+        versionId: feng-niao-single-1
+  - id: ge-song-zhe-single
+    title: 歌颂者
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-04-13
+    tracks:
+      - songId: ge-song-zhe
+        versionId: ge-song-zhe-single-1
+  - id: zuo-wei-guai-wu-single
+    title: 作为怪物
+    artist: 吴青峰
+    credit: 李宇春/吴青峰
+    kind: single
+    releasedAt: 2019-05-20
+    tracks:
+      - songId: zuo-wei-guai-wu
+        versionId: zuo-wei-guai-wu-single-1
+  - id: ba-bie-ta-qing-dian-single
+    title: 巴别塔庆典
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-07-05
+    note: 《太空人》先行单曲
+    tracks:
+      - songId: ba-bie-ta-qing-dian
+        versionId: ba-bie-ta-qing-dian-single-1
+  - id: tai-kong-single
+    title: 太空
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-08-06
+    note: 《太空人》先行单曲
+    tracks:
+      - songId: tai-kong
+        versionId: tai-kong-single-1
+  - id: tai-kong-ren-single
+    title: 太空人
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-08-30
+    note: 《太空人》先行单曲
+    tracks:
+      - songId: tai-kong-ren
+        versionId: tai-kong-ren-single-1
+  - id: tai-kong-ren
+    title: 太空人
+    artist: 吴青峰
+    kind: studio
+    releasedAt: 2019-09-06
+    note: 吴青峰首张个人录音室专辑
+    tracks:
+      - songId: yi-meng-ji
+        versionId: "2019"
+      - songId: hui-yin-shou-ji-yuan
+        versionId: "2019"
+      - songId: ba-bie-ta-qing-dian
+        versionId: "2019"
+      - songId: tai-kong-ren
+        versionId: "2019"
+      - songId: shang-feng
+        versionId: "2019"
+      - songId: shi-yi-zhen
+        versionId: "2019"
+      - songId: tai-kong
+        versionId: "2019"
+      - songId: shui-xian-hua-zhi-si
+        versionId: "2019"
+      - songId: nan-hai-zhuang-zhou
+        versionId: "2019"
+      - songId: tai-kong-chuan
+        versionId: "2019"
+      - songId: xian-de-ji-yi
+        versionId: "2019"
+      - songId: outsider
+        versionId: "2019"
+  - id: xian-de-ji-yi-single
+    title: 线的记忆
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-10-17
+    note: 《太空人》第 11 首，专辑发行后单独上线
+    tracks:
+      - songId: xian-de-ji-yi
+        versionId: xian-de-ji-yi-single-1
+  - id: wo-zai-yuan-di-deng-ni-single
+    title: 我在原地等你
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2019-11-06
+    note: 电影《我在原地等你》同名主题曲
+    tracks:
+      - songId: wo-zai-yuan-di-deng-ni
+        versionId: wo-zai-yuan-di-deng-ni-single-1
+  - id: kui-ji-mo-de-shi-hou
+    title: 窥／寂寞的时候
+    artist: 吴青峰
+    kind: ep
+    releasedAt: 2019-12-06
+    note: 复刻日盘 8cm 单曲
+    tracks:
+      - songId: kui
+        versionId: kui-20th
+      - songId: ji-mo-de-shi-hou
+        versionId: ji-mo-de-shi-hou-1
+  - id: ni-de-ying-zi-shi-wo-de-hai-single
+    title: 你的影子是我的海
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-02-18
+    note: 源自王小苗诗集《邪恶的纯真》
+    tracks:
+      - songId: ni-de-ying-zi-shi-wo-de-hai
+        versionId: ni-de-ying-zi-shi-wo-de-hai-single-1
+  - id: zai-ye-bu-jian-single
+    title: 再也不见
+    artist: 吴青峰
+    credit: 黄玠玮/吴青峰
+    kind: single
+    releasedAt: 2020-05-15
+    note: 黄玠玮单曲，与吴青峰合唱
+    tracks:
+      - songId: zai-ye-bu-jian
+        versionId: zai-ye-bu-jian-single-1
+  - id: hong-se-de-he-single
+    title: 红色的河
+    artist: 吴青峰
+    credit: 旅行团乐队/吴青峰
+    kind: single
+    releasedAt: 2020-07-23
+    note: 旅行团乐队单曲，与吴青峰合唱；后收录于《似近似远》
+    tracks:
+      - songId: hong-se-de-he
+        versionId: hong-se-de-he-single-1
+  - id: fei-luo-meng-xiao-jie-single
+    title: 费洛蒙小姐
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-09-08
+    note: 舞台剧《踏青去》；《册叶一》先行单曲
+    tracks:
+      - songId: fei-luo-meng-xiao-jie
+        versionId: fei-luo-meng-xiao-jie-single-1
+  - id: zui-nan-de-shi-xiang-yu-single
+    title: 最难的是相遇
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-09-16
+    note: 初次发表：许茹芸；《册叶一》先行单曲
+    tracks:
+      - songId: zui-nan-de-shi-xiang-yu
+        versionId: zui-nan-de-shi-xiang-yu-single-1
+  - id: rou-ruan-single
+    title: 柔软
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-10-08
+    note: 初次发表：张信哲；《册叶一》先行单曲
+    tracks:
+      - songId: rou-ruan
+        versionId: rou-ruan-single-1
+  - id: yi-dian-dian-single
+    title: 一点点
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-10-26
+    note: 初次发表：林宥嘉；《册叶一》先行单曲
+    tracks:
+      - songId: yi-dian-dian
+        versionId: yi-dian-dian-single-1
+  - id: mi-huan-single
+    title: 迷幻
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-11-09
+    note: 初次发表：蔡依林；《册叶一》先行单曲
+    tracks:
+      - songId: mi-huan
+        versionId: mi-huan-single-1
+  - id: ce-ye-yi-yi-yu-yi
+    title: 册叶一：一与一
+    artist: 吴青峰
+    kind: studio
+    releasedAt: 2020-11-13
+    discTitles:
+      - 上册
+      - 下册
+    releaseNote: 上册数位 2020-10-16
+    note: 第二张个人录音室专辑；上册 8 首为诗人词作谱曲，下册 8 首为音乐家曲作填词
+    tracks:
+      - songId: fei-luo-meng-xiao-jie
+        versionId: "2020"
+        disc: 1
+      - songId: wo-hui-wo-hui
+        versionId: "2020"
+        disc: 1
+      - songId: sha-tan-shang-de-fo-luo-yi-de
+        versionId: "2020"
+        disc: 1
+      - songId: zui-nan-de-shi-xiang-yu
+        versionId: "2020"
+        disc: 1
+      - songId: a-zi-hai-mo
+        versionId: "2020"
+        disc: 1
+      - songId: chuan-qiang-ren
+        versionId: "2020"
+        disc: 1
+      - songId: rou-ruan
+        versionId: "2020"
+        disc: 1
+      - songId: di-di-xing-chui
+        versionId: "2020"
+        disc: 1
+      - songId: ning-jing-hai
+        versionId: "2020"
+        disc: 2
+      - songId: deng
+        versionId: "2020"
+        disc: 2
+      - songId: nian-lun-shuo
+        versionId: "2020"
+        disc: 2
+      - songId: kun-zai
+        versionId: "2020"
+        disc: 2
+      - songId: yi-dian-dian
+        versionId: "2020"
+        disc: 2
+      - songId: mi-huan
+        versionId: "2020"
+        disc: 2
+      - songId: yue-liang-he
+        versionId: "2020"
+        disc: 2
+      - songId: ji-guang
+        versionId: "2020"
+        disc: 2
+  - id: ru-guo-sheng-yin-bu-ji-de-single
+    title: 如果声音不记得
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2020-12-02
+    note: 电影《如果声音不记得》同名主题曲
+    tracks:
+      - songId: ru-guo-sheng-yin-bu-ji-de
+        versionId: ru-guo-sheng-yin-bu-ji-de-single-1
+  - id: ya-shang-de-bo-niu-single
+    title: 崖上的波妞
+    artist: 吴青峰
+    credit: 吴青峰/李乐祺
+    kind: single
+    releasedAt: 2020-12-25
+    note: 电影《崖上的波妞》中文主题曲，与李乐祺合唱
+    tracks:
+      - songId: ya-shang-de-bo-niu
+        versionId: ya-shang-de-bo-niu-single-1
+  - id: bu-ku-single
+    title: 不苦
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2021-01-25
+    note: 电影《缉魂》主题曲
+    tracks:
+      - songId: bu-ku
+        versionId: bu-ku-single-1
+  - id: shan-he-fu-ying-single
+    title: 山河浮影
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2021-03-12
+    note: 收录于「故宫·印记」合辑
+    tracks:
+      - songId: shan-he-fu-ying
+        versionId: shan-he-fu-ying-single-1
+  - id: storm-single
+    title: Storm
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2022-06-17
+    note: 与 AURORA 合唱；《牧神的午后》先行单曲
+    tracks:
+      - songId: storm
+        versionId: storm-single-zh
+  - id: storm-english-single
+    title: Storm (English Version)
+    artist: 吴青峰
+    credit: AURORA/吴青峰
+    kind: single
+    releasedAt: 2022-06-17
+    note: 与 AURORA 合唱；《牧神的午后》先行单曲
+    tracks:
+      - songId: storm-english
+        versionId: storm-single-en
+  - id: mu-shen-de-wu-hou
+    title: 牧神的午后
+    artist: 吴青峰
+    kind: ep
+    releasedAt: 2022-07-22
+    note: 与 AURORA、Rufus Wainwright、Robin Guthrie 等国创作者共同完成的 EP
+    tracks:
+      - songId: storm
+        versionId: storm-ep-zh
+      - songId: a-wanderer-in-the-sleeping-city
+        versionId: a-wanderer-ep-1
+      - songId: ge-lun-bu-de-dan
+        versionId: ge-lun-bu-de-dan-ep-1
+      - songId: storm-english
+        versionId: storm-ep-en
+  - id: lian-ren-xu-yu-single
+    title: （……恋人絮语）
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2022-07-28
+    note: feat. 林嘉欣；《马拉美的星期二》先行单曲
+    tracks:
+      - songId: lian-ren-xu-yu
+        versionId: lian-ren-xu-yu-single-1
+  - id: zui-gui-a-q-single
+    title: （……醉鬼阿Q）
+    artist: 吴青峰
+    credit: 吴青峰/孙燕姿
+    kind: single
+    releasedAt: 2022-09-02
+    note: feat. 孙燕姿；《马拉美的星期二》先行单曲
+    tracks:
+      - songId: zui-gui-a-q
+        versionId: zui-gui-a-q-single-1
+  - id: zui-gui-a-q-remix-single
+    title: （……醉鬼阿Q）（DJ RayRay Remix）
+    artist: 吴青峰
+    credit: 吴青峰/孙燕姿
+    kind: single
+    releasedAt: 2022-09-16
+    note: feat. 孙燕姿；DJ RayRay Remix
+    tracks:
+      - songId: zui-gui-a-q
+        versionId: zui-gui-a-q-remix-1
+  - id: cui-mian-da-shi-single
+    title: （……催眠大师）
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2022-09-23
+    note: feat. 法国圣马克儿童合唱团；《马拉美的星期二》先行单曲
+    tracks:
+      - songId: cui-mian-da-shi
+        versionId: cui-mian-da-shi-single-1
+  - id: ma-la-mei-de-xing-qi-er
+    title: 马拉美的星期二
+    artist: 吴青峰
+    kind: studio
+    releasedAt: 2022-09-30
+    releaseNote: 实体 2CD 加收《牧神的午后》EP 4 首
+    note: 第三张个人录音室专辑；12 首歌各邀一位国内外音乐人参与
+    tracks:
+      - songId: xiao-xiao-mu-yang-ren
+        versionId: "2022"
+      - songId: hai-yao-sha-long
+        versionId: "2022"
+      - songId: cui-mian-da-shi
+        versionId: "2022"
+      - songId: lian-ren-xu-yu
+        versionId: "2022"
+      - songId: qian-yu-qian-xun
+        versionId: "2022"
+      - songId: lao-wan-gu-bo-shi
+        versionId: "2022"
+      - songId: dang-you-ling-shi-ling
+        versionId: "2022"
+      - songId: zui-gui-a-q
+        versionId: "2022"
+      - songId: zong-fa-shao-nv
+        versionId: "2022"
+      - songId: zhu-ru-zhi-wu
+        versionId: "2022"
+      - songId: xiao-wang-zi
+        versionId: "2022"
+      - songId: shui-mei-ren
+        versionId: "2022"
+  - id: shi-wo-de-hai-2023-single
+    title: 是我的海
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2023-04-03
+    note: 电影《疫起》主题曲；卢律铭、罗恩妮重新编曲
+    tracks:
+      - songId: shi-wo-de-hai
+        versionId: shi-wo-de-hai-2023
+  - id: ma-la-mei-de-xing-qi-er-deluxe
+    title: 马拉美的星期二（Deluxe Edition）
+    artist: 吴青峰
+    kind: compilation
+    releasedAt: 2023-04-28
+    discTitles:
+      - 牧神的午后
+      - 马拉美的星期二
+      - 马拉美的沙龙 Live
+    note: 4 首《牧神的午后》+ 12 首专辑 + 15 首《马拉美的沙龙》卫武营 Live，共 31 首
+    tracks:
+      - songId: storm
+        versionId: storm-deluxe-zh
+        disc: 1
+      - songId: a-wanderer-in-the-sleeping-city
+        versionId: a-wanderer-deluxe
+        disc: 1
+      - songId: ge-lun-bu-de-dan
+        versionId: ge-lun-bu-de-dan-deluxe
+        disc: 1
+      - songId: storm-english
+        versionId: storm-deluxe-en
+        disc: 1
+      - songId: xiao-xiao-mu-yang-ren
+        versionId: xiao-xiao-mu-yang-ren-deluxe
+        disc: 2
+      - songId: hai-yao-sha-long
+        versionId: hai-yao-sha-long-deluxe
+        disc: 2
+      - songId: cui-mian-da-shi
+        versionId: cui-mian-da-shi-deluxe
+        disc: 2
+      - songId: lian-ren-xu-yu
+        versionId: lian-ren-xu-yu-deluxe
+        disc: 2
+      - songId: qian-yu-qian-xun
+        versionId: qian-yu-qian-xun-deluxe
+        disc: 2
+      - songId: lao-wan-gu-bo-shi
+        versionId: lao-wan-gu-bo-shi-deluxe
+        disc: 2
+      - songId: dang-you-ling-shi-ling
+        versionId: dang-you-ling-shi-ling-deluxe
+        disc: 2
+      - songId: zui-gui-a-q
+        versionId: zui-gui-a-q-deluxe
+        disc: 2
+      - songId: zong-fa-shao-nv
+        versionId: zong-fa-shao-nv-deluxe
+        disc: 2
+      - songId: zhu-ru-zhi-wu
+        versionId: zhu-ru-zhi-wu-deluxe
+        disc: 2
+      - songId: xiao-wang-zi
+        versionId: xiao-wang-zi-deluxe
+        disc: 2
+      - songId: shui-mei-ren
+        versionId: shui-mei-ren-deluxe
+        disc: 2
+      - songId: storm
+        versionId: storm-live
+        disc: 3
+      - songId: a-wanderer-in-the-sleeping-city
+        versionId: a-wanderer-live
+        disc: 3
+      - songId: ge-lun-bu-de-dan
+        versionId: ge-lun-bu-de-dan-live
+        disc: 3
+      - songId: xiao-xiao-mu-yang-ren
+        versionId: xiao-xiao-mu-yang-ren-live
+        disc: 3
+      - songId: hai-yao-sha-long
+        versionId: hai-yao-sha-long-live
+        disc: 3
+      - songId: cui-mian-da-shi
+        versionId: cui-mian-da-shi-live
+        disc: 3
+      - songId: lian-ren-xu-yu
+        versionId: lian-ren-xu-yu-live
+        disc: 3
+      - songId: qian-yu-qian-xun
+        versionId: qian-yu-qian-xun-live
+        disc: 3
+      - songId: lao-wan-gu-bo-shi
+        versionId: lao-wan-gu-bo-shi-live
+        disc: 3
+      - songId: dang-you-ling-shi-ling
+        versionId: dang-you-ling-shi-ling-live
+        disc: 3
+      - songId: zui-gui-a-q
+        versionId: zui-gui-a-q-live
+        disc: 3
+      - songId: zong-fa-shao-nv
+        versionId: zong-fa-shao-nv-live
+        disc: 3
+      - songId: zhu-ru-zhi-wu
+        versionId: zhu-ru-zhi-wu-live
+        disc: 3
+      - songId: xiao-wang-zi
+        versionId: xiao-wang-zi-live
+        disc: 3
+      - songId: shui-mei-ren
+        versionId: shui-mei-ren-live
+        disc: 3
+  - id: wo-men-dou-yong-you-hai-yang-single
+    title: 我们都拥有海洋
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2023-06-08
+    note: 哔哩哔哩 2023 毕业歌
+    tracks:
+      - songId: wo-men-dou-yong-you-hai-yang
+        versionId: wo-men-dou-yong-you-hai-yang-single-1
+  - id: li-zhua-single
+    title: 利爪
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2025-07-18
+    note: 动画《龙族第二季：悼亡者之瞳》决战主题曲；原声带 2025-07-18 收录，单曲 2025-11-14 上线
+    tracks:
+      - songId: li-zhua
+        versionId: li-zhua-single-1
+  - id: bian-se-long-single
+    title: 变色龙
+    artist: 吴青峰
+    credit: 裘德/吴青峰
+    kind: single
+    releasedAt: 2025-07-30
+    note: 与裘德合唱；裘德《离开银色荒原》先行曲
+    tracks:
+      - songId: bian-se-long
+        versionId: bian-se-long-single-1
+  - id: yi-nian-zhi-jian-single
+    title: 一念之间
+    artist: 吴青峰
+    credit: 齐豫/吴青峰
+    kind: single
+    releasedAt: 2025-09-12
+    note: 与齐豫合唱；一词二曲，在空中 / 在水中
+    tracks:
+      - songId: yi-nian-zhi-jian-zai-kong-zhong
+        versionId: yi-nian-zhi-jian-zai-kong-zhong-1
+      - songId: yi-nian-zhi-jian-zai-shui-zhong
+        versionId: yi-nian-zhi-jian-zai-shui-zhong-1
+  - id: chun-yu-li-single
+    title: 春雨里
+    artist: 吴青峰
+    credit: 吴青峰/李宇春
+    kind: single
+    releasedAt: 2026-03-16
+    note: 与李宇春合唱
+    tracks:
+      - songId: chun-yu-li
+        versionId: chun-yu-li-single-1
+  - id: qing-tian-wa-wa-single
+    title: 晴天娃娃
+    artist: 吴青峰
+    kind: single
+    releasedAt: 2026-08-28
+    note: 电视剧《接招吧！制作人》主题曲
+    tracks:
+      - songId: qing-tian-wa-wa
+        versionId: qing-tian-wa-wa-single-1

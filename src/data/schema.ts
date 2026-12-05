@@ -85,6 +85,8 @@ export const songSchema = z.object({
   kind: z.enum(SONG_KINDS).default('song'),
   /** 演唱者；本站以苏打绿为主，之后可区分其他演唱者 */
   artist: z.string().default('苏打绿'),
+  /** 同时属于吴青峰个人编号：在 S/Y 编号外再给一个 W 号（目前只有《窥》《是我的海》） */
+  solo: z.boolean().default(false),
   titleEn: z.string().optional(),
   aliases: z.array(nonEmpty).default([]),
   versions: z.array(versionSchema).min(1, '至少需要一个录音版本'),

@@ -1,6 +1,6 @@
 import MiniSearch from 'minisearch';
 import { pinyin } from './pinyin';
-import { songs } from './data';
+import { folioLabel, songs } from './data';
 import { toHant } from './zh';
 import { tokenize } from './tokenize';
 
@@ -46,7 +46,7 @@ export function searchDocs(): SearchDoc[] {
       title: song.title,
       titleHant: toHant(song.title),
       aliases: song.aliases.join(' '),
-      folio: song.folio,
+      folio: folioLabel(song),
       pinyin: pinyin(titles.join(' '), { toneType: 'none', type: 'array' }).join(''),
       initials: pinyin(titles.join(' '), { pattern: 'first', toneType: 'none', type: 'array' })
         .join('')

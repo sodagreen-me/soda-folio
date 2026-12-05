@@ -100,6 +100,7 @@ songs:
         duration: 4:41
   - id: shi-wo-de-hai
     title: 是我的海
+    solo: true
     versions:
       - id: "2005"
         kind: studio
@@ -112,6 +113,17 @@ songs:
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 5:59
+      - id: shi-wo-de-hai-2023
+        title: 是我的海（2023 版）
+        kind: rerecorded
+        albumId: shi-wo-de-hai-2023-single
+        releasedAt: 2023-04-03
+        artist: 吴青峰
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
   - id: piao-fu
     title: 漂浮
     versions:
@@ -217,6 +229,7 @@ songs:
     title: 窥
     aliases:
       - 窺
+    solo: true
     versions:
       - id: "2005"
         kind: studio
@@ -229,6 +242,17 @@ songs:
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 4:55
+      - id: kui-20th
+        title: 窥（20周年版）
+        kind: rerecorded
+        albumId: kui-ji-mo-de-shi-hou
+        releasedAt: 2019-12-06
+        artist: 吴青峰
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
   - id: you-are-you-will
     title: You Are, You Will
     versions:
@@ -3467,3 +3491,1688 @@ songs:
             - 史俊威
           composer:
             - 史俊威
+  - id: everybody-woohoo
+    title: Everybody Woohoo
+    artist: 吴青峰
+    versions:
+      - id: everybody-woohoo-single-1
+        kind: studio
+        albumId: everybody-woohoo-single
+        releasedAt: 2018-05-24
+        duration: 4:38
+        artist: 吴青峰/9m88
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: everybody-woohoo-ep-1
+        kind: studio
+        albumId: everybody-woohoo-ep
+        releasedAt: 2018-06-19
+        duration: 4:38
+        artist: 吴青峰/9m88
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: everybody-woohoo-ep-2
+        kind: remix
+        title: Everybody Woohoo (Dizparity Remix)
+        albumId: everybody-woohoo-ep
+        releasedAt: 2018-06-19
+        duration: 4:56
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: everybody-woohoo-ep-3
+        kind: studio
+        albumId: everybody-woohoo-ep
+        releasedAt: 2018-06-19
+        duration: 4:38
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: everybody-woohoo-ep-4
+        kind: remix
+        title: Everybody Woohoo (Oberka Remix)
+        albumId: everybody-woohoo-ep
+        releasedAt: 2018-06-19
+        duration: 4:54
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: chuang
+    title: 窗
+    artist: 吴青峰
+    versions:
+      - id: chuang-single-1
+        kind: studio
+        albumId: chuang-single
+        releasedAt: 2018-06-19
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: kong-wu
+    title: 空舞
+    artist: 吴青峰
+    versions:
+      - id: kong-wu-single-1
+        kind: studio
+        albumId: kong-wu-single
+        releasedAt: 2018-07-23
+        duration: 4:40
+        artist: 陈粒/吴青峰
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 陈粒
+  - id: qing-ting
+    title: 请听
+    artist: 吴青峰
+    aliases:
+      - 請聽
+    versions:
+      - id: qing-ting-single-1
+        kind: studio
+        albumId: qing-ting-single
+        releasedAt: 2018-08-03
+        duration: 3:34
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: bao-bei-er
+    title: 宝贝儿
+    artist: 吴青峰
+    aliases:
+      - 寶貝兒
+    versions:
+      - id: bao-bei-er-single-1
+        kind: studio
+        albumId: bao-bei-er-single
+        releasedAt: 2018-10-11
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: qi-feng-le
+    title: 起风了
+    artist: 吴青峰
+    aliases:
+      - 起風了
+    versions:
+      - id: qi-feng-le-single-1
+        kind: cover
+        albumId: qi-feng-le-single
+        releasedAt: 2019-01-11
+        credits:
+          lyricist:
+            - 米果
+          composer:
+            - 高桥优
+  - id: feng-niao
+    title: 蜂鸟
+    artist: 吴青峰
+    aliases:
+      - 蜂鳥
+    versions:
+      - id: feng-niao-single-1
+        kind: studio
+        albumId: feng-niao-single
+        releasedAt: 2019-02-27
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: ge-song-zhe
+    title: 歌颂者
+    artist: 吴青峰
+    aliases:
+      - 歌頌者
+    versions:
+      - id: ge-song-zhe-single-1
+        kind: studio
+        albumId: ge-song-zhe-single
+        releasedAt: 2019-04-13
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: zuo-wei-guai-wu
+    title: 作为怪物
+    artist: 吴青峰
+    aliases:
+      - 作為怪物
+    versions:
+      - id: zuo-wei-guai-wu-single-1
+        kind: studio
+        albumId: zuo-wei-guai-wu-single
+        releasedAt: 2019-05-20
+        artist: 李宇春/吴青峰
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+  - id: ba-bie-ta-qing-dian
+    title: 巴别塔庆典
+    artist: 吴青峰
+    aliases:
+      - 巴別塔慶典
+    versions:
+      - id: ba-bie-ta-qing-dian-single-1
+        kind: studio
+        albumId: ba-bie-ta-qing-dian-single
+        releasedAt: 2019-07-05
+        duration: 3:29
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:29
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: tai-kong
+    title: 太空
+    artist: 吴青峰
+    versions:
+      - id: tai-kong-single-1
+        kind: studio
+        albumId: tai-kong-single
+        releasedAt: 2019-08-06
+        duration: 3:45
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:45
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: tai-kong-ren
+    title: 太空人
+    artist: 吴青峰
+    versions:
+      - id: tai-kong-ren-single-1
+        kind: studio
+        albumId: tai-kong-ren-single
+        releasedAt: 2019-08-30
+        duration: 5:18
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 5:18
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: yi-meng-ji
+    title: 译梦机
+    artist: 吴青峰
+    aliases:
+      - 譯夢機
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 7:23
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: hui-yin-shou-ji-yuan
+    title: 回音收集员
+    artist: 吴青峰
+    aliases:
+      - 回音收集員
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:48
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: shang-feng
+    title: 伤风
+    artist: 吴青峰
+    aliases:
+      - 傷風
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:55
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: shi-yi-zhen
+    title: 失忆镇
+    artist: 吴青峰
+    aliases:
+      - 失憶鎮
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:51
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: shui-xian-hua-zhi-si
+    title: 水仙花之死
+    artist: 吴青峰
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:47
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: nan-hai-zhuang-zhou
+    title: 男孩庄周
+    artist: 吴青峰
+    aliases:
+      - 男孩莊周
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:26
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: tai-kong-chuan
+    title: 太空船
+    artist: 吴青峰
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 3:06
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: xian-de-ji-yi
+    title: 线的记忆
+    artist: 吴青峰
+    aliases:
+      - 線的記憶
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 4:02
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 刘家凯
+      - id: xian-de-ji-yi-single-1
+        kind: studio
+        albumId: xian-de-ji-yi-single
+        releasedAt: 2019-10-17
+        duration: 4:02
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 刘家凯
+  - id: outsider
+    title: Outsider
+    artist: 吴青峰
+    versions:
+      - id: "2019"
+        kind: studio
+        albumId: tai-kong-ren
+        releasedAt: 2019-09-06
+        duration: 10:18
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 刘家凯
+  - id: wo-zai-yuan-di-deng-ni
+    title: 我在原地等你
+    artist: 吴青峰
+    versions:
+      - id: wo-zai-yuan-di-deng-ni-single-1
+        kind: studio
+        albumId: wo-zai-yuan-di-deng-ni-single
+        releasedAt: 2019-11-06
+        credits:
+          lyricist:
+            - 苇子
+          composer:
+            - 刘胡轶
+  - id: ji-mo-de-shi-hou
+    title: 寂寞的时候
+    artist: 吴青峰
+    aliases:
+      - 寂寞的時候
+    versions:
+      - id: ji-mo-de-shi-hou-1
+        kind: studio
+        albumId: kui-ji-mo-de-shi-hou
+        releasedAt: 2019-12-06
+        duration: 3:38
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: ni-de-ying-zi-shi-wo-de-hai
+    title: 你的影子是我的海
+    artist: 吴青峰
+    versions:
+      - id: ni-de-ying-zi-shi-wo-de-hai-single-1
+        kind: studio
+        albumId: ni-de-ying-zi-shi-wo-de-hai-single
+        releasedAt: 2020-02-18
+        credits:
+          lyricist:
+            - 王小苗
+          composer:
+            - 吴青峰
+  - id: zai-ye-bu-jian
+    title: 再也不见
+    artist: 吴青峰
+    aliases:
+      - 再也不見
+    versions:
+      - id: zai-ye-bu-jian-single-1
+        kind: studio
+        albumId: zai-ye-bu-jian-single
+        releasedAt: 2020-05-15
+        artist: 黄玠玮/吴青峰
+        credits:
+          lyricist:
+            - 黄玠玮
+          composer:
+            - 黄玠玮
+  - id: hong-se-de-he
+    title: 红色的河
+    artist: 吴青峰
+    aliases:
+      - 紅色的河
+    versions:
+      - id: hong-se-de-he-single-1
+        kind: studio
+        albumId: hong-se-de-he-single
+        releasedAt: 2020-07-23
+        artist: 旅行团乐队/吴青峰
+        credits:
+          lyricist:
+            - 韦伟
+            - 孔一蝉
+          composer:
+            - 韦伟
+  - id: fei-luo-meng-xiao-jie
+    title: 费洛蒙小姐
+    artist: 吴青峰
+    aliases:
+      - 費洛蒙小姐
+    versions:
+      - id: fei-luo-meng-xiao-jie-single-1
+        kind: studio
+        albumId: fei-luo-meng-xiao-jie-single
+        releasedAt: 2020-09-08
+        duration: 5:08
+        credits:
+          lyricist:
+            - 徐堰铃
+          composer:
+            - 吴青峰
+            - 周蓝萍
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 5:08
+        credits:
+          lyricist:
+            - 徐堰铃
+          composer:
+            - 吴青峰
+            - 周蓝萍
+  - id: zui-nan-de-shi-xiang-yu
+    title: 最难的是相遇
+    artist: 吴青峰
+    aliases:
+      - 最難的是相遇
+    versions:
+      - id: zui-nan-de-shi-xiang-yu-single-1
+        kind: studio
+        albumId: zui-nan-de-shi-xiang-yu-single
+        releasedAt: 2020-09-16
+        duration: 4:30
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 4:30
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+  - id: rou-ruan
+    title: 柔软
+    artist: 吴青峰
+    aliases:
+      - 柔軟
+    versions:
+      - id: rou-ruan-single-1
+        kind: studio
+        albumId: rou-ruan-single
+        releasedAt: 2020-10-08
+        duration: 5:20
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 5:20
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+  - id: wo-hui-wo-hui
+    title: 我会我会
+    artist: 吴青峰
+    aliases:
+      - 我會我會
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 2:39
+        credits:
+          lyricist:
+            - 徐堰铃
+          composer:
+            - 吴青峰
+  - id: sha-tan-shang-de-fo-luo-yi-de
+    title: 沙滩上的佛洛一德
+    artist: 吴青峰
+    aliases:
+      - 沙灘上的佛洛一德
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 4:22
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+  - id: a-zi-hai-mo
+    title: 阿兹海默
+    artist: 吴青峰
+    aliases:
+      - 阿茲海默
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 5:43
+        credits:
+          lyricist:
+            - 黎焕雄
+          composer:
+            - 吴青峰
+  - id: chuan-qiang-ren
+    title: 穿墙人
+    artist: 吴青峰
+    aliases:
+      - 穿牆人
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 3:37
+        credits:
+          lyricist:
+            - 鸿鸿
+          composer:
+            - 吴青峰
+  - id: di-di-xing-chui
+    title: 低低星垂
+    artist: 吴青峰
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-10-16
+        duration: 4:24
+        credits:
+          lyricist:
+            - 李格弟
+          composer:
+            - 吴青峰
+  - id: yi-dian-dian
+    title: 一点点
+    artist: 吴青峰
+    aliases:
+      - 一點點
+    versions:
+      - id: yi-dian-dian-single-1
+        kind: studio
+        albumId: yi-dian-dian-single
+        releasedAt: 2020-10-26
+        duration: 4:37
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 林宥嘉
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 4:37
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 林宥嘉
+  - id: mi-huan
+    title: 迷幻
+    artist: 吴青峰
+    versions:
+      - id: mi-huan-single-1
+        kind: studio
+        albumId: mi-huan-single
+        releasedAt: 2020-11-09
+        duration: 3:23
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Mikko Tamminen
+            - Udo Mechels
+            - Rike Boomgaarden
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 3:23
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Mikko Tamminen
+            - Udo Mechels
+            - Rike Boomgaarden
+  - id: ning-jing-hai
+    title: 宁静海
+    artist: 吴青峰
+    aliases:
+      - 寧靜海
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 4:30
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 苏珮卿
+  - id: deng
+    title: 等
+    artist: 吴青峰
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 5:13
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 伍家辉
+  - id: nian-lun-shuo
+    title: 年轮说
+    artist: 吴青峰
+    aliases:
+      - 年輪說
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 4:55
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 郑宇界
+  - id: kun-zai
+    title: 困在
+    artist: 吴青峰
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 5:16
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 麦斯米兰
+  - id: yue-liang-he
+    title: 月亮河
+    artist: 吴青峰
+    versions:
+      - id: "2020"
+        kind: cover
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 1:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Henry Mancini
+            - John Mercer
+  - id: ji-guang
+    title: 极光
+    artist: 吴青峰
+    aliases:
+      - 極光
+    versions:
+      - id: "2020"
+        kind: studio
+        albumId: ce-ye-yi-yi-yu-yi
+        releasedAt: 2020-11-13
+        duration: 5:46
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 蔡健雅
+  - id: ru-guo-sheng-yin-bu-ji-de
+    title: 如果声音不记得
+    artist: 吴青峰
+    aliases:
+      - 如果聲音不記得
+    versions:
+      - id: ru-guo-sheng-yin-bu-ji-de-single-1
+        kind: studio
+        albumId: ru-guo-sheng-yin-bu-ji-de-single
+        releasedAt: 2020-12-02
+        credits:
+          lyricist:
+            - 郭敬明
+            - 落落
+          composer:
+            - inDy
+  - id: ya-shang-de-bo-niu
+    title: 崖上的波妞
+    artist: 吴青峰
+    versions:
+      - id: ya-shang-de-bo-niu-single-1
+        kind: cover
+        albumId: ya-shang-de-bo-niu-single
+        releasedAt: 2020-12-25
+        artist: 吴青峰/李乐祺
+        credits:
+          lyricist:
+            - 蓝小邪
+          composer:
+            - 久石让
+  - id: bu-ku
+    title: 不苦
+    artist: 吴青峰
+    versions:
+      - id: bu-ku-single-1
+        kind: studio
+        albumId: bu-ku-single
+        releasedAt: 2021-01-25
+        credits:
+          lyricist:
+            - 程伟豪
+          composer:
+            - 许哲珮
+  - id: shan-he-fu-ying
+    title: 山河浮影
+    artist: 吴青峰
+    versions:
+      - id: shan-he-fu-ying-single-1
+        kind: studio
+        albumId: shan-he-fu-ying-single
+        releasedAt: 2021-03-12
+        credits:
+          lyricist:
+            - 易者连消醉清酒
+          composer:
+            - 李建衡
+  - id: storm
+    title: Storm
+    artist: 吴青峰
+    versions:
+      - id: storm-single-zh
+        title: Storm (feat. AURORA)
+        kind: studio
+        albumId: storm-single
+        releasedAt: 2022-06-17
+        duration: 3:47
+        artist: 吴青峰/AURORA
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+      - id: storm-ep-zh
+        title: Storm (feat. AURORA)
+        kind: studio
+        albumId: mu-shen-de-wu-hou
+        releasedAt: 2022-07-22
+        duration: 3:47
+        artist: 吴青峰/AURORA
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+      - id: storm-deluxe-zh
+        title: Storm (feat. AURORA)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:47
+        artist: 吴青峰/AURORA
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+      - id: storm-live
+        title: Storm（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+  - id: storm-english
+    title: Storm (English Version)
+    artist: 吴青峰
+    versions:
+      - id: storm-single-en
+        title: Storm (English Version) (feat. AURORA)
+        kind: studio
+        albumId: storm-english-single
+        releasedAt: 2022-06-17
+        duration: 3:49
+        artist: AURORA/吴青峰
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+      - id: storm-ep-en
+        title: Storm (English Version) (feat. AURORA)
+        kind: studio
+        albumId: mu-shen-de-wu-hou
+        releasedAt: 2022-07-22
+        duration: 3:49
+        artist: AURORA/吴青峰
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+      - id: storm-deluxe-en
+        title: Storm (English Version) (feat. AURORA)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:49
+        artist: AURORA/吴青峰
+        credits:
+          lyricist:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 叶玫君
+          composer:
+            - Aurora Aksnes
+            - Magnus Skylstad
+            - Glen Roberts
+            - 吴青峰
+            - 陈君豪
+  - id: a-wanderer-in-the-sleeping-city
+    title: A Wanderer In The Sleeping City
+    artist: 吴青峰
+    versions:
+      - id: a-wanderer-ep-1
+        title: A Wanderer In The Sleeping City (feat. Rufus Wainwright)
+        kind: studio
+        albumId: mu-shen-de-wu-hou
+        releasedAt: 2022-07-22
+        duration: 4:10
+        artist: 吴青峰/Rufus Wainwright
+        credits:
+          lyricist:
+            - Rufus Wainwright
+            - 吴青峰
+          composer:
+            - Rufus Wainwright
+            - 吴青峰
+      - id: a-wanderer-deluxe
+        title: A Wanderer In The Sleeping City (feat. Rufus Wainwright)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 4:10
+        artist: 吴青峰/Rufus Wainwright
+        credits:
+          lyricist:
+            - Rufus Wainwright
+            - 吴青峰
+          composer:
+            - Rufus Wainwright
+            - 吴青峰
+      - id: a-wanderer-live
+        title: A Wanderer In The Sleeping City（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - Rufus Wainwright
+            - 吴青峰
+          composer:
+            - Rufus Wainwright
+            - 吴青峰
+  - id: ge-lun-bu-de-dan
+    title: 哥伦布的蛋
+    artist: 吴青峰
+    aliases:
+      - 哥倫布的蛋
+    versions:
+      - id: ge-lun-bu-de-dan-ep-1
+        title: 哥伦布的蛋 (feat. Robin Guthrie)
+        kind: studio
+        albumId: mu-shen-de-wu-hou
+        releasedAt: 2022-07-22
+        duration: 3:41
+        artist: 吴青峰/Robin Guthrie
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Robin Guthrie
+            - 吴青峰
+      - id: ge-lun-bu-de-dan-deluxe
+        title: 哥伦布的蛋 (feat. Robin Guthrie)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:41
+        artist: 吴青峰/Robin Guthrie
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Robin Guthrie
+            - 吴青峰
+      - id: ge-lun-bu-de-dan-live
+        title: 哥伦布的蛋（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - Robin Guthrie
+            - 吴青峰
+  - id: lian-ren-xu-yu
+    title: （……恋人絮语）
+    artist: 吴青峰
+    aliases:
+      - （……戀人絮語）
+    versions:
+      - id: lian-ren-xu-yu-single-1
+        title: （……恋人絮语）(feat. 林嘉欣)
+        kind: studio
+        albumId: lian-ren-xu-yu-single
+        releasedAt: 2022-07-28
+        duration: 3:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2022"
+        title: （……恋人絮语）(feat. 林嘉欣)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: lian-ren-xu-yu-deluxe
+        title: （……恋人絮语）(feat. 林嘉欣)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: lian-ren-xu-yu-live
+        title: （……恋人絮语）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: zui-gui-a-q
+    title: （……醉鬼阿Q）
+    artist: 吴青峰
+    versions:
+      - id: zui-gui-a-q-single-1
+        title: （……醉鬼阿Q）(feat. 孙燕姿)
+        kind: studio
+        albumId: zui-gui-a-q-single
+        releasedAt: 2022-09-02
+        duration: 3:36
+        artist: 吴青峰/孙燕姿
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zui-gui-a-q-remix-1
+        title: （……醉鬼阿Q）（DJ RayRay Remix）
+        kind: remix
+        albumId: zui-gui-a-q-remix-single
+        releasedAt: 2022-09-16
+        artist: 吴青峰/孙燕姿
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2022"
+        title: （……醉鬼阿Q）(feat. 孙燕姿)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:36
+        artist: 吴青峰/孙燕姿
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zui-gui-a-q-deluxe
+        title: （……醉鬼阿Q）(feat. 孙燕姿)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:36
+        artist: 吴青峰/孙燕姿
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zui-gui-a-q-live
+        title: （……醉鬼阿Q）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: cui-mian-da-shi
+    title: （……催眠大师）
+    artist: 吴青峰
+    aliases:
+      - （……催眠大師）
+    versions:
+      - id: cui-mian-da-shi-single-1
+        title: （……催眠大师）(feat. Maîtrise Saint-Marc - Les Choristes)
+        kind: studio
+        albumId: cui-mian-da-shi-single
+        releasedAt: 2022-09-23
+        duration: 2:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: "2022"
+        title: （……催眠大师）(feat. Maîtrise Saint-Marc - Les Choristes)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 2:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: cui-mian-da-shi-deluxe
+        title: （……催眠大师）(feat. Maîtrise Saint-Marc - Les Choristes)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 2:44
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: cui-mian-da-shi-live
+        title: （……催眠大师）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: xiao-xiao-mu-yang-ren
+    title: （……小小牧羊人）
+    artist: 吴青峰
+    versions:
+      - id: "2022"
+        title: （……小小牧羊人）(feat. 微光古乐集)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:48
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: xiao-xiao-mu-yang-ren-deluxe
+        title: （……小小牧羊人）(feat. 微光古乐集)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:48
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: xiao-xiao-mu-yang-ren-live
+        title: （……小小牧羊人）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: hai-yao-sha-long
+    title: （……海妖沙龙）
+    artist: 吴青峰
+    aliases:
+      - （……海妖沙龍）
+    versions:
+      - id: "2022"
+        title: （……海妖沙龙）(feat. 蜷川红 of 和乐器乐团)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:24
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: hai-yao-sha-long-deluxe
+        title: （……海妖沙龙）(feat. 蜷川红 of 和乐器乐团)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:24
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: hai-yao-sha-long-live
+        title: （……海妖沙龙）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: qian-yu-qian-xun
+    title: （……千与千寻）
+    artist: 吴青峰
+    aliases:
+      - （……千與千尋）
+    versions:
+      - id: "2022"
+        title: （……千与千寻）(feat. 佐藤芳明)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 2:52
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: qian-yu-qian-xun-deluxe
+        title: （……千与千寻）(feat. 佐藤芳明)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 2:52
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: qian-yu-qian-xun-live
+        title: （……千与千寻）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: lao-wan-gu-bo-shi
+    title: （……老顽固博士）
+    artist: 吴青峰
+    aliases:
+      - （……老頑固博士）
+    versions:
+      - id: "2022"
+        title: （……老顽固博士）(feat. Dr. Jean-Loup Ringot)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 2:23
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: lao-wan-gu-bo-shi-deluxe
+        title: （……老顽固博士）(feat. Dr. Jean-Loup Ringot)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 2:23
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: lao-wan-gu-bo-shi-live
+        title: （……老顽固博士）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: dang-you-ling-shi-ling
+    title: （……当幽灵失灵）
+    artist: 吴青峰
+    aliases:
+      - （……當幽靈失靈）
+    versions:
+      - id: "2022"
+        title: （……当幽灵失灵）(feat. Yoed Nir)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 4:05
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: dang-you-ling-shi-ling-deluxe
+        title: （……当幽灵失灵）(feat. Yoed Nir)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 4:05
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: dang-you-ling-shi-ling-live
+        title: （……当幽灵失灵）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: zong-fa-shao-nv
+    title: （……棕发少女）
+    artist: 吴青峰
+    aliases:
+      - （……棕髮少女）
+    versions:
+      - id: "2022"
+        title: （……棕发少女）(feat. 小野丽莎)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:39
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zong-fa-shao-nv-deluxe
+        title: （……棕发少女）(feat. 小野丽莎)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:39
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zong-fa-shao-nv-live
+        title: （……棕发少女）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: zhu-ru-zhi-wu
+    title: （……侏儒之舞）
+    artist: 吴青峰
+    versions:
+      - id: "2022"
+        title: （……侏儒之舞）(feat. Jasmine Sokko)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 3:32
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zhu-ru-zhi-wu-deluxe
+        title: （……侏儒之舞）(feat. Jasmine Sokko)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 3:32
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: zhu-ru-zhi-wu-live
+        title: （……侏儒之舞）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: xiao-wang-zi
+    title: （……小王子）
+    artist: 吴青峰
+    versions:
+      - id: "2022"
+        title: （……小王子）(feat. 大桥三重唱)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 4:48
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: xiao-wang-zi-deluxe
+        title: （……小王子）(feat. 大桥三重唱)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 4:48
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: xiao-wang-zi-live
+        title: （……小王子）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: shui-mei-ren
+    title: （……睡美人）
+    artist: 吴青峰
+    versions:
+      - id: "2022"
+        title: （……睡美人）(feat. 严俊杰)
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er
+        releasedAt: 2022-09-30
+        duration: 5:17
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: shui-mei-ren-deluxe
+        title: （……睡美人）(feat. 严俊杰)
+        label: Deluxe Edition
+        kind: studio
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        duration: 5:17
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+      - id: shui-mei-ren-live
+        title: （……睡美人）（Live）
+        kind: live
+        albumId: ma-la-mei-de-xing-qi-er-deluxe
+        releasedAt: 2023-04-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: wo-men-dou-yong-you-hai-yang
+    title: 我们都拥有海洋
+    artist: 吴青峰
+    aliases:
+      - 我們都擁有海洋
+    versions:
+      - id: wo-men-dou-yong-you-hai-yang-single-1
+        kind: studio
+        albumId: wo-men-dou-yong-you-hai-yang-single
+        releasedAt: 2023-06-08
+        credits:
+          lyricist:
+            - 唐恬
+          composer:
+            - 彭飞
+  - id: li-zhua
+    title: 利爪
+    artist: 吴青峰
+    versions:
+      - id: li-zhua-single-1
+        kind: studio
+        albumId: li-zhua-single
+        releasedAt: 2025-07-18
+        duration: 3:44
+        credits:
+          lyricist:
+            - 邓泽西
+          composer:
+            - 邓泽西
+  - id: bian-se-long
+    title: 变色龙
+    artist: 吴青峰
+    aliases:
+      - 變色龍
+    versions:
+      - id: bian-se-long-single-1
+        kind: studio
+        albumId: bian-se-long-single
+        releasedAt: 2025-07-30
+        artist: 裘德/吴青峰
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 裘德
+  - id: yi-nian-zhi-jian-zai-kong-zhong
+    title: 一念之间－在空中
+    artist: 吴青峰
+    aliases:
+      - 一念之間－在空中
+    versions:
+      - id: yi-nian-zhi-jian-zai-kong-zhong-1
+        kind: studio
+        albumId: yi-nian-zhi-jian-single
+        releasedAt: 2025-09-12
+        duration: 4:03
+        artist: 齐豫/吴青峰
+        credits:
+          lyricist:
+            - 齐豫
+          composer:
+            - 吴青峰
+  - id: yi-nian-zhi-jian-zai-shui-zhong
+    title: 一念之间－在水中
+    artist: 吴青峰
+    aliases:
+      - 一念之間－在水中
+    versions:
+      - id: yi-nian-zhi-jian-zai-shui-zhong-1
+        kind: studio
+        albumId: yi-nian-zhi-jian-single
+        releasedAt: 2025-09-12
+        duration: 4:35
+        artist: 齐豫/吴青峰
+        credits:
+          lyricist:
+            - 齐豫
+          composer:
+            - 吴青峰
+  - id: chun-yu-li
+    title: 春雨里
+    artist: 吴青峰
+    aliases:
+      - 春雨裡
+    versions:
+      - id: chun-yu-li-single-1
+        kind: studio
+        albumId: chun-yu-li-single
+        releasedAt: 2026-03-16
+        duration: 4:42
+        artist: 吴青峰/李宇春
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
+  - id: qing-tian-wa-wa
+    title: 晴天娃娃
+    artist: 吴青峰
+    versions:
+      - id: qing-tian-wa-wa-single-1
+        kind: studio
+        albumId: qing-tian-wa-wa-single
+        releasedAt: 2026-08-28
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
