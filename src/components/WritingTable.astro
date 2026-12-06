@@ -93,18 +93,7 @@ function marksLabel(row: WritingView): string {
 
               <span class="wt-created tabular-nums">{row.created ?? null}</span>
 
-              <span class="wt-note">
-                {row.qf &&
-                  (row.created === undefined ? (
-                    <span class="wt-qf">{row.qf}</span>
-                  ) : (
-                    <a class="wt-qf" href={`/spectrum#y-${row.created}`}>
-                      {row.qf}
-                    </a>
-                  ))}
-                {row.qf && row.note ? '；' : null}
-                {row.note ? <span {...zhAttrs(row.note)}>{row.note}</span> : null}
-              </span>
+              <span class="wt-note">{row.qf && (row.created === undefined ? <span class="wt-qf">{row.qf}</span> : <a class="wt-qf" href={`/spectrum#y-${row.created}`}>{row.qf}</a>)}{row.qf && row.note ? '；' : null}{row.note ? <span {...zhAttrs(row.note)}>{row.note}</span> : null}{row.includes.map((include, index) => (<Fragment>{(index > 0 || row.qf || row.note) ? '；' : null}<span class="wt-include-year">{include.year}</span><span data-i18n="spectrum.includedIn">{t(lang, 'spectrum.includedIn')}</span>{include.albumId ? <a href={`/albums/${include.albumId}`} class="wt-album-link">《<Title text={include.album ?? ''} />》</a> : <span>《<Title text={include.album ?? ''} />》</span>}</Fragment>))}</span>
             </li>
           ))}
         </ul>
@@ -222,6 +211,10 @@ function marksLabel(row: WritingView): string {
     color: var(--muted);
   }
 
+  .wt-include-year {
+    margin-right: 0.35em;
+  }
+
   .wt-note {
     min-width: 0;
     font-size: 11.5px;
@@ -278,7 +271,11 @@ function marksLabel(row: WritingView): string {
       grid-area: created;
     }
 
-    .wt-note {
+    .wt-include-year {
+    margin-right: 0.35em;
+  }
+
+  .wt-note {
       grid-area: note;
     }
   }

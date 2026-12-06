@@ -289,6 +289,13 @@ assertIntegrity(songs, albums, setlists);
    创作记录：与作品交叉校验
    -------------------------------------------------------------------------- */
 
+
+/** 团体署名（苏打绿）与个人署名都算他参与这一段创作 */
+function creditedBy(value: Set<string>, name: string, fallback: string): boolean {
+  for (const item of value) if (item.includes(name) || item.includes(fallback)) return true;
+  return false;
+}
+
 /** 一条创作挂了站内作品时，词曲参与情况不能和作品署名打架 */
 function assertCompositionIntegrity(items: Composition[], songList: SongView[]): void {
   const problems: string[] = [];
@@ -320,10 +327,10 @@ function assertCompositionIntegrity(items: Composition[], songList: SongView[]):
     const lyricists = new Set(credits.flatMap((credit) => credit.lyricist));
     const composers = new Set(credits.flatMap((credit) => credit.composer));
 
-    if (item.lyric && lyricists.size > 0 && !lyricists.has('吴青峰')) {
+    if (item.lyric && lyricists.size > 0 && !creditedBy(lyricists, '吴青峰', '苏打绿')) {
       problems.push(`创作记录 ${item.id} 标了作词，但作品 ${song.id} 的署名里没有吴青峰`);
     }
-    if (item.music && composers.size > 0 && !composers.has('吴青峰')) {
+    if (item.music && composers.size > 0 && !creditedBy(composers, '吴青峰', '苏打绿')) {
       problems.push(`创作记录 ${item.id} 标了作曲，但作品 ${song.id} 的署名里没有吴青峰`);
     }
   }
@@ -721,8 +728,15 @@ export function compositionYears(): CompositionYear[] {
    词曲创作：按发表年的大表
    -------------------------------------------------------------------------- */
 
-export type WritingView = Writing & {
+export type WritingInclude = {
+  year?: number;
+  album?: string;
+  albumId?: string;
+};
+
+export type WritingView = Omit<Writing, 'includes'> & {
   song?: SongView;
+  includes: WritingInclude[];
   /** 表里显示的专辑名：写了 album 用它，否则退回 albumId 对应的发行物标题 */
   albumTitle?: string;
 };
@@ -740,9 +754,18 @@ function assertWritingIntegrity(items: Writing[], songList: SongView[], itemList
   }
 
   const albumIds = new Set(albums.map((album) => album.id));
+  const compositionIds = new Set(itemList.map((item) => item.id));
 
   for (const item of items) {
     const label = item.title + '（' + item.by + '）';
+    if (item.sameAs !== undefined && !compositionIds.has(item.sameAs)) {
+      problems.push('词曲创作「' + label + '」关联的创作不存在：' + item.sameAs);
+    }
+    for (const include of item.includes) {
+      if (include.albumId !== undefined && !albumIds.has(include.albumId)) {
+        problems.push('词曲创作「' + label + '」的收录专辑不存在：' + include.albumId);
+      }
+    }
     if (item.albumId !== undefined && !albumIds.has(item.albumId)) {
       problems.push('词曲创作「' + label + '」的专辑不存在：' + item.albumId);
     }
@@ -758,10 +781,10 @@ function assertWritingIntegrity(items: Writing[], songList: SongView[], itemList
     const credits = song.versions.flatMap((version) => (version.credits ? [version.credits] : []));
     const lyricists = new Set(credits.flatMap((credit) => credit.lyricist));
     const composers = new Set(credits.flatMap((credit) => credit.composer));
-    if (item.lyric && lyricists.size > 0 && !lyricists.has('吴青峰')) {
+    if (item.lyric && lyricists.size > 0 && !creditedBy(lyricists, '吴青峰', '苏打绿')) {
       problems.push('词曲创作「' + label + '」标了作词，但作品 ' + song.id + ' 的署名里没有吴青峰');
     }
-    if (item.music && composers.size > 0 && !composers.has('吴青峰')) {
+    if (item.music && composers.size > 0 && !creditedBy(composers, '吴青峰', '苏打绿')) {
       problems.push('词曲创作「' + label + '」标了作曲，但作品 ' + song.id + ' 的署名里没有吴青峰');
     }
   }
@@ -784,6 +807,13 @@ const writingViews: WritingView[] = writingsData.writings
     albumTitle:
       item.album ??
       (item.albumId === undefined ? undefined : albumTitlesById.get(item.albumId)),
+    includes: item.includes.map((include) => ({
+      year: include.year,
+      album:
+        include.album ??
+        (include.albumId === undefined ? undefined : albumTitlesById.get(include.albumId)),
+      albumId: include.albumId,
+    })),
   }))
   .sort((a, b) => (a.year ?? Number.POSITIVE_INFINITY) - (b.year ?? Number.POSITIVE_INFINITY));
 
@@ -793,6 +823,27 @@ export type WritingYear = {
 };
 
 export const writings: WritingView[] = writingViews;
+
+/** 在创作年表里找不到记录的作品：编号、站内作品、曲名三样都对不上创作条目 */
+export function unclearWritings(): WritingView[] {
+  const tracked = new Set<string>();
+  const trackedTitles = new Set<string>();
+  for (const item of compositionsData.compositions) {
+    trackedTitles.add(item.title.trim());
+    if (item.number?.v1) for (const value of Array.isArray(item.number.v1) ? item.number.v1 : [item.number.v1]) tracked.add(value);
+    if (item.number?.v2) for (const value of Array.isArray(item.number.v2) ? item.number.v2 : [item.number.v2]) tracked.add(value);
+    if (item.songId) tracked.add(item.songId);
+  }
+  return writingViews
+    .filter(
+      (view) =>
+        (view.qf === undefined || !tracked.has(view.qf)) &&
+        (view.songId === undefined || !tracked.has(view.songId)) &&
+        view.sameAs === undefined &&
+        !trackedTitles.has(view.title.trim()),
+    )
+    .sort((a, b) => (a.year ?? Number.POSITIVE_INFINITY) - (b.year ?? Number.POSITIVE_INFINITY));
+}
 
 /** 按发表年分组；年份未详的归入最后一组 */
 export function writingYears(): WritingYear[] {
@@ -805,4 +856,3 @@ export function writingYears(): WritingYear[] {
   }
   return groups;
 }
-

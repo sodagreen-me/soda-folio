@@ -43,6 +43,9 @@ songs:
         kind: studio
         albumId: fei-yu-single
         releasedAt: 2004-07-17
+        credits:
+          composer:
+            - 吴青峰
   - id: fei-yu
     title: 飞鱼
     aliases:
@@ -211,21 +214,41 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 6:01
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 漂浮（苏打绿版）
         kind: rerecorded
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 6:05
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: pei-wo-ge-chang-rerecorded-1
         title: 漂浮（Soda Version）（苏打绿版）
         kind: rerecorded
         albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: pei-wo-ge-chang-6
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
   - id: pin-l
     title: 频率
     aliases:
@@ -236,21 +259,41 @@ songs:
         albumId: sodagreen-2005
         releasedAt: 2005-09-03
         duration: 5:47
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 频率（苏打绿版）
         kind: rerecorded
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
         duration: 5:49
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: er-shi-nian-yi-ke-12
         kind: live
         title: 频率（二十年一刻Live）
         albumId: er-shi-nian-yi-ke
         releasedAt: 2025-10-31
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: pei-wo-ge-chang-12
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
   - id: ni-o
     title: 你喔！
     aliases:
@@ -525,15 +568,30 @@ songs:
         releasedAt: 2006-10-20
         duration: 3:24
         isrc: TWF670600305
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 暂时失控（苏打绿版）
         kind: rerecorded
         albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: pei-wo-ge-chang-2
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
   - id: bei-yu-kun-zhu-de-cheng-shi
     title: 被雨困住的城市
     versions:
@@ -605,6 +663,9 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 吵（苏打绿版）
         kind: rerecorded
@@ -613,6 +674,9 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+            - 史俊威
+          composer:
+            - 史俊威
       - id: dong-wei-liao-rerecorded-3
         title: 吵（故事未了版）
         kind: studio
@@ -621,6 +685,9 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+            - 史俊威
+          composer:
+            - 史俊威
   - id: bei-zhe-ni
     title: 背着你
     aliases:
@@ -767,12 +834,22 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 4:10
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 四季狂想（苏打绿版）
         kind: rerecorded
         albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 4:10
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
   - id: zuo-bian
     title: 左边
     aliases:
@@ -907,12 +984,22 @@ songs:
         albumId: wu-yu-lun-bi-de-mei-li
         releasedAt: 2007-11-02
         duration: 4:56
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 简单生活（苏打绿版）
         kind: rerecorded
         albumId: wu-yu-lun-bi-de-mei-li-rerecorded
         releasedAt: 2023-02-03
         duration: 5:56
+        credits:
+          lyricist:
+            - 史俊威
+          composer:
+            - 史俊威
   - id: cheng-shi
     title: 城市
     versions:
@@ -1107,12 +1194,18 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 1:03
+        credits:
+          composer:
+            - 吴青峰
       - id: rerecorded
         title: ・
         kind: studio
         albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 1:04
+        credits:
+          composer:
+            - 吴青峰
   - id: ge-zhan-ting-kao
     title: 各站停靠：
     versions:
@@ -1224,12 +1317,18 @@ songs:
         albumId: chun-ri-guang
         releasedAt: 2009-05-08
         duration: 0:19
+        credits:
+          composer:
+            - 苏打绿
       - id: rerecorded
         title: ・・
         kind: studio
         albumId: chun-ri-guang-rerecorded
         releasedAt: 2024-05-03
         duration: 0:19
+        credits:
+          composer:
+            - 苏打绿
   - id: xi-xi-zhi-hou
     title: 嬉戏之后
     aliases:
@@ -1359,11 +1458,17 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:18
+        credits:
+          lyricist:
+            - 吴青峰
       - id: rerecorded
         title: ／
         kind: studio
         albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
+        credits:
+          lyricist:
+            - 吴青峰
   - id: chan-xiang
     title: 蝉想
     aliases:
@@ -1419,16 +1524,31 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 4:26
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 苏打绿
       - id: rerecorded
         title: 包围（苏打绿版）
         kind: rerecorded
         albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 苏打绿
       - id: live-in-the-pool-2
         kind: live
         albumId: live-in-the-pool
         releasedAt: 2024-07-19
         title: 包围 Surround（Live in The Pool）
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 苏打绿
   - id: yu-hua-yuan
     title: 御花园
     aliases:
@@ -1463,11 +1583,17 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:14
+        credits:
+          lyricist:
+            - 吴青峰
       - id: rerecorded
         title: ／／
         kind: studio
         albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
+        credits:
+          lyricist:
+            - 吴青峰
   - id: bi-de-yu-lang
     title: 彼得与狼
     aliases:
@@ -1526,6 +1652,12 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 3:46
+        credits:
+          lyricist:
+            - 吴青峰
+            - 林暐哲
+          composer:
+            - 史俊威
   - id: kou-bai-ying-wen-shi-3
     title: 口白 - 英文诗 3
     kind: narration
@@ -1535,11 +1667,17 @@ songs:
         albumId: xia-kuang-re
         releasedAt: 2009-09-11
         duration: 0:14
+        credits:
+          lyricist:
+            - 吴青峰
       - id: rerecorded
         title: ／／／
         kind: studio
         albumId: xia-kuang-re-rerecorded
         releasedAt: 2024-08-30
+        credits:
+          lyricist:
+            - 吴青峰
   - id: kuang-re
     title: 狂热
     aliases:
@@ -1553,6 +1691,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 狂热（苏打绿版）
         kind: rerecorded
@@ -1561,6 +1701,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
       - id: er-shi-nian-yi-ke-8
         kind: live
         title: 狂热（二十年一刻Live）
@@ -1569,6 +1711,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
       - id: live-in-the-pool-1
         kind: live
         albumId: live-in-the-pool
@@ -1577,6 +1721,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
       - id: shi-nian-yi-ke-10
         kind: live
         albumId: shi-nian-yi-ke
@@ -1585,6 +1731,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
   - id: shan-dong
     title: 煽动
     aliases:
@@ -1598,6 +1746,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
       - id: rerecorded
         title: 煽动（苏打绿版）
         kind: rerecorded
@@ -1606,6 +1756,8 @@ songs:
         credits:
           lyricist:
             - 吴青峰
+          composer:
+            - 史俊威
   - id: jin-wei-lai
     title: 近未来
     aliases:
@@ -2508,16 +2660,31 @@ songs:
         albumId: wo-de-wei-lai-bu-shi-meng
         releasedAt: 2006-12-15
         artist: 苏打绿/阿霈乐团
+        credits:
+          lyricist:
+            - 陈家丽
+          composer:
+            - 翁孝良
       - id: wo-de-wei-lai-bu-shi-meng-2
         kind: studio
         albumId: wo-de-wei-lai-bu-shi-meng
         releasedAt: 2006-12-15
         artist: 苏打绿
+        credits:
+          lyricist:
+            - 陈家丽
+          composer:
+            - 翁孝良
       - id: xiao-yu-zhou-rerecorded-x12
         kind: live
         title: 我的未来不是梦（Live in Summer）
         albumId: xiao-yu-zhou-rerecorded
         releasedAt: 2022-02-18
+        credits:
+          lyricist:
+            - 陈家丽
+          composer:
+            - 翁孝良
   - id: lan-yan-jing
     title: 蓝眼睛
     versions:
@@ -2982,11 +3149,21 @@ songs:
         albumId: kong-qi-zhong-de-shi-ting-ep
         releasedAt: 2004-05-30
         title: Air（Remix）
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
       - id: sodagreen-2005-rerecorded-f17
         kind: rerecorded
         title: Air（苏打绿版）
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
   - id: zun-yu
     title: 鳟鱼
     versions:
@@ -2994,11 +3171,21 @@ songs:
         kind: studio
         albumId: fei-yu-single
         releasedAt: 2004-07-17
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
       - id: sodagreen-2005-rerecorded-f13
         kind: rerecorded
         title: 鳟鱼（苏打绿版）
         albumId: sodagreen-2005-rerecorded
         releasedAt: 2022-01-13
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
   - id: believe-in-music
     title: Believe In Music
     versions:
@@ -3094,11 +3281,21 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 姚谦
+          composer:
+            - 蔡健雅
       - id: pei-wo-ge-chang-rerecorded-f5
         kind: rerecorded
         title: 记念（苏打绿版）
         albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
+        credits:
+          lyricist:
+            - 姚谦
+          composer:
+            - 蔡健雅
   - id: creep
     title: Creep
     versions:
@@ -3106,6 +3303,13 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - Thom Yorke
+          composer:
+            - Radiohead
+            - Albert Hammond
+            - Mike Hazlewood
   - id: wo-zhi-zai-hu-ni
     title: 我只在乎你
     versions:
@@ -3113,11 +3317,21 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 慎芝
+          composer:
+            - 三木刚
       - id: pei-wo-ge-chang-rerecorded-f9
         kind: rerecorded
         title: 我只在乎你（苏打绿版）
         albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
+        credits:
+          lyricist:
+            - 慎芝
+          composer:
+            - 三木刚
   - id: ni-nan
     title: 呢喃
     versions:
@@ -3125,11 +3339,21 @@ songs:
         kind: live
         albumId: pei-wo-ge-chang
         releasedAt: 2008-05-02
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
       - id: pei-wo-ge-chang-rerecorded-f1
         kind: rerecorded
         title: 呢喃（苏打绿版）
         albumId: pei-wo-ge-chang-rerecorded
         releasedAt: 2023-02-17
+        credits:
+          lyricist:
+            - 吴青峰
+          composer:
+            - 吴青峰
   - id: pei-wo-ge-chang
     title: 陪我歌唱
     versions:

@@ -262,13 +262,27 @@ export const writingSchema = z
     album: z.string().optional(),
     /** 站内发行物 id；有专辑页时填，表里的专辑名就变成链接 */
     albumId: z.string().optional(),
-    /** 创作年份，单列一栏 */
-    created: z.number().int().min(1980).max(2100).optional(),
+    /** 创作年份，单列一栏；跨年写成 2008-2009 */
+    created: z
+      .union([z.number().int().min(1980).max(2100), z.string().regex(/^\d{4}-\d{4}$/, '跨年写成 2008-2009')])
+      .optional(),
     note: z.string().optional(),
+    /** 后续收录；表里拼在备注后面 */
+    includes: z
+      .array(
+        z.object({
+          year: z.number().int().optional(),
+          album: z.string().optional(),
+          albumId: z.string().optional(),
+        }),
+      )
+      .default([]),
     /** 创作光谱编号，形如 qf.278；必须能在 compositions.yaml 里找到 */
     qf: nonEmpty.optional(),
     /** 站内作品 id；填了就必须存在，且署名里有吴青峰 */
     songId: z.string().optional(),
+    /** 与创作光谱里某条是同一首创作（如原曲与改编），填那条创作的 id */
+    sameAs: z.string().optional(),
   })
   .refine((item) => item.lyric || item.music, { message: '作词与作曲至少要有一项' });
 export type Writing = z.infer<typeof writingSchema>;

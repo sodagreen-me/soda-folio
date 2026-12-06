@@ -2,13 +2,15 @@
 import Title from './Title.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
 import { toHant } from '../lib/zh';
-import type { CompositionView, CompositionYear } from '../lib/data';
+import type { CompositionView, CompositionYear, WritingView } from '../lib/data';
 
 interface Props {
   groups: CompositionYear[];
+  /** 在创作年表里找不到记录的作品，单独排在表尾的「未明确」小节 */
+  unclear?: WritingView[];
 }
 
-const { groups } = Astro.props;
+const { groups, unclear = [] } = Astro.props;
 const lang = DEFAULT_LANG;
 
 /** 词曲两格给读屏用的完整说法 */
@@ -17,15 +19,16 @@ function zhAttrs(text: string) {
   return { 'data-zh': true, 'data-hans': text, 'data-hant': toHant(text) };
 }
 
-/** 备注里可以用〈标题|songId〉指向站内作品 */
+/** 备注里可以用〈标题|songId〉指向站内作品，用《专辑|albumId》指向站内发行物 */
 function noteSegments(note: string) {
-  const pattern = /〈([^|〉]+)\|([a-z0-9-]+)〉/g;
-  const parts: { text?: string; title?: string; id?: string }[] = [];
+  const pattern = /〈([^|〉]+)\|([a-z0-9-]+)〉|《([^|》]+)\|([a-z0-9-]+)》/g;
+  const parts: { text?: string; title?: string; id?: string; album?: string; albumId?: string }[] = [];
   let last = 0;
   let hit: RegExpExecArray | null;
   while ((hit = pattern.exec(note))) {
     if (hit.index > last) parts.push({ text: note.slice(last, hit.index) });
-    parts.push({ title: hit[1], id: hit[2] });
+    if (hit[1] !== undefined) parts.push({ title: hit[1], id: hit[2] });
+    else parts.push({ album: hit[3], albumId: hit[4] });
     last = hit.index + hit[0].length;
   }
   if (last < note.length) parts.push({ text: note.slice(last) });
@@ -33,6 +36,13 @@ function noteSegments(note: string) {
 }
 
 function marksLabel(row: CompositionView): string {
+  const parts: string[] = [];
+  if (row.lyric) parts.push(t(lang, 'spectrum.lyricLong'));
+  if (row.music) parts.push(t(lang, 'spectrum.musicLong'));
+  return parts.join('、');
+}
+
+function writingMarksLabel(row: WritingView): string {
   const parts: string[] = [];
   if (row.lyric) parts.push(t(lang, 'spectrum.lyricLong'));
   if (row.music) parts.push(t(lang, 'spectrum.musicLong'));
@@ -124,7 +134,7 @@ function marksLabel(row: CompositionView): string {
 
               {(row.includes.length > 0 || row.note) && (
                 <span class="comp-note">
-                  {row.note && noteSegments(row.note).map((seg) => seg.id ? <a class="comp-album" href={`/lyrics/${seg.id}`}>〈<Title text={seg.title ?? ''} />〉</a> : <span {...zhAttrs(seg.text ?? '')}>{seg.text}</span>)}{row.includes.length > 0 && row.note && '；'}{row.includes.map((include, index) => (
+                  {row.note && noteSegments(row.note).map((seg) => seg.id ? <a class="comp-album" href={`/lyrics/${seg.id}`}>〈<Title text={seg.title ?? ''} />〉</a> : seg.albumId ? <a class="comp-album" href={`/albums/${seg.albumId}`}>《<Title text={seg.album ?? ''} />》</a> : <span {...zhAttrs(seg.text ?? '')}>{seg.text}</span>)}{row.includes.length > 0 && row.note && '；'}{row.includes.map((include, index) => (
                     <Fragment>{index > 0 && '；'}{include.year && <span class="comp-year-num">{include.year}</span>}<span data-i18n="spectrum.includedIn">{t(lang, 'spectrum.includedIn')}</span>{include.albumId ? <a class="comp-album" href={`/albums/${include.albumId}`}>《<Title text={include.album ?? ''} />》</a> : include.album ? <span class="comp-album">《<Title text={include.album} />》</span> : null}</Fragment>
                   ))}
                 </span>
@@ -135,6 +145,77 @@ function marksLabel(row: CompositionView): string {
       </section>
     ))
   }
+    {
+      unclear.length > 0 && (
+        <section id="y-unclear" class="scroll-mt-24">
+          <h2 class="comp-year">
+            <span data-i18n="spectrum.unclear">{t(lang, 'spectrum.unclear')}</span>
+            <span class="comp-count tabular-nums">
+              {unclear.length}
+              <span data-i18n="spectrum.unitSongs"> {t(lang, 'spectrum.unitSongs')}</span>
+            </span>
+          </h2>
+
+          <div class="comp-head">
+            <span data-i18n="spectrum.colNumber">{t(lang, 'spectrum.colNumber')}</span>
+            <span data-i18n="spectrum.colTitle">{t(lang, 'spectrum.colTitle')}</span>
+            <span data-i18n="writings.colYear">{t(lang, 'writings.colYear')}</span>
+            <span data-i18n="spectrum.colNote">{t(lang, 'spectrum.colNote')}</span>
+          </div>
+
+          <ul class="m-0 list-none border-t border-line p-0">
+            {unclear.map((row) => (
+              <li class="comp-row border-b border-line">
+                <span class="comp-no">
+                  <span class="text-muted/50">—</span>
+                </span>
+
+                <span class="comp-title">
+                  {row.song ? (
+                    <a href={`/lyrics/${row.song.id}`} class="comp-title-link">
+                      <Title text={row.title} />
+                    </a>
+                  ) : (
+                    <span class="comp-title-text"><Title text={row.title} /></span>
+                  )}
+                  <span class="comp-marks" role="img" aria-label={writingMarksLabel(row)}>
+                    {row.lyric && (
+                      <span data-i18n="spectrum.lyric" aria-hidden="true">
+                        {t(lang, 'spectrum.lyric')}
+                      </span>
+                    )}
+                    {row.music && (
+                      <span data-i18n="spectrum.music" aria-hidden="true">
+                        {t(lang, 'spectrum.music')}
+                      </span>
+                    )}
+                  </span>
+                </span>
+
+                <span class="comp-first">
+                  {row.year && <span class="comp-first-year">{row.year}</span>}
+                  <Title text={row.by} />
+                  {row.albumTitle &&
+                    (row.albumId ? (
+                      <a class="comp-album" href={`/albums/${row.albumId}`}>
+                        《<Title text={row.albumTitle} />》
+                      </a>
+                    ) : (
+                      <span class="comp-album">《<Title text={row.albumTitle} />》</span>
+                    ))}
+                </span>
+
+                {row.note && (
+                  <span class="comp-note">
+                    <span {...zhAttrs(row.note)}>{row.note}</span>
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 </div>
 
 <style>

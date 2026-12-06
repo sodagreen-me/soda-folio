@@ -116,6 +116,7 @@ compositions:
     lyric: true
     music: false
     songId: chao
+    note: 与史俊威共同作词
   - id: xiang-dui-lun-i
     title: 相对论I
     created: 2001
@@ -355,7 +356,10 @@ compositions:
     music: true
     number: { v2: qf.91 }
     songId: fei-luo-meng-xiao-jie
-    note: 2004 年为舞台剧《踏青去》谱曲
+    first: { year: 2004, by: 舞台剧《踏青去》, album: 陈建骐剧场音乐记录 9 }
+    note: 2004 年为舞台剧《踏青去》谱曲；与周蓝萍共同作曲
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
   - id: wo-hui-wo-hui
     title: 我会我会
     created: 2004
@@ -363,7 +367,10 @@ compositions:
     music: true
     number: { v2: qf.92 }
     songId: wo-hui-wo-hui
+    first: { year: 2004, by: 舞台剧《踏青去》, album: 陈建骐剧场音乐记录 9 }
     note: 2004 年写前半，2020 年完成
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
   - id: chuang
     title: 窗
     created: 2004
@@ -602,6 +609,7 @@ compositions:
     lyric: true
     music: false
     first: { year: 2007, by: 王菀之, album: 王菀之Ivana首张国语创作专辑 }
+    note: 王菀之作英文词部分
   - id: xue-hui
     title: 学会
     created: 2007
@@ -797,9 +805,7 @@ compositions:
     lyric: true
     music: false
     songId: wu-mian
-    note: 台语版，与林暐哲共同作词，国语版
-    includes:
-      - { year: 2010, albumId: shi-nian-yi-ke }
+    note: 台语版，与林暐哲共同作词；国语版 2010 收录于《十年一刻|shi-nian-yi-ke》
   - id: kuang-re
     title: 狂热
     created: 2008-2009
@@ -818,3 +824,12 @@ compositions:
     lyric: true
     music: true
     songId: jin-wei-lai
+  - id: ni-nan
+    title: 呢喃
+    created: 2002
+    lyric: true
+    music: true
+    number: { v2: qf.32 }
+    first: { year: 2008, by: 苏打绿, album: 陪我歌唱, albumId: pei-wo-ge-chang }
+    songId: ni-nan
+    note: 创作年份据编号推算

@@ -15,6 +15,7 @@
 #   note     备注原文
 #   qf       创作光谱编号（qf.278）；必须能在 compositions.yaml 里找到，否则构建失败
 #   songId   站内作品 id；填了就必须存在，且该作品署名里要有吴青峰
+#   sameAs   与创作光谱某条是同一首（原曲/改编）：填那条创作的 id，不填则整首当作未明确
 #
 # 同一年内保持文件里的书写顺序，页面上照抄这个顺序。
 writings:
@@ -27,6 +28,9 @@ writings:
     created: 2000
     qf: qf.1
     songId: kui
+    includes:
+      - { year: 2005, albumId: sodagreen-2005 }
+      - { year: 2019, albumId: kui-ji-mo-de-shi-hou }
   - title: 空气中的视听与幻觉
     year: 2004
     by: 苏打绿
@@ -45,6 +49,8 @@ writings:
     albumId: fei-yu-single
     created: 2002
     songId: fei-yu
+    includes:
+      - { year: 2005, albumId: sodagreen-2005 }
   - title: Believe In Music
     year: 2004
     by: 苏打绿
@@ -72,3 +78,752 @@ writings:
     albumId: believe-in-music
     created: 2003
     songId: i-don-t-care
+  - title: 费洛蒙小姐
+    year: 2004
+    by: 舞台剧《踏青去》
+    music: true
+    album: 陈建骐剧场音乐记录 9《踏青去》
+    created: 2004
+    note: 2004 年为舞台剧《踏青去》谱曲；与周蓝萍共同作曲
+    qf: qf.91
+    songId: fei-luo-meng-xiao-jie
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 我会我会
+    year: 2004
+    by: 舞台剧《踏青去》
+    music: true
+    album: 陈建骐剧场音乐记录 9《踏青去》
+    created: 2004
+    note: 2004 年写前半，2020 年完成
+    qf: qf.92
+    songId: wo-hui-wo-hui
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 没道理
+    year: 2004
+    by: 刘若英
+    lyric: true
+    album: 听说？
+  - title: 后悔莫及
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2000
+    songId: hou-hui-mo-ji
+  - title: oh oh oh oh……
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2003
+    songId: oh-oh-oh-oh
+  - title: That Moment Is Over
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2003
+    songId: that-moment-is-over
+  - title: 是我的海
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2003
+    songId: shi-wo-de-hai
+  - title: 你喔！
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2003
+    songId: ni-o
+  - title: 降落练习存在孪生基因
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2000
+    songId: jiang-luo-lian-xi-cun-zai-luan-sheng-ji-yin
+  - title: 相对论IV
+    year: 2005
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 苏打绿
+    albumId: sodagreen-2005
+    created: 2001
+    songId: xiang-dui-lun-iv
+  - title: 迟到千年
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 迟到千年
+    albumId: chi-dao-qian-nian
+    created: 2000
+    note: 也收录于大学毕业设计手工EP
+    qf: qf.9
+    songId: chi-dao-qian-nian
+  - title: 坠落
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 迟到千年
+    albumId: chi-dao-qian-nian
+    created: 2000
+    songId: zhui-luo
+    includes:
+      - { year: 2006, albumId: xiao-yu-zhou }
+  - title: You are, you will
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2004
+    songId: you-are-you-will
+  - title: 小宇宙
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2003
+    songId: xiao-yu-zhou
+  - title: 小情歌
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2004
+    songId: xiao-qing-ge
+  - title: 符号
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2003
+    songId: fu-hao
+  - title: 被雨困住的城市
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2003
+    songId: bei-yu-kun-zhu-de-cheng-shi
+  - title: 已经
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2004
+    songId: yi-jing
+  - title: 背着你
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2004
+    songId: bei-zhe-ni
+  - title: 无言歌
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2003
+    songId: wu-yan-ge
+  - title: 吵
+    year: 2006
+    by: 苏打绿
+    lyric: true
+    album: 小宇宙
+    albumId: xiao-yu-zhou
+    created: 2001
+    note: 与史俊威共同作词
+    songId: chao
+  - title: 梦河
+    year: 2006
+    by: 舞台剧《三姐妹》
+    music: true
+    created: 2006
+  - title: 女爵
+    year: 2006
+    by: 杨乃文
+    lyric: true
+    music: true
+    album: 女爵
+    created: 2004
+  - title: 绿色机密
+    year: 2005
+    by: 几米
+    lyric: true
+    music: true
+    album: 微笑的鱼
+    note: 与陈建骐共同作曲
+  - title: 不同
+    year: 2006
+    by: 潘玮仪
+    lyric: true
+    music: true
+    album: 把全世界放手中
+    created: 2006
+    sameAs: xi-xi-zhi-hou
+    note: 原曲，后改编为〈嬉戏之后〉
+  - title: 风景
+    year: 2005
+    by: Jennifer Chu
+    lyric: true
+    created: 2005
+  - title: 蓝眼睛
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 蓝眼睛
+    albumId: lan-yan-jing
+    created: 2003
+    qf: qf.60
+    songId: lan-yan-jing
+  - title: 游乐
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2001
+    qf: qf.17
+    songId: you-le
+  - title: 花茶
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2002
+    qf: qf.35
+    songId: hua-cha
+  - title: 左边
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2003
+    qf: qf.62
+    songId: zuo-bian
+  - title: 无与伦比的美丽
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2004
+    qf: qf.101
+    songId: wu-yu-lun-bi-de-mei-li
+  - title: 白日出没的月球
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2002
+    qf: qf.54
+    songId: bai-ri-chu-mo-de-yue-qiu
+  - title: 这天
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2007
+    qf: qf.137
+    songId: zhe-tian
+  - title: 城市
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2003
+    qf: qf.80
+    songId: cheng-shi
+  - title: 相信
+    year: 2007
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 无与伦比的美丽
+    albumId: wu-yu-lun-bi-de-mei-li
+    created: 2002
+    qf: qf.38
+    songId: xiang-xin
+  - title: 爱人动物
+    year: 2007
+    by: 许茹芸
+    lyric: true
+    music: true
+    album: 北纬66度
+    created: 2004
+    songId: ai-ren-dong-wu
+    includes:
+      - { year: 2008, albumId: pei-wo-ge-chang }
+  - title: 飞行时光
+    year: 2007
+    by: 许茹芸
+    lyric: true
+    music: true
+    album: 北纬66度
+    created: 2004
+    note: 原名〈隐形翅膀〉
+  - title: 是爱
+    year: 2007
+    by: 王菀之
+    lyric: true
+    album: 王菀之Ivana首张国语创作专辑
+    created: 2007
+  - title: 爱与奇异果
+    year: 2007
+    by: 王菀之
+    lyric: true
+    album: 王菀之Ivana首张国语创作专辑
+    created: 2007
+    note: 王菀之作英文词部分
+  - title: 学会
+    year: 2007
+    by: 王菀之
+    lyric: true
+    album: 王菀之Ivana首张国语创作专辑
+    created: 2007
+  - title: 冬梦
+    year: 2007
+    by: 王菀之
+    lyric: true
+    album: 王菀之Ivana首张国语创作专辑
+    created: 2007
+  - title: 迷湖
+    year: 2007
+    by: 王菀之
+    lyric: true
+    album: 王菀之Ivana首张国语创作专辑
+    created: 2007
+  - title: 沙滩上的佛洛一德
+    year: 2007
+    by: 几米
+    music: true
+    album: 幸运儿 音乐剧原声
+    created: 2005
+    qf: qf.117
+    songId: sha-tan-shang-de-fo-luo-yi-de
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 我一直记挂着那个被他旋转着雨中操场
+    year: 2007
+    by: 几米
+    music: true
+    album: 幸运儿 音乐剧原声
+    note: 与陈建骐共同作曲
+  - title: 雨中的操场
+    year: 2007
+    by: 几米
+    music: true
+    album: 幸运儿 音乐剧原声
+    created: 2005
+    songId: yu-zhong-de-cao-chang
+    includes:
+      - { year: 2010, albumId: shi-nian-yi-ke }
+  - title: 心里有鬼
+    year: 2007
+    by: 左光平
+    music: true
+    album: I start to…
+    created: 2007
+  - title: 穿墙人
+    year: 2007
+    by: 路嘉欣
+    music: true
+    album: 穿墙人 电影原声带
+    created: 2007
+    qf: qf.127
+    songId: chuan-qiang-ren
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 呢喃
+    year: 2008
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 陪我歌唱
+    albumId: pei-wo-ge-chang
+    created: 2002
+    qf: qf.32
+    note: 创作年份据编号推算
+    songId: ni-nan
+  - title: 陪我歌唱
+    year: 2008
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 陪我歌唱
+    albumId: pei-wo-ge-chang
+    created: 2007
+    qf: qf.139
+    songId: pei-wo-ge-chang
+  - title: 等
+    year: 2008
+    by: 袁泉
+    lyric: true
+    album: Short Stay No.1 台北
+    created: 2008-2009
+    qf: qf.140
+    songId: deng
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 带我走
+    year: 2008
+    by: 杨丞琳
+    lyric: true
+    music: true
+    album: 半熟宣言
+    created: 2008-2009
+    note: 两版歌词
+  - title: 多希望你在
+    year: 2008
+    by: 萧敬腾
+    lyric: true
+    music: true
+    album: 萧敬腾
+    created: 2000
+  - title: 17号-但是梦只会更远
+    year: 2008
+    by: 几米
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    note: 与陈建骐共同作曲
+  - title: 快乐颂
+    year: 2008
+    by: 几米
+    lyric: true
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    qf: qf.142
+    note: 与李格弟共同作词
+    songId: kuai-le-song
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - title: 被雨伤透
+    year: 2008
+    by: 几米
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    qf: qf.144
+    songId: bei-yu-shang-tou
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - title: 游荡~不能遗忘的全部都在左边
+    year: 2008
+    by: 几米
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    qf: qf.145
+    songId: you-dang-bu-neng-yi-wang-de-quan-bu-dou-zai-zuo-bian
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - title: 在你生命中打一个岔
+    year: 2008
+    by: 几米
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    qf: qf.143
+    songId: zai-ni-sheng-ming-zhong-da-yi-ge-cha
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - title: 奇异的城市
+    year: 2008
+    by: 几米
+    lyric: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+  - title: 罗生门
+    year: 2008
+    by: 吴青峰
+    lyric: true
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2003
+    qf: qf.64
+    songId: luo-sheng-men
+    includes:
+      - { year: 2023, albumId: pei-wo-ge-chang-rerecorded }
+  - title: 低低星垂
+    year: 2008
+    by: 几米
+    music: true
+    album: 向左走·向右走 音乐剧配乐专辑
+    created: 2008-2009
+    qf: qf.148
+    songId: di-di-xing-chui
+    includes:
+      - { year: 2020, albumId: ce-ye-yi-yi-yu-yi }
+  - title: 融雪之前
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: rong-xue-zhi-qian
+  - title: 牧神搭上春色的火车，而
+    year: 2009
+    by: 苏打绿
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: mu-shen-da-shang-chun-se-de-huo-che-er
+  - title: 日光
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: ri-guang
+  - title: 在我们之间
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2004
+    note: 原名〈We〉
+    songId: zai-wo-men-zhi-jian
+  - title: 各站停靠：
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: ge-zhan-ting-kao
+  - title: 一千座喷泉
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: yi-qian-zuo-pen-quan
+  - title: 交响梦
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: jiao-xiang-meng
+  - title: 异次元的玫瑰
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: yi-ci-yuan-de-mei-gui
+  - title: 嬉戏之后
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2006
+    note: 原曲是写给潘玮仪的〈不同〉，后改编为嬉戏之后
+    songId: xi-xi-zhi-hou
+  - title: 早点回家
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 春・日光
+    albumId: chun-ri-guang
+    created: 2008-2009
+    songId: zao-dian-hui-jia
+  - title: 掌声落下
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: zhang-sheng-luo-xia
+  - title: 他夏了夏天
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: ta-xia-le-xia-tian
+  - title: 蝉想
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: chan-xiang
+  - title: 包围
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    note: 苏打绿共同作曲
+    songId: bao-wei
+  - title: 御花园
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: yu-hua-yuan
+  - title: 彼得与狼
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: bi-de-yu-lang
+  - title: 共舞
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: gong-wu
+  - title: 无眠
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    note: 台语版，与林暐哲共同作词
+    songId: wu-mian
+  - title: 狂热
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: kuang-re
+  - title: 煽动
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: shan-dong
+  - title: 近未来
+    year: 2009
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 夏／狂热
+    albumId: xia-kuang-re
+    created: 2008-2009
+    songId: jin-wei-lai
+  - title: 这样的一个麻烦
+    year: 2009
+    by: 陈奕迅
+    lyric: true
+    music: true
+    album: 上五楼的快活
+    created: 2003
+  - title: 谋情害命
+    year: 2009
+    by: 陈奕迅
+    music: true
+    album: 上五楼的快活
+  - title: 掉了
+    year: 2009
+    by: 张惠妹
+    lyric: true
+    music: true
+    album: 阿密特
+    created: 2002
+  - title: 开机关机
+    year: 2009
+    by: DJ Tommy feat. 范晓萱
+    lyric: true
+    album: Vinyl-CD-MP3
+    note: 与狗狗共同作词
+  - title: 什么什么
+    year: 2009
+    by: 尚雯婕
+    lyric: true
+    music: true
+    album: 时代女性
+    created: 2004

@@ -4,7 +4,7 @@ import CompositionTable from '../components/CompositionTable.astro';
 import WritingTable from '../components/WritingTable.astro';
 import EmptyState from '../components/EmptyState.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import { compositionYears, compositions, writingYears, writings } from '../lib/data';
+import { compositionYears, compositions, unclearWritings, writingYears, writings } from '../lib/data';
 
 const lang = DEFAULT_LANG;
 
@@ -12,6 +12,8 @@ const groups = compositionYears();
 const total = groups.reduce((sum, group) => sum + (group.total ?? group.rows.length), 0);
 const approx = groups.some((group) => group.approx);
 const years = groups.flatMap((group) => (group.year === null ? [] : [group.year]));
+
+const unclear = unclearWritings();
 
 const releaseGroups = writingYears();
 const releaseYears = releaseGroups.flatMap((group) => (group.year === null ? [] : [group.year]));
@@ -83,13 +85,18 @@ const releaseTotal = writings.length;
                   {year}
                 </a>
               ))}
+              {unclear.length > 0 && (
+                <a href="#y-unclear" class="text-muted hover:text-brand hover:no-underline">
+                  {t(lang, 'spectrum.unclear')}
+                </a>
+              )}
               <span class="ml-auto text-muted">
                 {t(lang, 'spectrum.count', { n: `${total}${approx ? '+' : ''}` })}
               </span>
             </nav>
           )}
 
-          <CompositionTable groups={groups} />
+          <CompositionTable groups={groups} unclear={unclear} />
 
           <p class="mt-9 text-[11.5px] leading-relaxed text-muted" data-i18n="spectrum.note">
             {t(lang, 'spectrum.note')}
