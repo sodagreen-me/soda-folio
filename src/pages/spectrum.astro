@@ -1,15 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CompositionTable from '../components/CompositionTable.astro';
+import WritingTable from '../components/WritingTable.astro';
 import EmptyState from '../components/EmptyState.astro';
 import { DEFAULT_LANG, t } from '../i18n/ui';
-import { compositionYears, compositions } from '../lib/data';
+import { compositionYears, compositions, writingYears, writings } from '../lib/data';
 
 const lang = DEFAULT_LANG;
+
 const groups = compositionYears();
 const total = groups.reduce((sum, group) => sum + (group.total ?? group.rows.length), 0);
 const approx = groups.some((group) => group.approx);
 const years = groups.flatMap((group) => (group.year === null ? [] : [group.year]));
+
+const releaseGroups = writingYears();
+const releaseYears = releaseGroups.flatMap((group) => (group.year === null ? [] : [group.year]));
+const releaseTotal = writings.length;
 ---
 
 <BaseLayout title={t(lang, 'spectrum.title')}>
@@ -20,47 +26,188 @@ const years = groups.flatMap((group) => (group.year === null ? [] : [group.year]
   >
     {t(lang, 'spectrum.title')}
   </h1>
-  <p
-    class="mt-2 max-w-[34em] text-[12.5px] leading-[1.8] text-muted"
-    data-i18n="spectrum.intro"
+
+  <nav class="mt-5 flex flex-wrap gap-x-6 gap-y-1" role="tablist" aria-label={t(lang, 'spectrum.title')}>
+    <button
+      type="button"
+      role="tab"
+      id="spectrum-tab-create"
+      aria-controls="spectrum-panel-create"
+      aria-selected="true"
+      tabindex="0"
+      data-view-tab="create"
+      class="flex cursor-pointer items-baseline gap-1.5 border-b-2 border-transparent bg-transparent px-0.5 pt-1 pb-2 text-[13px] text-muted transition-colors hover:text-brand aria-selected:border-brand aria-selected:text-ink"
+    >
+      <span data-i18n="spectrum.tab.create">{t(lang, 'spectrum.tab.create')}</span>
+      <span class="text-[11px] tabular-nums text-muted">{compositions.length}</span>
+    </button>
+    <button
+      type="button"
+      role="tab"
+      id="spectrum-tab-release"
+      aria-controls="spectrum-panel-release"
+      aria-selected="false"
+      tabindex="-1"
+      data-view-tab="release"
+      class="flex cursor-pointer items-baseline gap-1.5 border-b-2 border-transparent bg-transparent px-0.5 pt-1 pb-2 text-[13px] text-muted transition-colors hover:text-brand aria-selected:border-brand aria-selected:text-ink"
+    >
+      <span data-i18n="spectrum.tab.release">{t(lang, 'spectrum.tab.release')}</span>
+      <span class="text-[11px] tabular-nums text-muted">{releaseTotal}</span>
+    </button>
+  </nav>
+
+  <section id="spectrum-panel-create" role="tabpanel" aria-labelledby="spectrum-tab-create" data-view-panel="create">
+    <p class="mt-3 mb-0 max-w-[34em] text-[12.5px] leading-[1.8] text-muted" data-i18n="spectrum.intro">
+      {t(lang, 'spectrum.intro')}
+    </p>
+
+    {
+      compositions.length === 0 ? (
+        <div class="mt-8">
+          <EmptyState
+            text={t(lang, 'spectrum.empty')}
+            textKey="spectrum.empty"
+            hint={t(lang, 'spectrum.emptyHint')}
+            hintKey="spectrum.emptyHint"
+          />
+        </div>
+      ) : (
+        <>
+          {groups.length > 1 && (
+            <nav
+              class="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[12.5px] tabular-nums"
+              aria-label={t(lang, 'spectrum.byYear')}
+            >
+              {years.map((year) => (
+                <a href={`#y-${year}`} class="text-muted hover:text-brand hover:no-underline">
+                  {year}
+                </a>
+              ))}
+              <span class="ml-auto text-muted">
+                {t(lang, 'spectrum.count', { n: `${total}${approx ? '+' : ''}` })}
+              </span>
+            </nav>
+          )}
+
+          <CompositionTable groups={groups} />
+
+          <p class="mt-9 text-[11.5px] leading-relaxed text-muted" data-i18n="spectrum.note">
+            {t(lang, 'spectrum.note')}
+          </p>
+        </>
+      )
+    }
+  </section>
+
+  <section
+    id="spectrum-panel-release"
+    role="tabpanel"
+    aria-labelledby="spectrum-tab-release"
+    data-view-panel="release"
+    hidden
   >
-    {t(lang, 'spectrum.intro')}
-  </p>
+    <p class="mt-3 mb-0 max-w-[34em] text-[12.5px] leading-[1.8] text-muted" data-i18n="writings.intro">
+      {t(lang, 'writings.intro')}
+    </p>
 
-  {
-    compositions.length === 0 ? (
-      <div class="mt-8">
-        <EmptyState
-          text={t(lang, 'spectrum.empty')}
-          textKey="spectrum.empty"
-          hint={t(lang, 'spectrum.emptyHint')}
-          hintKey="spectrum.emptyHint"
-        />
-      </div>
-    ) : (
-      <>
-        {groups.length > 1 && (
-          <nav
-            class="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[12.5px] tabular-nums"
-            aria-label={t(lang, 'spectrum.byYear')}
-          >
-            {years.map((year) => (
-              <a href={`#y-${year}`} class="text-muted hover:text-brand hover:no-underline">
-                {year}
-              </a>
-            ))}
-            <span class="ml-auto text-muted">
-              {t(lang, 'spectrum.count', { n: `${total}${approx ? '+' : ''}` })}
-            </span>
-          </nav>
-        )}
+    {
+      writings.length === 0 ? (
+        <div class="mt-8">
+          <EmptyState
+            text={t(lang, 'writings.empty')}
+            textKey="writings.empty"
+            hint={t(lang, 'writings.emptyHint')}
+            hintKey="writings.emptyHint"
+          />
+        </div>
+      ) : (
+        <>
+          {releaseGroups.length > 1 && (
+            <nav
+              class="mt-6 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-[12.5px] tabular-nums"
+              aria-label={t(lang, 'writings.byYear')}
+            >
+              {releaseYears.map((year) => (
+                <a href={`#r-${year}`} class="text-muted hover:text-brand hover:no-underline">
+                  {year}
+                </a>
+              ))}
+              <span class="ml-auto text-muted">
+                {t(lang, 'writings.count', { n: releaseTotal })}
+              </span>
+            </nav>
+          )}
 
-        <CompositionTable groups={groups} />
+          <WritingTable groups={releaseGroups} />
 
-        <p class="mt-9 text-[11.5px] leading-relaxed text-muted" data-i18n="spectrum.note">
-          {t(lang, 'spectrum.note')}
-        </p>
-      </>
-    )
-  }
+          <p class="mt-9 text-[11.5px] leading-relaxed text-muted" data-i18n="writings.note">
+            {t(lang, 'writings.note')}
+          </p>
+        </>
+      )
+    }
+  </section>
+
+  <script is:inline>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[data-view-tab]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('[data-view-panel]'));
+      if (tabs.length === 0 || panels.length === 0) return;
+
+      function activate(name, push) {
+        var matched = false;
+        tabs.forEach(function (tab) {
+          var on = tab.dataset.viewTab === name;
+          tab.setAttribute('aria-selected', on ? 'true' : 'false');
+          tab.tabIndex = on ? 0 : -1;
+          if (on) matched = true;
+        });
+        panels.forEach(function (panel) {
+          if (panel.dataset.viewPanel === name) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        });
+        if (!matched) return false;
+        if (push) history.replaceState(null, '', '#' + name);
+        return true;
+      }
+
+      function fromHash() {
+        try {
+          return decodeURIComponent((location.hash || '').replace(/^#/, ''));
+        } catch (error) {
+          return '';
+        }
+      }
+
+      // 发表年那张表的年份锚点写成 #r-2009，留着也能回到对的 tab
+      function tabOf(hash) {
+        if (hash === 'release' || /^r-/.test(hash)) return 'release';
+        return 'create';
+      }
+
+      activate(tabOf(fromHash()), false);
+
+      window.addEventListener('hashchange', function () {
+        activate(tabOf(fromHash()), false);
+      });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activate(tab.dataset.viewTab, true);
+        });
+        tab.addEventListener('keydown', function (event) {
+          var index = tabs.indexOf(tab);
+          var next = null;
+          if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+          else if (event.key === 'ArrowLeft') next = tabs[(index - 1 + tabs.length) % tabs.length];
+          else if (event.key === 'Home') next = tabs[0];
+          else if (event.key === 'End') next = tabs[tabs.length - 1];
+          if (!next) return;
+          event.preventDefault();
+          activate(next.dataset.viewTab, true);
+          next.focus();
+        });
+      });
+    })();
+  </script>
 </BaseLayout>

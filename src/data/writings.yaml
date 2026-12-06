@@ -1,0 +1,74 @@
+# 吴青峰词曲创作（按发表年）
+#
+# 一条 = 一行。维基「詞曲創作」下的四个小标题——苏打绿／鱼丁糸歌曲、吴青峰 solo 歌曲、
+# 共同发表歌曲、写给他人歌曲——在这张表里不区分类别，只按发表年排成一张大表。
+# 数据独立于 songs.yaml 与 compositions.yaml：只做互链与互相校对，不从它们推导。
+#
+# 字段说明：
+#   year     发表年份（发行年）；未发表留空，排在表尾
+#   by       歌手／发表人；舞台剧、剧目名也写这里
+#   title    歌名
+#   lyric    是否作词；music 是否作曲，至少一个为 true
+#   album    专辑名或剧目名
+#   albumId  站内发行物 id；填了专辑名就是链接，不填则纯文字
+#   created  创作年份
+#   note     备注原文
+#   qf       创作光谱编号（qf.278）；必须能在 compositions.yaml 里找到，否则构建失败
+#   songId   站内作品 id；填了就必须存在，且该作品署名里要有吴青峰
+#
+# 同一年内保持文件里的书写顺序，页面上照抄这个顺序。
+writings:
+  - title: 窥
+    year: 2001
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 少年ㄞ国
+    created: 2000
+    qf: qf.1
+    songId: kui
+  - title: 空气中的视听与幻觉
+    year: 2004
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 空气中的视听与幻觉
+    albumId: kong-qi-zhong-de-shi-ting-ep
+    created: 2002
+    songId: kong-qi-zhong-de-shi-ting-yu-huan-jue
+  - title: 飞鱼
+    year: 2004
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: 飞鱼
+    albumId: fei-yu-single
+    created: 2002
+    songId: fei-yu
+  - title: Believe In Music
+    year: 2004
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: Believe in Music
+    albumId: believe-in-music
+    created: 2004
+    songId: believe-in-music
+  - title: 蜘蛛天空
+    year: 2004
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: Believe in Music
+    albumId: believe-in-music
+    created: 2003
+    songId: zhi-zhu-tian-kong
+  - title: I Don't Care
+    year: 2004
+    by: 苏打绿
+    lyric: true
+    music: true
+    album: Believe in Music
+    albumId: believe-in-music
+    created: 2003
+    songId: i-don-t-care

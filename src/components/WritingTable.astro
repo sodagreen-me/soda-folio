@@ -1,0 +1,285 @@
+---
+import Title from './Title.astro';
+import { DEFAULT_LANG, t } from '../i18n/ui';
+import { toHant } from '../lib/zh';
+import type { WritingView, WritingYear } from '../lib/data';
+
+interface Props {
+  groups: WritingYear[];
+}
+
+const { groups } = Astro.props;
+const lang = DEFAULT_LANG;
+
+/** 数据里的中文跟着简繁切换走 */
+function zhAttrs(text: string) {
+  return { 'data-zh': true, 'data-hans': text, 'data-hant': toHant(text) };
+}
+
+function marksLabel(row: WritingView): string {
+  const parts: string[] = [];
+  if (row.lyric) parts.push(t(lang, 'spectrum.lyricLong'));
+  if (row.music) parts.push(t(lang, 'spectrum.musicLong'));
+  return parts.join('、');
+}
+---
+
+<div class="wt">
+  {
+    groups.map((group) => (
+      <section id={group.year === null ? 'r-unknown' : `r-${group.year}`} class="scroll-mt-24">
+        <h2 class="wt-year">
+          {group.year === null ? (
+            <span data-i18n="writings.unknownYear">{t(lang, 'writings.unknownYear')}</span>
+          ) : (
+            <span class="tabular-nums">{group.year}</span>
+          )}
+          <span class="wt-count tabular-nums">
+            {group.rows.length}
+            <span data-i18n="writings.unitSongs"> {t(lang, 'writings.unitSongs')}</span>
+          </span>
+        </h2>
+
+        <div class="wt-head">
+          <span data-i18n="writings.colBy">{t(lang, 'writings.colBy')}</span>
+          <span data-i18n="writings.colTitle">{t(lang, 'writings.colTitle')}</span>
+          <span data-i18n="writings.colAlbum">{t(lang, 'writings.colAlbum')}</span>
+          <span data-i18n="writings.colCreated">{t(lang, 'writings.colCreated')}</span>
+          <span data-i18n="writings.colNote">{t(lang, 'writings.colNote')}</span>
+        </div>
+
+        <ul class="m-0 list-none border-t border-line p-0">
+          {group.rows.map((row) => (
+            <li class="wt-row border-b border-line">
+              <span class="wt-by">
+                <Title text={row.by} />
+              </span>
+
+              <span class="wt-title">
+                {row.song ? (
+                  <a href={`/lyrics/${row.song.id}`} class="wt-title-link">
+                    <Title text={row.title} />
+                  </a>
+                ) : (
+                  <span class="wt-title-text">
+                    <Title text={row.title} />
+                  </span>
+                )}
+                <span class="wt-marks" role="img" aria-label={marksLabel(row)}>
+                  {row.lyric && (
+                    <span data-i18n="spectrum.lyric" aria-hidden="true">
+                      {t(lang, 'spectrum.lyric')}
+                    </span>
+                  )}
+                  {row.music && (
+                    <span data-i18n="spectrum.music" aria-hidden="true">
+                      {t(lang, 'spectrum.music')}
+                    </span>
+                  )}
+                </span>
+              </span>
+
+              <span class="wt-album">
+                {row.albumId ? (
+                  <a href={`/albums/${row.albumId}`} class="wt-album-link">
+                    <Title text={row.albumTitle ?? ''} />
+                  </a>
+                ) : row.albumTitle ? (
+                  <Title text={row.albumTitle} />
+                ) : (
+                  <span class="text-muted">—</span>
+                )}
+              </span>
+
+              <span class="wt-created tabular-nums">{row.created ?? null}</span>
+
+              <span class="wt-note">
+                {row.qf &&
+                  (row.created === undefined ? (
+                    <span class="wt-qf">{row.qf}</span>
+                  ) : (
+                    <a class="wt-qf" href={`/spectrum#y-${row.created}`}>
+                      {row.qf}
+                    </a>
+                  ))}
+                {row.qf && row.note ? '；' : null}
+                {row.note ? <span {...zhAttrs(row.note)}>{row.note}</span> : null}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</div>
+
+<style>
+  .wt-head,
+  .wt-row {
+    display: grid;
+    grid-template-columns: 4.6rem minmax(0, 1.35fr) minmax(0, 1.1fr) 3.4rem minmax(0, 1.1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+  }
+
+  .wt-year {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 2.2rem 0 0.55rem;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+  }
+
+  .wt > section:first-child .wt-year {
+    margin-top: 1.5rem;
+  }
+
+  .wt-count {
+    font-size: 10.5px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    opacity: 0.75;
+  }
+
+  .wt-head {
+    padding: 0 0.25rem 0.4rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    opacity: 0.85;
+  }
+
+  .wt-row {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .wt-by {
+    min-width: 0;
+    font-size: 11.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .wt-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    min-width: 0;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .wt-title-link,
+  .wt-title-text {
+    min-width: 0;
+  }
+
+  .wt-title-link {
+    color: var(--ink);
+  }
+
+  .wt-title-link:hover {
+    color: var(--brand);
+    text-decoration: none;
+  }
+
+  .wt-marks {
+    display: inline-flex;
+    flex: none;
+    gap: 0.3rem;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .wt-album {
+    min-width: 0;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .wt-album-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 2px;
+  }
+
+  .wt-album-link:hover {
+    color: var(--brand);
+    text-decoration-color: var(--brand);
+  }
+
+  .wt-created {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .wt-note {
+    min-width: 0;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .wt-qf {
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  a.wt-qf {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 2px;
+  }
+
+  a.wt-qf:hover {
+    color: var(--brand);
+    text-decoration-color: var(--brand);
+  }
+
+  @media (max-width: 639px) {
+    .wt-head {
+      display: none;
+    }
+
+    .wt-row {
+      grid-template-columns: auto minmax(0, 1fr);
+      grid-template-areas:
+        'by title'
+        '. album'
+        '. created'
+        '. note';
+      row-gap: 0.1rem;
+    }
+
+    .wt-by {
+      grid-area: by;
+      padding-top: 0.1em;
+    }
+
+    .wt-title {
+      grid-area: title;
+    }
+
+    .wt-album {
+      grid-area: album;
+    }
+
+    .wt-created {
+      grid-area: created;
+    }
+
+    .wt-note {
+      grid-area: note;
+    }
+  }
+</style>

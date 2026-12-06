@@ -126,6 +126,28 @@ const messages = {
     'spectrum.byYear': '按年份跳转',
     'spectrum.note':
       '编号是创作序号，与发行顺序无关；留空的是编号还没确认的创作。年份后的数量来自他本人整理的数字，未公开的曲目不在表内。',
+    'spectrum.tab.create': '按创作年',
+    'spectrum.tab.release': '按发表年',
+
+    'writings.intro':
+      '按发表年份排列的词曲创作。苏打绿／鱼丁糸歌曲、solo 歌曲、共同发表与写给他人四类合在这一张表里，不再分类。',
+    'writings.colYear': '发行年',
+    'writings.colBy': '歌手',
+    'writings.colTitle': '歌名',
+    'writings.colLyric': '作词',
+    'writings.colMusic': '作曲',
+    'writings.colAlbum': '专辑名',
+    'writings.colCreated': '创作年',
+    'writings.colNote': '备注',
+    'writings.yes': '是',
+    'writings.unknownYear': '年份未详',
+    'writings.count': '共 {n} 首',
+    'writings.byYear': '按年份跳转',
+    'writings.unitSongs': '首',
+    'writings.empty': '词曲创作尚未录入。',
+    'writings.emptyHint': '在 src/data/writings.yaml 里补一条，这里就会按发表年生成表格。',
+    'writings.note':
+      '表内只收已公开的词曲创作。带编号的条目能在创作光谱里找到对应记录；编号或站内作品对不上时，构建会直接失败。',
 
     'stats.title': '统计',
     'stats.intro': '数字全部由数据层直接算出。',
@@ -268,6 +290,28 @@ const messages = {
     'spectrum.byYear': '按年份跳轉',
     'spectrum.note':
       '編號是創作序號，與發行順序無關；留空的是編號還沒確認的創作。年份後的數量來自他本人整理的數字，未公開的曲目不在表內。',
+    'spectrum.tab.create': '按創作年',
+    'spectrum.tab.release': '按發表年',
+
+    'writings.intro':
+      '按發表年份排列的詞曲創作。蘇打綠／魚丁糸歌曲、solo 歌曲、共同發表與寫給他人四類合在這一張表裡，不再分類。',
+    'writings.colYear': '發行年',
+    'writings.colBy': '歌手',
+    'writings.colTitle': '歌名',
+    'writings.colLyric': '作詞',
+    'writings.colMusic': '作曲',
+    'writings.colAlbum': '專輯名',
+    'writings.colCreated': '創作年',
+    'writings.colNote': '備註',
+    'writings.yes': '是',
+    'writings.unknownYear': '年份未詳',
+    'writings.count': '共 {n} 首',
+    'writings.byYear': '按年份跳轉',
+    'writings.unitSongs': '首',
+    'writings.empty': '詞曲創作尚未錄入。',
+    'writings.emptyHint': '在 src/data/writings.yaml 裡補一條，這裡就會按發表年生成表格。',
+    'writings.note':
+      '表內只收已公開的詞曲創作。帶編號的條目能在創作光譜裡找到對應記錄；編號或站內作品對不上時，構建會直接失敗。',
 
     'stats.title': '統計',
     'stats.intro': '數字全部由數據層直接算出。',

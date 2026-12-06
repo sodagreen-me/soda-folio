@@ -6,6 +6,7 @@ import {
   compositionsFileSchema,
   setlistsFileSchema,
   songsFileSchema,
+  writingsFileSchema,
   type Album,
   type Composition,
   type CompositionNumber,
@@ -17,11 +18,13 @@ import {
   type TrackKind,
   type Song,
   type Version,
+  type Writing,
 } from '../data/schema';
 
 export type {
   Album,
   Composition,
+  Writing,
   CompositionNumber,
   Credits,
   LyricSheet,
@@ -107,6 +110,7 @@ const songsData = readFile('songs', songsFileSchema);
 const albumsData = readFile('albums', albumsFileSchema);
 const setlistsData = readFile('setlists', setlistsFileSchema);
 const compositionsData = readFile('compositions', compositionsFileSchema);
+const writingsData = readFile('writings', writingsFileSchema);
 
 /* --------------------------------------------------------------------------
    交叉校验
@@ -712,3 +716,93 @@ export function compositionYears(): CompositionYear[] {
   }
   return groups;
 }
+
+/* --------------------------------------------------------------------------
+   词曲创作：按发表年的大表
+   -------------------------------------------------------------------------- */
+
+export type WritingView = Writing & {
+  song?: SongView;
+  /** 表里显示的专辑名：写了 album 用它，否则退回 albumId 对应的发行物标题 */
+  albumTitle?: string;
+};
+
+/** 挂了站内作品时，词曲参与情况不能和作品署名打架；编号必须能在创作光谱里找到 */
+function assertWritingIntegrity(items: Writing[], songList: SongView[], itemList: Composition[]): void {
+  const problems: string[] = [];
+  const songsById = new Map(songList.map((song) => [song.id, song]));
+  const qfNumbers = new Set<string>();
+  for (const item of itemList) {
+    for (const raw of [item.number?.v1, item.number?.v2]) {
+      if (raw === undefined) continue;
+      for (const value of Array.isArray(raw) ? raw : [raw]) qfNumbers.add(value);
+    }
+  }
+
+  const albumIds = new Set(albums.map((album) => album.id));
+
+  for (const item of items) {
+    const label = item.title + '（' + item.by + '）';
+    if (item.albumId !== undefined && !albumIds.has(item.albumId)) {
+      problems.push('词曲创作「' + label + '」的专辑不存在：' + item.albumId);
+    }
+    if (item.qf !== undefined && !qfNumbers.has(item.qf)) {
+      problems.push('词曲创作「' + label + '」的编号 ' + item.qf + ' 在 compositions.yaml 里不存在');
+    }
+    if (item.songId === undefined) continue;
+    const song = songsById.get(item.songId);
+    if (!song) {
+      problems.push('词曲创作「' + label + '」指向不存在的作品：' + item.songId);
+      continue;
+    }
+    const credits = song.versions.flatMap((version) => (version.credits ? [version.credits] : []));
+    const lyricists = new Set(credits.flatMap((credit) => credit.lyricist));
+    const composers = new Set(credits.flatMap((credit) => credit.composer));
+    if (item.lyric && lyricists.size > 0 && !lyricists.has('吴青峰')) {
+      problems.push('词曲创作「' + label + '」标了作词，但作品 ' + song.id + ' 的署名里没有吴青峰');
+    }
+    if (item.music && composers.size > 0 && !composers.has('吴青峰')) {
+      problems.push('词曲创作「' + label + '」标了作曲，但作品 ' + song.id + ' 的署名里没有吴青峰');
+    }
+  }
+
+  if (problems.length > 0) {
+    const body = problems.map((problem) => '  · ' + problem).join('\n');
+    throw new Error('[data] src/data/writings.yaml 校验未通过：\n' + body);
+  }
+}
+
+assertWritingIntegrity(writingsData.writings, songs, compositionsData.compositions);
+
+/** 按发表年排序；同一年内保持文件里的顺序，未发表排最后 */
+const albumTitlesById = new Map(albums.map((album) => [album.id, album.title]));
+
+const writingViews: WritingView[] = writingsData.writings
+  .map((item) => ({
+    ...item,
+    song: item.songId === undefined ? undefined : songs.find((song) => song.id === item.songId),
+    albumTitle:
+      item.album ??
+      (item.albumId === undefined ? undefined : albumTitlesById.get(item.albumId)),
+  }))
+  .sort((a, b) => (a.year ?? Number.POSITIVE_INFINITY) - (b.year ?? Number.POSITIVE_INFINITY));
+
+export type WritingYear = {
+  year: number | null;
+  rows: WritingView[];
+};
+
+export const writings: WritingView[] = writingViews;
+
+/** 按发表年分组；年份未详的归入最后一组 */
+export function writingYears(): WritingYear[] {
+  const groups: WritingYear[] = [];
+  for (const view of writingViews) {
+    const year = view.year ?? null;
+    const last = groups.at(-1);
+    if (last && last.year === year) last.rows.push(view);
+    else groups.push({ year, rows: [view] });
+  }
+  return groups;
+}
+

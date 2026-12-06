@@ -245,6 +245,34 @@ export const compositionYearCountSchema = z.object({
 });
 export type CompositionYearCount = z.infer<typeof compositionYearCountSchema>;
 
+/* — 词曲创作：按发表年的大表 — */
+
+/** 维基「詞曲創作」的四个小标题在数据里不区分类别，只按发表年排成一张表 */
+export const writingSchema = z
+  .object({
+    title: nonEmpty,
+    /** 发表年份（发行年）；未发表留空，排在表尾 */
+    year: z.number().int().min(1980).max(2100).optional(),
+    /** 歌手（维基表的「发表人」）；舞台剧、剧目也写在这里 */
+    by: nonEmpty,
+    /** 作词 / 作曲，至少一个为 true */
+    lyric: z.boolean().default(false),
+    music: z.boolean().default(false),
+    /** 专辑名或剧目名 */
+    album: z.string().optional(),
+    /** 站内发行物 id；有专辑页时填，表里的专辑名就变成链接 */
+    albumId: z.string().optional(),
+    /** 创作年份，单列一栏 */
+    created: z.number().int().min(1980).max(2100).optional(),
+    note: z.string().optional(),
+    /** 创作光谱编号，形如 qf.278；必须能在 compositions.yaml 里找到 */
+    qf: nonEmpty.optional(),
+    /** 站内作品 id；填了就必须存在，且署名里有吴青峰 */
+    songId: z.string().optional(),
+  })
+  .refine((item) => item.lyric || item.music, { message: '作词与作曲至少要有一项' });
+export type Writing = z.infer<typeof writingSchema>;
+
 /* — 文件根 — */
 export const compositionsFileSchema = z.object({
   compositions: z.array(compositionSchema),
@@ -253,3 +281,4 @@ export const compositionsFileSchema = z.object({
 export const songsFileSchema = z.object({ songs: z.array(songSchema) });
 export const albumsFileSchema = z.object({ albums: z.array(albumSchema) });
 export const setlistsFileSchema = z.object({ setlists: z.array(setlistSchema) });
+export const writingsFileSchema = z.object({ writings: z.array(writingSchema).default([]) });
